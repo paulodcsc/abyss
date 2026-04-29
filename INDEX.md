@@ -6,10 +6,10 @@ One-page map of the system. Updated as canon evolves.
 
 Multi-POV medieval fantasy trilogy. All POVs in **Velleth** [TBD: name]. Sister-city **Hael** [TBD: name] visible but never POV. Wolves, binding, buried Founding. See `reference/substrate_bible.md` for author-canon; `world/canon.md` for in-world canon.
 
-**Canon version:** v0.2 (substrate-canon coherence pass — 2026-04-28; Retcon Log entries for C1.1 + C1.4)
+**Canon version:** v0.3 (city-lore consolidation pass — 2026-04-28; full architectural and cultural articulation)
 **POV count:** 0 active / 10 slots provisioned
 **Active threads:** 0
-**Inbox pending:** see `inbox/capture_log.md` (Q4, Q10 closed; Q2, S1 partially scoped)
+**Inbox pending:** see `inbox/capture_log.md` (Q4, Q10 closed; Q2, S1 partially scoped); naming session is the next bottleneck
 
 ---
 

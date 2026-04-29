@@ -9,7 +9,7 @@ The forest city. Walled, built in a wide artificial clearing within an ancient f
 
 **No overland trade.** The forest extends miles in every direction; the only break is the Hael-side plain, leading to an empty city. **Velleth has been a closed economy for six hundred years.** Population capped at the clearing's carrying capacity (TBD: ~30,000–60,000). No game (forest = wolves). No imports.
 
-**A river runs through Velleth** [TBD: name], providing water and some fish; the river enters and exits the clearing under arched stone where it crosses under the wall, with iron grates at the forest-edge boundaries to keep what's in the forest from coming in by water.
+**A river runs through Velleth** [TBD: name], providing water and some fish; the river enters and exits the clearing under arched stone where it crosses under the wall, with iron grates at the forest-edge boundaries to keep what's in the forest from coming in by water. **The river's source is unknown.** It originates somewhere in the forest's interior; no living person has traveled to its source. Folk-stories say *mountains beyond the forest*, *the saint's spring*, *a lake of weeping*. Reformist scholars have tried to calculate a likely source from flow rates; the answer is *somewhere nobody can reach*.
 
 **TBD:** layout of districts, market locations, Crown's seat, Forsworn barracks locations, the river's name, specific old-name surviving crops.
 
@@ -28,6 +28,8 @@ Silent — no birds, no small fauna, no game. The wolves have hunted it empty ac
 **Permanent wolf territory regardless of time of day** — canopy seals the Chantry-fire smoke out, which is what would otherwise deter them; ordinary sunlight is insufficient.
 
 **Walking Forsworn navigation by named great trees:** *the Hunched Mother, the Three Brothers, the Hollow, the Sister-Tree, the Watcher* and others (TBD: catalogue 5–10 named giants for prose deployment). The seventh route's terminal — never reached in living memory, recently re-opened by the meteor strike — is the great tree at the forest's outer edge facing the plain.
+
+**Forest edge dynamics.** The transition from clearing to forest is sharp — an abrupt wall of giant trunks with no gradient of saplings. Reason: giant trees prevent saplings establishing in their understory; new growth happens far from existing giants. The forest reproduces slowly across centuries. The Cleared Ring's bareness (working-residue + Cutter Guild maintenance) prevents any new growth in its zone. The edge has been stable across centuries; in the trilogy's present, the meteor strike's canopy gap is the first significant disturbance to that edge in memory.
 
 **TBD:** species mix, depth in each direction, presence of ruins (the working site is now under Velleth city; other alliance-era ruins may exist deeper in the forest where the working's outer support structures stood), specific named-tree catalogue.
 
