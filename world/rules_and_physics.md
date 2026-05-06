@@ -1,82 +1,131 @@
 # Rules and Physics
 
-Inviolable laws of the world. Anything here is Tier 1 unless marked otherwise. See `world/canon.md` for the official register.
+What this world's physics actually does. Most of it is identical to ours. The differences are: two human peoples, the existence of a place called the Below, and a class of practices the city dismisses as superstition that occasionally work. Loaded on WORLDBUILDING and SCENE prompts.
 
-## The Day/Night Rule (smoke-keyed)
-*See canon.md C1.1 and substrate_bible.md §8.2 for full statement.*
+---
 
-The wolves cannot tolerate the smoke of the Chantry-fire (the perpetual flame on the central tower, fed by vessel-oil drawn from the Chantry's dead). Where the smoke saturates, they will not go.
+## Two peoples — the grounder
 
-- **Velleth's interior:** smoke-saturated continuously. Wolf-free in any weather.
-- **The Cleared Ring:** smoke-saturated in good weather. Wolf-territory at dusk only when wind disperses smoke unusually (heavy overcast, wrong-wind storms, winter atmospheric inversions).
-- **The plain (near Velleth side):** partial smoke-saturation depending on prevailing winds. Crossable in daylight in good weather; treacherous in bad.
-- **The forest:** the canopy seals the smoke out; ordinary sunlight is insufficient to deter wolves; the forest is permanent wolf territory at all times.
-- **The plain (Hael side) and the hill:** smoke-free; safe only because the bare hill and shadowless plain provide no shadow for wolves to hunt from. The wolves cannot cross from the forest to the hill side of the plain by day; the smoke-radius does not need to extend that far.
+### The fact
+Two human-shaped peoples share the continent. They are physically distinguishable up close (height, build, cranial structure, gait, skin and hair) but can pass at distance. They cannot reliably interbreed. The fact of two peoples is the world's foundational fantastical premise; *everything else is medieval-grounded.*
 
-**TBD elaborations:**
-- Wind/weather thresholds for smoke dispersion failure
-- Whether artificial flames (torches, lanterns) supplement the Chantry-fire smoke or are merely psychological
-- Wolves' behavior at solstices, eclipses, deep winter (when smoke pools differently in cold air)
+### What the city believes
+The Chantry's **Pale Doctrine** teaches that the Forest-folk are a fallen branch of humanity, cursed for an ancient sin, divinely set apart. This is the dominant view. Almost every city POV begins book one believing some version of it.
 
-## Traverse arithmetic
-*See canon.md C1.2.*
+### What the Astronomers suspect
+Sixty years of dissection notes, anatomical drawings, bone measurements, and language-fragment recordings. The guild's working position, never published, never spoken outside the archive: the Forest-folk are *a different lineage of human*, with measurable physical differences not explicable by curse-doctrine. The guild lacks the framework to articulate this in book one.
 
-Min forest-and-plain crossing (midsummer) ≈ 19 hours. Max daylight = 14 hours. **The forest, not the plain, is the actual wall.** Forest is wolf-territory at all times regardless of season. The cities have been mutually unreachable on foot since ~ -570 (the post-working travel window closed when wolf populations stabilized in the forest).
+### What's actually true
+Two human lineages. Distinct evolutionary histories. Both arrived on the continent in deliberate migrations ~3000 years ago. *(Author-canon: substrate §1, §2, §3.)*
 
-The Walking Forsworn enter the forest along seven established routes; ~30 men in the order; none have reached the forest's outer edge in three hundred years. The seventh route's terminal — never reached in living memory — is the hill across the plain.
+### Operationally
+- Cross-pairings are sterile; rumored exceptions are scandal-fiction
+- Forest-folk eyes adapt to dark faster (measurable in seconds)
+- Forest-folk lung capacity is greater (measurable)
+- Forest-folk infants do not pass standard Chantry baptismal exam (the Chantry never baptizes them; the doctrine is they cannot be saved)
+- Velleth-folk in long Underwall residence sometimes show bone changes that the Astronomers find intriguing — this is a Tier 3 working hypothesis, not confirmed
 
-**TBD:**
-- Show the math: forest depth, plain width, terrain, walking pace
-- Edge cases: mounted travel, summer dusk margin, winter (~unsurvivable)
+---
 
-## The Stilling
-*See substrate_bible.md §4.6. Author-canon only.*
+## Magic discretion
 
-The Founder's counter-inscription craft. **Stilled means rendered inert, not destroyed.** A Stilled body remains in arrested state — partially aware, immobile, unable to fully die. The seventh wolf was Stilled by the Founder on day two of its recitation, in the chamber where it was made (present-day Hael's central chamber). It does not breathe, does not exhale, but can speak when addressed in proximity by a human presence.
+### The rule
+The supernatural exists. It is **regional, ritualized, contested, and never the political engine.**
 
-The Stilling used itself up in the act; cannot be repeated. Its inverted form — a binding-craft that holds rather than stills — was discovered by the Founder's last apprentice and is now performed in Velleth (see binding-craft below).
+### What exists
+Specific practitioners, in specific places, doing specific things, occasionally getting results that an empirical reading cannot fully explain. Specifically:
 
-**TBD:**
-- Specific gestures, words, materials of the Stilling-craft
-- Whether anything else has ever been Stilled (substrate hint: the Stilling was a one-act craft; nothing else has been Stilled and nothing ever will)
-- The seventh's specific present state: what it perceives, how it senses approach, what its capacity for speech and recognition feels like to a visitor
+- **The Stoneward** (Forest-folk hereditary order). Their passage-work occasionally produces effects on the dying, the dead, and the Below that work-trained observers describe as more-than-craft.
+- **Underwall folk-crones** — older women in long Underwall residence who do midwifery, healing, and small comforts. Mostly ordinary. Occasionally not. The Cellarmaster's grandmother (TBD) was one.
+- **Cleared-Ring folk-saints** — usually women in poor villages, whose charms and prayers occasionally seem to ward, occasionally seem to heal, occasionally seem to predict. The Chantry suppresses; villagers protect.
+- **Forest-folk passage-rite stones** — specific worked stones at specific ritual sites that, in proximity, behave differently than the same shape and material elsewhere. *(Substrate §4.3.)*
+- **Certain old objects in the Astronomers' archive.** Items recovered from Tribute leftovers or Forest-folk corpses that exhibit mild anomalies under controlled study. The guild's archive contains seven such items as of year 0.
 
-## The binding-craft
-*See substrate_bible.md §8. Author-canon only at the substrate level; surface in canon.md C1.4 + C1.10.*
+### What does not exist
+- A magic system. There are no spells, no learned magic, no books that grant powers, no schools.
+- Sentient magical antagonists. The Below is a place; Forest-folk are people; Stoneward are people with a tradition.
+- Resurrection, prophecy that resolves plot, on-page miracles that change politics.
 
-Continuous renewal of an inscription on a single great stone in a deep chamber under Velleth's central Chantry. The inscription is performed daily by the hidden Loom-Warden lineages (three or four families, ~ten to fifteen current adult inscribers). Renewal takes ~one hour at dawn (the seven-step inscription, performed by one inscriber on rotation, with another present as witness — the rotation runs through ~14 inscribers across a 14-day cycle). The inscription fades over the course of a day; if a day passes without renewal, the leash drops.
+### How it appears in prose
+- **Book one:** ~3 ambiguous moments. Each is deniable, each is read by a different POV in a different way, none drives plot.
+- **Book two:** ~6–8 moments. The denial gets harder. Reader senses the pattern. Stoneward demonstrate. Below glimpsed.
+- **Book three:** the active reveal. Magic is a *factor* in the resolution, never the *cause* of it. The political settlement is human.
 
-The inscription's external face is the Chantry-fire on the tower above (see below). The vertical column — stone in chamber → Chantry mass → tower → flame — is the binding's full apparatus. Any failure at any level cascades:
-- Inscription fails → flame thins/dies → smoke fades → wolves enter the Cleared Ring → city falls
-- Vessel-oil supply fails → flame fuel ends → flame dies → as above
-- Loom-Warden lineage dies out / loses competence → inscription degrades → flame thins → as above
+### POV interior rule
+A POV may *think* about the supernatural exactly to the extent their character would. A Wall-House lord dismisses with contempt. A Cleared-Ring grandmother believes earnestly. Belit doubts and catalogues. The Stoneward — when finally a POV — knows what they do and doesn't articulate it in city vocabulary because it doesn't translate.
 
-**TBD:**
-- Inscription medium (carved, inked, sung, traced in oil — recommend traced in vessel-oil itself, completing the loop: the dead inscribe their own binding through the inscriber's hand)
-- The seven steps of the inscription
-- What "competence" means concretely — what mistakes the diluting bloodline makes that thin the inscription
-- Whether a non-Loom-Warden could be taught to inscribe (recommend: no — the craft requires inheritance, not just instruction)
+`[FLAG — POV LEAK]` if any POV thinks about the substrate (substrate_bible.md) facts whose `knowable-to-Velleth-POV: no` flag is set.
 
-## The Chantry-fire
-*See canon.md C1.10 and substrate_bible.md §8. Author-canon at the substrate level.*
+---
 
-Perpetual flame on the central Chantry tower. Fed by vessel-oil from the sacristy jar (refilled across generations from honored Chantry dead). Tended by the Tenders (canon C1.10c). Smoke is the wolf-deterrent (see Day/Night Rule above). Has burned without interruption since the founding.
+## The Below
 
-**Mechanics:**
-- Vessel-oil supply: Chantry funerals contribute oil; the sacristy jar is refilled from each honored death's processed oil; the jar is large enough to buffer ~years of supply. Tenders draw daily into smaller stoppered ceramics carried up the tower.
-- Flame characteristics in present-day: steady column, single tongue, smoke gray-tending-light, volume slowly rising across recent decades (the binding's degradation means more oil burns to maintain output — Chantry archives have records but no one has cross-referenced them).
-- Flame-failure signs (book three escalation): smoke darkens; flame splits into multiple tongues; oil consumption rises sharply; flame guttering in weather it never used to gutter in.
+A place beneath the Deep Underwall. *(Author-canon detail: substrate §4.)*
 
-**TBD:**
-- Tower height, flame visibility radius, structure of the brazier
-- Whether the flame can be temporarily extinguished (e.g., hostile Crown action, accident, sabotage) and re-lit, or whether extinguishing is terminal — recommend: re-lightable from the binding-stone's residual inscription within ~one day; after that, the inscription fades fully and the flame cannot be re-lit without re-inscription, which the diluted bloodline likely cannot accomplish
+### What's known in-world (to the small number who know anything)
+- It is sealed
+- It is older than the city
+- The Tribute is part of its maintenance, in a way the cabal does not understand
+- It has not been entered in living memory
+- The Stoneward are the people who know it best
 
-## The closed clearing (Velleth's geographic isolation)
-*See canon.md C3.7 and substrate_bible.md §6.4.*
+### What's not known in-world
+- That it is a place of folded geometry — a passage longer than its outer wall
+- That it is a place of materials whose names the world has not invented
+- That it contains the worked architecture of an earlier presence on this continent — older than either current people
+- That its seal is failing because the Tribute's funeral-work component has been overwhelmed by Velleth's growth
 
-Velleth occupies a clearing in an otherwise continuous forest. The clearing extends beyond the Cleared Ring's bare working-ground — fields, orchards, pasture, kitchen gardens worked daily, retreated to the city by dusk. The forest extends miles in every direction; only the Hael-side breaks into open plain. **No overland trade exists. Velleth has been a closed economy for six hundred years.** Population capped at carrying capacity. No game (forest = wolves). No imports.
+### Operational notes for prose
+- The Below is **not visited on-page in book one.** Period.
+- The Deep Underwall — pre-Velleth architecture, sealed, mid-tier of the layered system — *may* be glimpsed. POVs reach the seals. POVs do not pass them.
+- In book two, a single descent past one seal occurs (probably Belit + small party). What they see is ambiguous and brief. They retreat.
+- In book three, the Below is active. Things from it surface, slowly, level by level.
 
-**TBD:**
-- Approximate population (recommend ~30,000–60,000 — large enough for political density, small enough to be a closed clearing's carrying capacity)
-- River name and behavior at the forest-boundary iron grates
-- Specific old-name crops surviving in kitchen-garden cultivation
+---
+
+## Day, night, weather
+
+The world's astronomy is ours. Day length varies seasonally as Earth's. The continent's latitude is roughly mid-temperate; winters are cold, summers warm. The Clearing's microclimate is slightly milder than the surrounding forest due to absent canopy.
+
+There is no Day/Night Rule. There is no smoke that wards off Forest-folk. Forest-folk hunt and travel by day and by night with no special preference; their advantage in night is biological-eye-adaptation, not magical.
+
+---
+
+## Death and the dead
+
+### City-folk death
+Standard. Bodies decay normally. The Chantry processes the named dead through funeral rites — a three-day vigil, washing, the reading of the Maker's Charge, and burial in consecrated ground inside the Mid Wall (for Bell-and-Wall houses) or in the South Bank's commoner cemeteries (for everyone else).
+
+The unburied — debtors, criminals, the disappeared, the unmarked Underwall dead — are the Tribute's source pool. The Chantry does not formally know this. The Chantry knows that an awful lot of unmarked dead simply *don't appear* in the cemeteries' annual census, and has, by long convention, not asked.
+
+### Forest-folk death
+Forest-folk dead, properly rited, become a specific kind of stone over weeks. The rite is a Stoneward responsibility for the most-ritually-loaded deaths and a Keeper community responsibility for ordinary deaths. *(Author-canon: substrate §3.7.)*
+
+The transformation is a real physical process. It is not yet known to city science (the Astronomers have collected three Forest-folk corpses but never one mid-rite, and the rite is never done where city eyes can witness).
+
+Improperly-rited Forest-folk dead rot normally — like city-folk dead. The implication, which Forest-folk theology has worked through and city theology has not encountered, is that **the kind of dying matters more than the kind of body.**
+
+---
+
+## The natural world
+
+Standard temperate biology. Plants, animals, weather, geology operate as in our world. The forest is biologically real — old growth, real ecology, real game. The Clearing's farmland is real medieval-equivalent agriculture: rye, barley, oats, legumes, orchard fruit, dairy cattle, fish from the river.
+
+The weirdness is local: in specific Stoneward sites, in the Below, occasionally near long-resident Underwall folk, occasionally in old objects recovered from forest interiors. Most of the world is just the world.
+
+---
+
+## Time
+
+The world is roughly six thousand years old in continuous human record. The two migrations are ~3000 years ago. The Below is older than that; how much older, the world does not know.
+
+Velleth uses a calendar dated from its Founding. The Forest-folk count time in passages — accumulating ledgers of dead seen through. The Forest-folk equivalent of "the year is 3000" is closer to "we have seen approximately X passages this generation." Asking a Forest-folk how old they are returns nonsense; asking how many they have seen returns a number.
+
+---
+
+## Open physics questions
+
+- How exactly properly-rited Forest-folk corpses become stone, and over what timescale (estimated 4–9 weeks)
+- Whether prolonged Underwall residence produces measurable bone changes in Velleth-folk (Tier 3)
+- The Below's actual mechanics — folded geometry's specific behavior, the unnamed materials' properties (substrate §4)
+- Whether the Stoneward's effects are real-physical or perceptual (the question may not be the right question)

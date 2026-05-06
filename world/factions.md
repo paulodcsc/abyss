@@ -1,80 +1,158 @@
 # Factions
 
-Present-day in-world factions. Substrate origins (where they descend from alliance/subject institutions) are noted but never narrated. Power positions tracked in `got_tracking/power_map.md`.
+Present-day in-world factions. Power positions tracked in `got_tracking/power_map.md`.
 
 ---
 
 ## The Crown of Velleth
-**Status:** governing power
-**TBD:** ruling family/house name, current monarch, succession state, court factions, relationship to Chantry, relationship to Forsworn
 
-**Notes:**
-- Bureaucratic, somewhat brutal
-- Enforces law and architecture (severe penalties for unauthorized perimeter approach, ordinances against shadow)
-- Ignores Forsworn reform requests
-- Has a reformist noble faction in opposition (see Slot 4 POV)
+**Status:** governing power, weakening
+**Current monarch:** King Feran III (working name), ~64, dying in book one
+**Heir:** Prince Cael (working name), age 15
+**Court structure:** Crown's council of twelve — three Wall-House seats, three Bell-House seats, the High Chantor, the Lord Treasurer, the Master of the Wall, the Master of the Road, the Royal Physician, the Royal Astronomer (rotates by appointment; held only intermittently)
 
----
+Feran knows the Tribute is real. Has carried the secret his whole reign. Has not told his heir. Has not told his Royal Physician. Has told his Lord Treasurer because money for the Tribute had to come from somewhere — and the Lord Treasurer is a Wall-House man.
 
-## The Chantry of Velleth
-**Status:** dominant religious institution
-**Architecture:** Romanesque-Gothic, stone, vaulted, abstract geometric stained glass (substrate: original-people pattern-cosmology)
-**Leadership:** the **Hierarch** [TBD: name] in the great Chantry; subordinate priests in parish chapels
+The Crown has lost ground over Feran's reign to the Wall Houses (who run the Tribute and the road) and to the Bell Houses (who run the food supply and the inland economy). The Crown's nominal power is great; its actual leverage is limited to what the council allows.
 
-**Theology (present):** A single divine principle — **the Maker** [TBD: in-world name] — created the world, animates the living, receives the dead. *Death is return to the Maker. Life is the loan of the Maker's substance.*
-
-**Sacrament:** the Communion of Return. Funeral return-bread contains *vessel-oil* (canon C2.3, substrate S8.2).
-
-### The three factions
-
-**Hierarch's party (orthodox-moderate)** — dominant. Holds central Chantry, most parishes, Crown's confidence. Treats return-bread as symbolic continuity.
-
-**Reformist movement (pre-rationalist)** — growing minority. Urban, literate, lay + small priesthood. Argues unexamined ritual needs theological re-examination. Most don't know about the oil; a few archive scholars are beginning to suspect.
-
-**Old Observance (traditionalist-mystic)** — marginal sub-order, ~300, scattered, mostly rural. Knows about the oil and considers it the heart of the sacrament. Funeral bread sometimes contains traces of ground bone. Mainstream tolerates them as quaint.
-
-### Hidden Loom-Warden lineages
-Three or four families. Mostly within Old Observance circles. One or two still practice the original altar-craft in private. (See substrate_bible.md §1.3, §8.3.) **Not a faction in the political sense — invisible to the Crown.**
+**TBD:** dynasty name, Feran's queen (alive? dead? politically active?), Cael's siblings (likely a younger sister or cousin who matters for succession), the dynasty's founding myth (what story Velleth tells about its kings).
 
 ---
 
-## The Forsworn
-Velleth's military-religious order. Founded in the first generation. Sworn for life. No marriage, no property, no citizenry burial. Wear gray. Sigil: a single tree (substrate: descended from Saint Velleth iconography, originally the Founder's loom). Motto: *We go where the city does not.* (substrate: corrupted alliance soldier's oath.)
+## The Wall Houses (six)
 
-### Wall Forsworn
-Largest. Garrison the walls, command the gates, respond to attacks. Most members serve here their whole lives.
+The realist aristocracy. Wealth and military commissions tied to: the wall, the gates, the Iron Road convoys, the courier guild, the Underwall's tribute-pens, and (for the inner cabal) the Tribute itself.
 
-### Ring Forsworn
-Smaller. Patrol the cleared ring at night and the forest edge at dawn. Highest casualty rate. Develop dreaming-sickness, forest-tongue, and other slow conditions from prolonged proximity to the wolves' territory. Rotated to Wall after five years if alive.
+Six great houses; names TBD. Functional roles:
 
-### Walking Forsworn
-Smallest (~30). Enter the forest in groups of four along **seven established routes** (substrate: original alliance scout paths through the working site). Mission: scout, recover, find what is beyond the forest. **Has not reached the forest's outer edge in three hundred years. The mission has become a death-cult in everything but name.**
+- **The senior Tribute-running house** — cabal core. The head of this house is the working chair of the Tribute cabal. Has been so for four generations. The current head is a man in his fifties (working name pending) whose son **Aerin Vael** (POV slot 1, working name) was the rider sent to deliver the refused tribute.
+- **The senior gate-keeping house** — controls the East Gate and most Outer Pale militia commissions. Cabal-aligned but does not see the Tribute coffers.
+- **The senior courier house** — controls the Iron Road licensing, courier guild, and convoy contracts. Cabal-aware but operationally separate.
+- Three lesser Wall Houses with mixed wall-and-courier functions and varying cabal-knowledge — typically know "something happens at the Marker Stone" without specifics.
 
-The order is failing openly. Reports to the Crown go ignored. Reform is impossible without admitting the founding was a lie.
-
-**TBD:** Forsworn captain names, route names, current commander of each branch, relationship to the Reformist Noble's project.
+The Wall Houses are not a unified faction. They are tied by interest in the existing arrangement and divided by competition for shares of it. The refused Tribute is, for them, an internal-existential crisis as much as a strategic one.
 
 ---
 
-## Hael (as faction)
-**Knowable-to-Velleth-POV: severely limited.** Velleth treats Hael as the older sister-city, protector, source of the binding "they keep up there." See `substrate_bible.md` §6 for what Hael actually is.
+## The Bell Houses
 
-**Velleth's view of Hael:**
-- Older, prosperous, healthy
-- Pyres burn clear every dawn (Velleth doesn't know what burns)
-- Citizens look happy from afar
-- Receives the longing-sick (Velleth assumes warmly)
-- Maintains the binding by means Velleth doesn't ask about
+Inland aristocracy. Agricultural manors in the Cleared Ring, mills along the river, the inner-city religious order (the **Bell Order**), the city's grain trade. Roughly 14 great Bell Houses in Velleth proper, plus dozens of minor branches and Cleared-Ring vassals.
 
----
+Less compromised than the Wall Houses. Less powerful in the council. More numerous. **Most Bell-House heads do not know the Tribute exists** — they have heard old folk-stories, dismiss them as superstition, and trust that the Crown would never permit such a thing.
 
-## The Cutter Guild
-Maintains the Cleared Ring. **TBD:** size, organization, social standing, relation to Forsworn (overlap? rivalry?), apprenticeship structure.
+Their political instinct is **reform**: restrict Wall-House privileges, professionalize the Crown's council, return the city to "honor." The reform program is genuinely meant by some, opportunistic posturing by others, and will become the engine of the Bell-Wall regency war when Feran dies.
+
+A Bell-House bastard or cadet (POV slot 10) is the trilogy's reform-faction window.
+
+**TBD:** specific Bell House names; the Bell Order's structure relative to the Chantry proper (probably a sub-rite, vows-based, Bell-House-administered); Feran's relations with the senior Bell-House matriarch.
 
 ---
 
-## Other factions to develop
-- Specific noble houses (the Reformist Noble's house + opposing houses) — TBD
-- Merchant guilds — TBD
-- Listening-women / wall-counters as informal women's order — TBD
-- The Forsworn-adjacent communities (families of, retired, exiled) — TBD
+## The Chantry
+
+Religious authority. Doctrinally committed to the **Pale Doctrine** — the teaching that Forest-folk are humanity's fallen branch, cursed for an ancient sin, ineligible for the Maker's grace. Anything that contradicts the Pale Doctrine is heresy.
+
+### Structure
+- **The High Chantor** (TBD name) — the institutional head, council seat, knows about the Tribute (and treats it as embarrassment that does not exist).
+- **The Cathedral Chapter** — ~80 senior priests in the High Chantry of the Old Quarter, ranked by seniority and by sub-rite affiliation.
+- **The Bell Order** — Bell-House-administered sub-rite, agricultural rhythms, calendrical work; politically aligned with Bell Houses.
+- **Parish priests** — distributed across districts; vary widely in education, devotion, and politics. Many are Bell-House cadets without inheritance.
+- **Provincial chapels** — rural Cleared Ring chapels, often poorly supplied, sometimes run by men who have lost their faith and continue out of habit. **Chantor Iven** (POV slot 6) is one.
+
+### Theological position on the Forest-folk
+Pale Doctrine: Forest-folk are *the cursed*, not properly human, ineligible for funeral rites, theologically incapable of salvation. This doctrine is *load-bearing* for the entire Chantry — abandoning it would unmake six centuries of theology.
+
+The doctrine is also *false* in a way the trilogy reveals slowly. Several Astronomer-collected facts contradict it; the Chantry's quiet response has been to suppress the Astronomers, not to engage. Reform pressure within the Chantry has begun to question — quietly, dangerously — the Pale Doctrine's evidentiary basis. The High Chantor knows the doctrine is theologically vulnerable and politically essential.
+
+**TBD:** the Pale Doctrine's full canonical statement; the heretical positions within the Chantry that the trilogy might activate; the Chantry's handling of returning Tribute-rejected bodies (which it does not formally know about).
+
+---
+
+## The Astronomers' Guild
+
+Small (~80 members), institutionally weak, empirically rich. Originally a stargazing-and-calendar guild for the Crown; over sixty years has become the city's quiet center of empirical inquiry. Catalogues Forest-folk anatomy from corpses, Tribute leftovers, and the rare living captive (Marsa). Maintains an archive of measurements, drawings, dissection notes, language fragments.
+
+Protected by exactly one Wall House (TBD which) whose head has indulged the guild as a hobby for thirty years. Tolerated by Feran III. Despised by the Chantry as proto-heretical.
+
+**Belit Toren** (POV slot 3) is a senior guild member, posing officially as a Crown-employed chirurgeon. Her real work is the archive.
+
+The Astronomers do not know they are correct about the Forest-folk. They know the Pale Doctrine is wrong on specifics; they have no working theory of what is right.
+
+**TBD:** the guild's leadership structure, its protector Wall House, the archive's physical location, who knows the archive exists outside the guild.
+
+---
+
+## The Underwall
+
+The city's subterranean prison-and-labor system. Layered (Upper, Mid, Deep, Below). ~16,000–20,000 inhabitants at any time. Workforce for the city's salt-pans, sewage management, deep cisterns, night-soil pits, and (in the Mid) the tribute-pens. *(Detailed layout: TBD next session.)*
+
+### Governance
+- **The Crown's prison-warden** — Bell-House appointee. Nominal authority. In practice manages the Upper and ignores the Mid and Deep.
+- **The Cellarmaster** — Wall-House contract figure, hereditary in practice, currently held by [TBD name]. Runs the Mid and the tribute-pens. Coordinates the Tribute supply chain. Owed favors by every Wall House and several Bell Houses for body-disposal services.
+- **The Hereditary Jailer-Castes** — multi-generational families who staff the Underwall. Closed to outsiders. Distinctive dialect and trade vocabulary. The senior castes have produced Cellarmasters before.
+- **Karro Lench** (POV slot 4) — ascending jailer, third generation, recently promoted to oversee the tribute-pens. Will become the Cellarmaster's heir-apparent, then his rival, then his successor over the trilogy. The Breaking-Bad arc.
+
+### The Underwall folk-society
+The prisoners themselves form an internal society with its own laws, hierarchies, languages of survival, debt and favor structures, midwifery, occasional folk-religion. Some have been there for decades; some were born there; some run informal economies that the jailers tolerate or extort.
+
+**TBD next session:** layout, daily life, the tribute-pen's workings, the Cellarmaster's character, the chirurgeon-pen where Astronomers do dissections, the connection points to Forest-folk territory, the depth of Mid Underwall as territory.
+
+---
+
+## The Hael Council
+
+Hael's seven merchant-houses, presided over by an annually-rotating Speaker. Pragmatic, ruthless, long-planning. Names TBD.
+
+Have been quietly preparing for Velleth's decline for decades — diversifying trade, building sea-routes that bypass Velleth, developing relationships with distant continental kingdoms whose existence Velleth barely registers. By book two, the Council moves on the Iron Road's Hael-side half — claiming, garrisoning, and renegotiating trade terms.
+
+The Council does not pay Tribute. The Council does not need to — Hael's peninsular geography means Forest-folk pressure is limited to a coastal corridor that Hael has militarized. Some Council members privately know about Velleth's Tribute; none discuss it.
+
+**No POV.** Hael is accessed only through **Mira Halon** (POV slot 7), Velleth-citizen courier.
+
+**TBD:** Council names, the Speaker's seat, Hael's relationship with continental powers, which Council members know about the Tribute.
+
+---
+
+## The Forest-folk
+
+A different people. Physically distinct. Linguistically unrelated. Numerically smaller than Velleth (continental Forest-folk population estimated at 60,000–120,000, broadly distributed). Politically organized as **dispersed clan-bands** federated through periodic council, not as a state.
+
+The structure below is the working frame. **Forest-folk culture and motives are next-session work.** What follows is what's locked.
+
+### Three factions
+
+**Keepers** — maintain the bind with the Below. Believe the Tribute work matters, that Velleth's growing volume of unmarked dead overwhelms it, and that the right response is to renegotiate, not to break. Currently the second-largest faction. Reluctantly voted with Returners on the Tribute refusal as a wake-up to the city, hoping for a city-side response. The wake-up is not being read as a wake-up.
+
+**Returners** — refuse the bind. Believe the city must be diminished or destroyed for the work to ever succeed; that the Tribute as currently structured generates more unmarked dead than it processes; that 200 years of incremental escalation has produced a city that will only respond to existential pressure. Currently the council majority. Coordinating Iron Road ambushes through clan-spanning networks. Have begun breaking the Forest-folk cultural rule against unritable killing.
+
+**Quiet Ones** — withdraw. Believe the bind cannot hold and that the Forest-folk should be elsewhere when it fails. Smallest faction. Growing. Have begun moving deeper into the unmapped forest. The most theologically alarming faction to both Keepers and Returners, because their position implies the work may already be lost.
+
+### The Stoneward
+
+A small hereditary order among the Keepers, carrying knowledge of the Below and conducting the closest passage-work to it. ~40–80 living Stoneward at any time. Long Below-proximity has visibly shaped some of them: paler skin, longer hands, eyes that adapt unusually fast, a quietness that city POVs find uncanny. They are not magicians.
+
+They are the closest the trilogy has to magic users, and the discipline is to keep them ambiguous. What they do works often enough to be noticed; not reliably enough to be a system.
+
+The senior Stoneward is, in book one, in the inner forest. They will become a named character later. **(Name and characterization TBD.)**
+
+### Council structure and current state
+
+The Forest-folk council convenes irregularly at unmapped assembly sites in the inner forest. Its composition is contested even among Forest-folk — clan-elders, Stoneward representatives, occasionally Quiet Ones — and decisions require something like consensus rather than majority. The Tribute-refusal vote was unusual: contested, narrowly carried, with Keepers crossing under pressure.
+
+The faction politics inside Forest-folk society — leadership names, generational divides, regional clan-rivalries — are TBD next session.
+
+### Forest-folk POV
+
+POV slot 9 opens in book two: a Forest-folk character whose role is to give the reader access to the other side. Likely a young Keeper-aligned figure who attends the city-envoy mission. Specifics TBD.
+
+---
+
+## Other entities
+
+### The Cutter Guild
+Specialist guild that maintains the Cleared Ring's perimeter — clearing brush, felling encroaching trees, working the boundary between cultivated land and forest. Small, ~200 members. Hereditary, closed. Folk-respected, politically marginal.
+
+The Cutter Guild's older songs and gestures preserve fragments of Forest-folk language they do not recognize as Forest-folk. They believe their work is sanctified by Saint Velleth. The truth is older. *(Survival catalogued in `reference/survivals_index.md` once instances are seeded.)*
+
+### Folk-religion
+Cleared Ring villages and Pale Quarter slums maintain folk-religious practices the Chantry tolerates as picturesque. Saints with no Chantry register; charms; certain old prayers. Some of these are partial substrate-survivals. *(Catalogued in survivals_index.md once instances exist.)*

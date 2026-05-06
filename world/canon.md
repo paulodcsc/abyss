@@ -1,236 +1,125 @@
-# World Canon — In-World Truth
+# Canon
 
-Canon v0.2. This file holds **what is true in the world the characters live in**. The buried author-canon (the Founding, original peoples, the Stilling) lives in `reference/substrate_bible.md`. Tiers per CLAUDE.md §4.
+In-world truths. What is true in the world the characters live in. Author-canon (the substrate the Velleth POVs cannot see) lives in `reference/substrate_bible.md`.
 
-Every entry has: ID, tier, statement, status (locked / proposed / TBD), notes.
+Tiered per CLAUDE.md §4:
+- **Tier 1 (Hard)**: world physics, deaths, major faction states. Retcon-only.
+- **Tier 2 (Soft)**: relationships, opinions, minor world details. Updatable with note.
+- **Tier 3 (Working)**: implied but not explicit. Overwritable, but logged.
+
+**Canon version:** v1.0 (2026-05-06)
 
 ---
 
 ## Tier 1 — Hard Canon
 
-Changes require a retcon session and a Retcon Log entry.
+### T1.1 — Two peoples
+Two distinct human peoples share the continent. They are physically distinguishable up close (height, build, cranial structure, gait, skin and hair) but can pass at distance with effort. They cannot reliably interbreed; stories of mixed children are scandal-fiction and unverified. No city POV in book one will use the word *species*; the Chantry teaches they are humanity-and-its-fallen-branch, the Astronomers' Guild quietly disagrees. The fact of two peoples is the world's foundational fantastical premise; everything else is medieval-grounded.
 
-### C1.0 — The Maker
-**Locked.** The world worships a singular divine principle, **the Maker** [TBD: in-world name]. *Death is return to the Maker. Life is loan of the Maker's substance.* All major present-day Chantry factions agree the Maker exists; they disagree implicitly (and increasingly explicitly among Reformists) on whether the Maker is a sovereign person or an indifferent cosmic principle. **The trilogy never resolves this ambiguity.**
-- *Author-canon underneath:* see `reference/substrate_bible.md` §0. The original peoples worshipped the same Maker through the weave-cosmology and body-craft; the worship is continuous across six centuries even as the form has changed.
+### T1.2 — Velleth
+Walled city of ~200,000 in the **Clearing**, an oval ~20 miles east-west by ~16 miles north-south within the continental forest. Three concentric walls (Outer Pale, Mid Wall, City Wall). A river runs west-to-east through the city, exiting the Clearing to the southeast as a tributary that does not reach Hael. The Clearing is artificial — the forest does not let new clearings happen, and abandoned outer farmsteads are reclaimed by trees within a generation. Velleth is the largest city on the continent and the last great clearing-city.
 
-### C1.1 — The Day/Night Rule
-**Locked (retcon v0.2).** The wolves cannot tolerate the smoke of the Chantry-fire (see C1.10). Where the smoke saturates — Velleth's interior, the Cleared Ring in good weather, the plain in favorable winds — the wolves will not go. Astronomical daylight is a marginal contributing factor; astronomical darkness alone does not bring them, nor does astronomical daylight alone exclude them. **The smoke is what holds them.**
+### T1.3 — The Iron Road
+Sole overland route to **Hael**, the coastal port-city ~60 miles east of Velleth's outer pale. Held open by armed convoys, fortlets, and a centuries-old non-formal understanding with Forest-folk perimeter clans. **The road is in the process of closing as book one opens** — the last three convoys mauled, courier-guild refusing contracts, Crown officially denying. By book two it is functionally lost.
 
-The forest is permanent wolf territory because the canopy seals the smoke out and ordinary sunlight is insufficient. The Cleared Ring is daylight-zone in good weather (smoke saturates) and wolf territory at dusk only when wind disperses smoke unusually. The wolves hunt anywhere with substantial shadow *and insufficient smoke saturation*.
-- *Retcon note:* the prior framing keyed the rule to direct daylight only. The smoke-as-deterrent mechanism is the corrected canon. See Retcon Log.
+### T1.4 — Hael
+Coastal port on a peninsula, ~30,000–40,000 population, half its size of a century ago. Co-declining with Velleth. Refuses common-folk refugees from Velleth; admits skilled-trade and merchant-class only. Ruled by a council of merchant-houses, not a crown. No POV resides in Hael in book one; Hael is accessed through Velleth-citizen courier Mira Halon.
 
-### C1.2 — Traverse arithmetic
-**Locked.** Minimum forest-and-plain crossing in midsummer ≈ 19 hours. Longest day of the year = 14 hours. No living creature can cross both forest and plain in a single day's light. **The forest, not the plain, is the actual wall** — the forest is permanent wolf territory at all times. Walking through it is fatal regardless of season. The two cities cannot meet on foot under present conditions. They have not had physical contact for ~570 years (the post-working travel window closed ~ -570).
+### T1.5 — The Tribute
+For 200 years, Velleth has secretly delivered a quarterly tribute at the **Marker Stone**, three miles into the forest on the maintained tracks. The tribute is **human bodies** — sometimes living, sometimes prepared in specific ways — drawn from the Underwall. Run by a cabal within the Wall Houses (six to eight people in any generation). The Crown has informally known for two centuries; the Chantry condemns the practice as folk-superstition and political fiction. **This spring's tribute was refused** — the Forest-folk attendant pushed the coffer back across the stone and walked away. *(In-world: nobody knows why. The cabal is in cover-up. Author-canon: see substrate §3.4.)*
 
-### C1.3 — The wolves' nature (in-world surface)
-**Locked.** Predators bound to the forest. Six in number (the in-world count; substrate count is seven — see C1.10b). Howl at night; coordinate by call-and-response. Take the eyes of every body, both eyes, intact. Sometimes take living victims into the forest who never return. Cannot leave the forest perimeter under present conditions.
-- *Author-canon underneath:* see `reference/substrate_bible.md` §5. The cities do not know what the wolves actually are.
+### T1.6 — The Underwall
+The city's subterranean prison-and-labor system, materially older than the surface city. Layered: **Upper** (active prisons, debt-pens, work-galleries), **Mid** (abandoned districts, sealed-off old foundations, body disposal), **Deep** (pre-Velleth architecture, sealed by Wall-House-paid masons across centuries), and **the Below** (a place beyond the Deep, sealed but not impenetrable). The Underwall houses ~8–10% of Velleth's population (~16,000–20,000). The Tribute supply chain runs through the Upper into the Mid. Daily governance is by hereditary jailer-castes; political control is contested between the Crown's prison-warden and the Wall Houses' tribute-contractors.
 
-### C1.4 — The binding (retcon v0.2)
-**Locked (retcon v0.2).** The wolves are bound by craft maintained continuously **in Velleth**, in a deep chamber under the great Chantry, on a stone inscribed during the founding and never moved. The inscription is renewed daily by a hidden lineage. The binding's external face is the Chantry-fire (C1.10) — flame on the central tower, fed by vessel-oil drawn from the Chantry's dead. The smoke from the flame is the wolf-deterrent that makes the city habitable. **Velleth does not know the binding's mechanism.** Folk theology attributes the city's safety to the Maker's grace and Saint Velleth's eternal flame.
+### T1.7 — The Below
+A place beneath the Deep Underwall. Older than both peoples. *Author-canon detail in substrate §4.* In-world canon (what is reliably known to the small number of city characters who know anything): it is sealed; sealed places have their seals maintained; the Tribute is part of that maintenance, in some way that the cabal does not fully understand and treats as superstition while observing it. The Below has not been entered by a city-folk in living memory.
 
-`[FLAG — INFORMATION WALL]` enforced. Hael does NOT maintain the binding (prior canon was wrong). Hael has been empty for centuries; see C1.11.
-- *Author-canon underneath:* see `reference/substrate_bible.md` §8.
-- *Retcon note:* prior canon located the binding in Hael; the relocation puts it inside POV reach. See Retcon Log.
+### T1.8 — The Crown
+King **Feran III** (working name), ~64, twenty-eighth of his dynasty, dying. Knows the Tribute is real. Has carried the secret his whole reign. His heir is **Cael** (working name), age fifteen, raised to honor and rule, not yet told. Feran III dies on-page in book one (timing TBD; mid-book likely). His death precipitates the regency war between Wall and Bell.
 
-### C1.5 — The binding is thinning
-**Locked.** Slow, monotonic, observable to attentive Velleth POVs as second-order signs:
-- The Chantry-fire's smoke darkens, volume rises, the flame splits or gutters in weather it never used to gutter in
-- Wolf incidents at the perimeter intensify
-- Longing-sickness rises (more children walking into the forest)
-- Children of certain old Chantry-adjacent families (the hidden Loom-Warden lineages, unknown to mainstream) die younger than other Velleth families
-- The Tenders' (C1.10c) mortality rates and characteristic dreams worsen
+### T1.9 — Magic discretion
+The supernatural exists. It is regional, ritualized, contested, and never the political engine. Specific practitioners (Forest-folk **Stoneward**, Underwall folk-crones, certain Cleared Ring saints) do things that occasionally work in ways the empirical reading cannot fully explain. No magic system; no learnable powers from books; no on-page miracles that resolve plot. The reader will know more than any character; the author-canon (`substrate_bible.md`) is true; the in-world denial is the surface POVs operate within. See `world/rules_and_physics.md` §Magic discretion.
 
-The Chantry archives have records of all five trends but no one has cross-referenced them. The Archivist's book-two arc partly assembles them.
+### T1.10 — The 17-Year War and the Compact
+Two hundred and twelve years before the trilogy opens, Velleth and the Forest-folk fought a sustained war that nearly ended the city. It ended in a negotiated compact — unwritten, never officially acknowledged — that established the quarterly Tribute. The named Forest-folk who negotiated are unknown to the city; the named Wall-House lords are remembered in cabal-internal records.
 
-### C1.6 — All POVs are in Velleth
-**Locked, structural.** Hael is never a POV city. The reader experiences Hael only through Velleth eyes and through documents Velleth POVs eventually find. (Hael is uninhabited in present-day; see C1.11.)
-
-### C1.7 — Saint Velleth (the surface myth)
-**Locked.** The city's founding myth: Saint Velleth, a male saint, founder of the city and the Chantry. Hooded figure, depicted with **a single tree at his feet AND a flame above his head** (the halo-flame). Tomb in the great Chantry. Largest annual feast.
-- *Author-canon underneath:* there was no Saint Velleth. See `reference/substrate_bible.md` §7. The hooded figure was originally a woman bent over a small loom (the "tree at the feet" is the loom-corruption) with a flame above her head (the Stilling on the hill). Both substrate elements are recoverable to a careful eye in book three.
-
-### C1.8 — Eye-harvest is universal
-**Locked.** Every body the wolves leave is missing both eyes. No exceptions. No one in Velleth knows why; the Chantry has folk-theology about it (TBD).
-
-### C1.9 — The longing-sickness
-**Locked.** A condition afflicting Velleth's young. Sufferers are drawn toward the forest. Some walk in and do not return. Folk-medical, not understood by Crown or Chantry as systemic. Some families are repeatedly affected across generations.
-- *Author-canon underneath:* the wolves are calling specifically to descendants of the dead they contain. The longing-sick walk into the forest and are absorbed by the wolves. **They never reach Hael.** Velleth's belief that Hael receives them is folk-myth; Hael has been empty for centuries. See `reference/substrate_bible.md` §5.3.
-
-### C1.10 — The Chantry-fire (Saint Velleth's eternal flame)
-**Locked (new entry v0.2).** A great tower rises from the central Chantry; at its summit a perpetual fire burns. Has burned without interruption since the founding. Tended day and night by **the Tenders** (C1.10c). Fed by vessel-oil drawn from the sacristy jar (which is refilled across generations from the Chantry's honored dead — see C2.3). The flame's smoke drifts continuously over Velleth and the Cleared Ring, providing the wolf-deterrent that keeps the city habitable (see C1.1).
-
-Public name: **Saint Velleth's eternal flame.** Folk theology: the saint himself lit it at the founding; the city has tended it since.
-- *Author-canon underneath:* the flame is the binding's external face. The inscription on the binding-stone in the chamber below the Chantry produces the flame above through the Chantry's vertical mass. If the inscription falters, the flame thins. See `reference/substrate_bible.md` §8.
-
-### C1.10b — The seventh
-**Locked (substrate-keyed; in-world canon: hidden).** *Author-canon entry preserved here for cross-reference.* The wolves' true number is seven, not six. The seventh exists, Stilled but not destroyed, in a chamber on the hill across the plain (in present Hael). Inert. Partially aware. Held in arrested state by the Founder's Stilling-craft. **The cities do not know.** The cultural rhythm of seven-as-canonical-number (C2.x) preserves the trace; the wolves' "six" is the singular discordant note. See `reference/substrate_bible.md` §4.6, §5, §9.
-
-### C1.10c — The Tenders
-**Locked (new entry v0.2).** A low-status sub-order of the Chantry, distinct from the three major factions (C2.4). Recruited from poor families; the work runs in lineages. They tend the tower-flame day and night, carry vessel-oil up the steps, refill the brazier, watch for guttering. The order keeps its members illiterate by tradition.
-
-Costs of service, visible to all of Velleth:
-- The smoke-cough (chronic respiratory disease; most Tenders dead by their late forties)
-- Eye damage (older Tenders are half-blind)
-- Skin and hair damage (burn-marks, thinned hair, warped nails)
-- Premature aging (at forty they look sixty)
-- The Tender-dreams — they wake speaking in voices not their own, naming people they never knew. The order calls this *the saint's grace*.
-
-Folk usage: *the smoke-people* — the city knows them by smell, by cough, by appearance.
-- *Author-canon underneath:* the Tender-dreams are mediated communion with the dead whose vessel-oil they breathe. See `reference/substrate_bible.md` §8.5.
-
-### C1.11 — Hael is empty
-**Locked (new entry v0.2; substrate-keyed). In-world: this fact is unknown to Velleth.** Hael, the city across the plain, is uninhabited and has been for ~200–300 years. The walls stand; the streets are silent; nothing alive is there. Velleth has no way to know — the cities have been mutually unreachable since ~ -570 (C1.2).
-- Velleth's three core beliefs about Hael are wrong: (a) Hael is the older protector-city — false; the cities were founded simultaneously, around pre-existing alliance settlements; (b) Hael maintains the binding — false; the binding is in Velleth (C1.4); (c) Hael receives the longing-sick — false; the longing-sick are absorbed by the wolves before they reach the plain.
-- The dawn smoke Velleth has watched for six centuries is a natural geothermal vent on the hill (independent of the binding, the wolves, and any inhabitant action), not funeral pyres.
-- *Author-canon underneath:* see `reference/substrate_bible.md` §6. Hael is the empty tomb of the Stilled seventh; its archive is intact in a sealed vault.
+### T1.11 — Both peoples are migrants
+*Author-canon. In-world unknown to all characters in book one.* Both peoples arrived on this continent. Forest-folk arrived ~3000 years ago in a deliberate migration to contain the Below. Velleth's Founding ~3000 years ago was an unrelated migration that, by accident or compulsion, built the city directly atop the Below's nearest surface point. The Below predates both. *(Locked as Tier 1 because the trilogy's deepest reveal depends on it; never narrated until book three.)*
 
 ---
 
 ## Tier 2 — Soft Canon
 
-Updatable with a note.
+### T2.1 — Wall Houses (six)
+Six great houses whose wealth and military commissions are tied to the wall, the gates, the courier-guild, and the Tribute. Names TBD (working session pending); functions:
+- The senior Tribute-running house (cabal core)
+- The senior gate-keeping house (controls the Outer Pale's main gate)
+- The senior courier house (controls the Iron Road licensing)
+- Three lesser houses with mixed functions and varying knowledge of the Tribute
 
-### C2.1 — "Wolves" is the cities' name for them
-The actual species *wolf* exists in this world but is rare. The name has been used since the founding because no one needed a different one.
+### T2.2 — Bell Houses
+Inland houses: agricultural, milling, the inner-city religious order. Less compromised than the Wall Houses, less powerful, more numerous (~14 in Velleth proper, more across the Clearing). Most do not know the Tribute exists. Their political instinct is reform — restrict the Wall Houses, return the Crown to "honor."
 
-### C2.2 — The Founder's deathbed statement
-A sealed statement exists in the Hael archive (in a vault adjacent to the seventh's chamber). Recovered by an Archivist POV in book three after a Walking Forsworn POV reaches Hael along one of the seven routes (made marginally crossable by the binding's degradation late book two / book three). **Contents include the Founder's full account of the working, her sister, her recognition-key choice, her killing of the seventh, her refusal to lead, and her acknowledgement of the two-city split as already-emerged at her death.** Other contents TBD.
+### T2.3 — The Chantry
+Religious authority. Doctrinally committed to the Forest-folk being cursed humans (the **Pale Doctrine**). Politically aligned with the Bell Houses, institutionally older. The High Chantor knows about the Tribute and treats it as an embarrassment that does not, formally, exist.
 
-### C2.3 — Vessel-oil, dual purpose
-Vessel-oil is preserved oil drawn from honored Chantry dead, kept in a stoppered ceramic jar in the sacristy and refilled across generations. It has two recognized uses:
-1. **The Communion of Return** — a measure baked into the funeral return-bread by Chantry bakers. Most participants do not consciously think about what the oil is. The Hierarch and senior priests know but consider it tradition. Mainstream theology treats the bread as symbolic.
-2. **The Chantry-fire's fuel** — carried up the tower by the Tenders to feed the flame. Public knowledge that the flame is "the saint's oil"; the connection between *funeral oil* and *flame fuel* is folk-known but mostly not articulated.
+### T2.4 — The Astronomers' Guild
+Small, harassed, empirical. Has been quietly cataloguing Forest-folk anatomy from corpses and Tribute leftovers for sixty years. Their archive is the closest thing the city has to truth about the two peoples. Protected by exactly one Wall House (TBD which) and the dying king's tolerance.
 
-The Hierarch's party retains both uses out of conservatism. The Reformist movement is increasingly arguing the literal substance is unnecessary in the Communion (see C2.4 / Tier 1 stakes). The Old Observance considers the oil the heart of the sacrament and the city's protection.
+### T2.5 — The Underwall hierarchy
+Run institutionally by the Crown's prison-warden (a Bell-House appointee) and shadow-run by the **Cellarmaster** — an uncrowned figure of Wall-House contract who controls the Tribute pipeline. Owed favors by every Wall House. Name TBD.
 
-### C2.4 — The three Chantry factions
-**Hierarch's party (orthodox-moderate, dominant).** Backed by Crown. Treats the Communion's oil as symbolic continuity but preserves the practice from conservatism.
+### T2.6 — The Forest-folk: three factions
+- **Keepers**: maintain the bind. Believe the Tribute work matters and Velleth's growing volume of unmarked dead overwhelms it. Reluctantly voted with Returners this season as warning.
+- **Returners**: refuse the bind. Believe the city must be diminished or destroyed. Squeezed the Iron Road. Refused the Tribute. Currently the council majority.
+- **Quiet Ones**: withdraw. Believe the bind cannot hold and one should be elsewhere when it fails. Smallest faction, growing.
 
-**Reformist movement (pre-rationalist, growing minority).** Urban, literate, lay + small priesthood. Argues unexamined ritual needs theological re-examination. Currently focused on removing the literal vessel-oil from at least the regular Communion. **Most don't know about the oil's nature; a few archive scholars are beginning to suspect.** The reformist project is, unwittingly, an apocalypse-trigger — if they fully win, the binding loses its fuel supply and the city falls. *They do not know they are in a fight against the binding.*
+### T2.7 — The Stoneward
+A small hereditary order among the Keepers, carrying knowledge of the Below and conducting the closest passage-work to it. Long Below-proximity has visibly shaped some of them. Appear uncanny to city POVs. They are not magicians. *(Author-canon detail: substrate §3.6.)*
 
-**Old Observance (traditionalist-mystic, marginal sub-order ~300).** Knows about the oil's funeral function and considers the flame the heart of the city's protection. Some inner-circle adepts know more (see C2.6).
+### T2.8 — The boy-king's likely regency
+Cael's accession will be contested. Wall-House regency (preserves the cabal) versus Bell-House regency (prosecutes it) versus Chantry regency (dissolves it through ritual). Likely outcome: messy multi-faction council with no clear regent, which the Wall Houses are best-positioned to game. The boy-king's actual character is TBD.
 
-### C2.5 — The Forsworn's three branches
-Wall Forsworn (largest, garrison). Ring Forsworn (cleared-ring patrol, highest casualty rate, develops dreaming-sickness / forest-tongue). Walking Forsworn (~30, enter forest in groups of four along **seven established routes**; have not reached the forest's outer edge in three hundred years). The seven routes' substrate origin is the original alliance scout paths through the working site; the seventh route's terminal — never reached in living memory — is the hill across the plain.
+### T2.9 — Forest-folk physical traits
+On average: shorter (avg ~5'2" male, ~4'10" female), broader, heavier-shouldered, longer arms relative to torso. Skin tones tend darker. Hair coarser. Brow ridges heavier. Eyes adapt to dark faster than city-folk eyes (measurable in Astronomer notes). Variation within Forest-folk populations is wide — Stoneward are sometimes more changed than baseline; outer-clan Forest-folk are sometimes nearly indistinguishable from short city-folk.
 
-### C2.6 — Hidden Loom-Warden lineages (the binding-tenders)
-Three or four families in Velleth descended from the original priesthood who stayed in the valley after the working. Mostly within Old Observance circles. **Their secret real purpose is the daily inscription of the binding-stone in the chamber under the Chantry.** They access the chamber through hidden ways the Chantry's mainstream does not know. They believe it is ancestor-craft; the deep knowledge of what it does has decayed across centuries.
-
-The work consumes them. Their families bury more young adults than other Velleth families. Folk explanation: *old-family frailty*. Mainstream Chantry treats the lineages as quaint Old Observance traditionalists.
-- *Author-canon underneath:* see `reference/substrate_bible.md` §8.6. The Old Observance's structural purpose is to shelter these lineages and preserve the vessel-oil ritual. See §8.7.
-
-### C2.7 — Seven as the cultural number
-The Chantry's liturgical structure and Velleth's civic rhythms run on seven. **Seven liturgical hours** of prayer, marked by **seven bells** in the Chantry tower. **Seven major saint-days** in the year. **Seven canons** in the Old Observance ritual cycle. **Seven days** for the Communion of Return after a death. **Seven gates** in the original Velleth wall (most long bricked-up). **Seven names** traditionally given to a child across the rites of life. **Seven Walking Forsworn routes** (C2.5). The wolves' six is the cultural anomaly nobody articulates as anomalous.
-- *Author-canon underneath:* see `reference/substrate_bible.md` §9. Original-people cosmology held seven as the canonical count for completion. The wolves were originally seven (C1.10b); the Chantry's lie about six was specifically constructed to obscure the seventh.
+### T2.10 — Forest-folk language
+Unrelated to any city tongue. The trade creole at the Marker Stone is mercantile, ~1,000 words, no metaphysical vocabulary. Forest-folk speakers in Velleth captivity (Marsa is the only known) have learned city tongue; few city-folk have learned Forest-folk tongue, and those who have — Astronomers, mostly — have only recorded fragments.
 
 ---
 
 ## Tier 3 — Working Assumptions
 
-May be overwritten silently. Logged here for reference.
+### T3.1 — Forest-folk daily life
+Believed: dispersed clan-bands, build in wood and earth, leave little stone, oral memory, no central authority. Verify in Forest-folk culture session.
 
-### C3.1 — Velleth's gendered politics
-Misogynistic medieval baseline. Downstream of the founding lie about the Founder's gender. Standard medieval gendered division of labor: women in domestic, market, midwifery, weaving, brewing, Chantry charity, and certain guild auxiliaries. No mystical listening orders or specific female wall-watch — wall-duty is the Forsworn's Wall branch (men, mundane).
+### T3.2 — Velleth's continent
+Believed: the continent has other kingdoms, accessible by sea via Hael; they are abstract to Velleth-folk and do not appear on-page in book one. Confirm/refine in geography session.
 
-### C3.2 — Velleth architecture
-Steep roofs, shallow eaves (smoke flow over rooflines, water-shedding); narrow streets channeling the Chantry-fire's smoke at street level; stone construction predominant; Chantry tower as height-anchor (no private building rises above the Chantry's lower gallery — Crown ordinance). Cellars are normal and necessary in a closed-economy society (root cellars, ice cellars, wine, grain reserves). The city has the full architectural texture of a fortified medieval stone city — see `world/culture_and_daily_life.md` for the Citadel, Plaza, district map, river, walls and gatehouses, and other major buildings.
+### T3.3 — Underwall population dynamics
+Believed: ~16,000–20,000 in the Underwall at any given time; turnover via deaths, releases (rare), Tribute. Numbers worth pinning before any prison-scene work.
 
-### C3.3 — Hael (as Velleth perceives it)
-Velleth thinks Hael is an inhabited sister-city: **older, prosperous, healthy; pyres burn clear every dawn; citizens look happy from afar; receives the longing-sick; maintains the binding by means Velleth doesn't ask about.** All of this is wrong. Hael is empty (C1.11), the binding is in Velleth (C1.4), the dawn smoke is geothermal, and the longing-sick never reach the plain. The four-fold information wall is the trilogy's largest reveal-engine.
+### T3.4 — The other clearings
+Believed: ~12 clearing-settlements across the continent, all smaller than Velleth, all dwindling. Velleth is the last great one. Most inhabitants of distant clearings have never seen Velleth; their relationship to the Forest-folk is locally negotiated.
 
-### C3.4 — Forsworn motto and routes (literal corruptions)
-Motto *We go where the city does not* descends from an alliance soldier's oath. The seven Walking routes are original alliance scout paths through the working site. None of this is known in-world.
+### T3.5 — The river
+Believed: enters the Clearing from the deep forest at the west; exits to the southeast; provides drinking water, fish, mill-power, sewage flow into the Upper Underwall. Does not reach Hael. Forest-folk control the river's source. The river has not been weaponized in living memory.
 
-### C3.5 — The Cleared Ring
-~100 paces wide, kept *bare of vegetation by* the Cutter Guild, but bare *because* the ground is doubly wounded:
-1. The alliance felled the standing dead (substrate §S4.0 / §S1.3.1) of the original-people grove to industrialize the atelier across decades preceding the working. Standing dead were cut for structural timber and atelier expansion. The ground absorbed the violence.
-2. Body-craft residue from the working itself (seven beasts' worth of processed dead, worked into the soil over two seasons in -600).
-Vegetation does not thrive in this doubly-wounded ground. The Cutter Guild's role is residual maintenance. Folk theology: *Saint Velleth blessed the ground against the wolves*. The truth is older and worse — the alliance erased ancestors here twice over.
-
-### C3.6 — The forest is giant and silent
-The forest surrounding Velleth is composed of giant trees — sequoia/redwood-scale, ~200–300 feet tall, trunk circumferences of 30–60 feet, ages reaching multiple millennia. The canopy hundreds of feet above creates permanent deep shadow at floor level even at noon; only shafts of dim green light penetrate. The forest reads as a vast natural cathedral. **Velleth is dwarfed by its own forest** — the Chantry's tower is the only human structure that competes with the trees in scale.
-
-No birds, no small fauna, no game. Normal tree species in unprecedented size. The wolves have hunted the forest empty over centuries; the silence is also weighted by the trees themselves (substrate: standing dead — see substrate_bible.md §S1.3.1). Walking Forsworn navigate by named great trees with substrate-corrupted Loom-Warden names: *the Hunched Mother, the Three Brothers, the Hollow, the Sister-Tree, the Watcher* and others (TBD full catalogue). The seventh route's terminal — never reached in living memory — is the great tree at the forest's outer edge facing the plain.
-
-In-world Velleth simply calls it *the forest* (no other forest exists in their world); poetic usage *the great wood* or *the standing wood*. Original-people term [TBD: substrate-recoverable; recommend *the Standing*] referred both to the trees and to the dead who stand through them.
-
-### C3.9 — The night sky and Velleth's constellations
-The sky over Velleth is its own — distinct constellations and named star-patterns, no familiar Earth-zodiac. Five named constellations carry minor cultural function:
-- **The Hooded Saint** — dim cluster low in the north, prayed to during the longest night (the saint's vigil); Chantry attributes it to Saint Velleth himself.
-- **The Two Sisters** — twin bright stars, marker of the harvest. Substrate origin: a Loom-Warden lineage's ancestor-pair, name lost.
-- **The Burning Tree** — tree-shape with a faint streak ("tail"); Old Observance ritual fragments name it. Substrate origin: original-people sky-watchers, meaning lost.
-- **The Walker** — low winter constellation, used by Walking Forsworn for orientation. Substrate origin: corrupted alliance scout-name for the same pattern.
-- **The Mouth** — small ring of dim stars, named after the hill's geothermal vent (which the original peoples sky-watched from). Folk Velleth has only the name; the original meaning is lost.
-
-These are atmospheric pegs for prose work. **No invented physics.** Just stars.
-
-### C3.7 — Velleth's clearing — a closed feudal landscape
-The clearing extends roughly 8–12 miles in radius from Velleth's wall (further on the Hael-side toward the plain). Total area ~200–400 sq miles, bounded by the giant forest. The clearing comports a full medieval feudal society:
-
-- **Velleth city** (walled, ~3–5 sq miles, population ~25,000–40,000): seat of the Crown, the great Chantry, the Forsworn barracks, all major guilds, the great market, the urban artisans and merchants.
-- **Crown estates** scattered through the clearing — directly held by the Crown, tax-bearing, occasionally functioning as preserved hunting parks (the clearing has been managed across centuries; some wild fowl and deer survive within it, in stark contrast to the gameless forest).
-- **Noble manors with attached hamlets** — 15–30 such, scattered through the clearing. Each manor: walled core, mill, sub-Chantry chapel, peasant population tied to the land, retreat space for hamlet folk during wolf-incidents. The manor lords are the Crown's vassals and the political constituency of both traditional and Reformist nobility.
-- **Free hamlets** — smaller agricultural settlements without a noble overlord, paying tax direct to Crown.
-- **Markets**: Velleth's great market (weekly + saint-day fairs); each manor with a small designated-day market.
-- **Guilds** operating inside Velleth: bakers, weavers, smiths, leatherworkers, masons, the Cutter Guild, the Tenders' order (Chantry sub-order), and others (TBD full register).
-- **Roads** maintained by the Crown across the clearing connecting Velleth to the manors. Smoke-saturated near the city; smoke-marginal at the outer edge near the forest.
-
-**The closed-economy fact still holds.** The forest extends miles in every direction; only the Hael-side breaks into plain, and the plain leads only to an empty city. **Velleth has been a closed economy for six hundred years.** All trade is internal. **Material culture has become internally elaborate** — extraordinarily refined craftsmanship in domestic materials (cloth, leather, ceramics, worked metals from the clearing's own modest mines) — with no foreign exotica. *Pepper, cinnamon, sugar, silk* do not exist in Velleth's vocabulary. Spices are limited to herbs that grow in the clearing. No imports. No game (forest = wolves). Some specific kitchen-garden crops carry old names with original-people roots — survivals (TBD).
-
-**Substrate note:** different parts of the clearing sit on substrate-significant ground without knowing. The original alliance atelier was larger than Velleth city's footprint — support workshops, slave quarters, alliance overseer estates, and ritual sites occupied what is now scattered manor land. Specific manors may sit on old slave quarters, old grove-sites, old worker housing, with foundations of polished bone in their walls (per `reference/survivals_index.md`). Traditional noble houses are partly descended from original alliance overseers; Reformist-leaning houses partly from later collaboration-era mixed bloodlines and non-alliance immigrants.
-
-### C3.11 — The world ends at the forest
-Velleth has no concept of foreigners. No traveler has crossed the forest in living memory. No foreign visitor has reached Velleth in the city's known history. The Chantry's geographic records show the clearing in detail, the forest as a uniform symbol, the plain in sketch, and beyond — nothing rendered. **Velleth's mental geography ends at the forest's outer edge.** Folk-stories about *the outside* exist but are not coherent; mainstream Chantry has no doctrine on what is beyond. Hael across the plain is the only *elsewhere* anyone genuinely believes in, and even Hael is more sentimental than real. Six centuries of closed evolution in language, dress, music, craft, theology, foodways — Velleth has converged on its own forms with no external pressure. **The trilogy's stakes are total because the city is total.** There is no escape, no foreign aid, no elsewhere to flee to.
-
-### C3.12 — Storm-nights and wolf-incidents
-The Chantry-fire's smoke is a deterrent, not a hard barrier. Heavy storms disperse it. When prevailing weather is set to clear smoke from the perimeter, the Crown raises alarm: doubled Forsworn watch, signal-fires lit at the bricked gates and watchtowers, citizens indoors after dusk by ordinance, manors bring hamlet-folk inside walled cores. The Saint's Vigil is a known annual stress-window. Velleth's history records named *wolf-nights* — dated disasters where the perimeter failed for hours and the wolves reached the wall or beyond (*the Long Storm of [TBD year]*, *the Vigil that Failed*, others — 3–5 historical incidents in folk memory, named, retold across generations). Wolf-nights are increasing in frequency as the binding thins; the rate of increase is part of the trilogy's clock.
-
-### C3.13 — The forest as cathedral (thematic)
-Visually and structurally, Velleth's giant forest reads as a vast natural cathedral whose roof is hundreds of feet above the floor. Columnar trunks 30–60 feet thick rise into vaulted canopy; light beneath is dim green, filtered. **Velleth has two cathedrals:** the Chantry of stone (human, central, lit) and the forest of standing dead (the wolves', surrounding, dim). The two face each other across the Cleared Ring; the wall sits at the threshold of the wolves' cathedral. The trilogy never says this explicitly; the imagery is recoverable.
-
-### C3.10 — The meteor strike (recent — book one inciting event)
-A meteor struck the deep forest at the trilogy's opening, witnessed by multiple POVs. Visible from Velleth as a streak of light across the night sky, a thunderlike sound, an hours-long faint glow in the strike's direction; by dawn a smoke-plume rises from the forest interior, and **a small bright wound has opened in the canopy**, visible from Velleth's tallest towers as a new piece of sky.
-
-**The meteor is not coincidence.** It is a recurring fall on a long cycle of roughly six hundred years. Original-people sky-watchers at the hill recorded the previous strike. **The previous strike fell at the founding, within weeks of the working.** The alliance read it as the Maker's sign authorizing the working; the Founder, on the hill, saw it as her plains-nation had taught her: the return of a known thing.
-
-The meteoric body carries unusual metal — meteoric iron with body-craft properties (stays warm longer than ordinary iron, takes inscription unusually well, accepts Loom-Warden inscriptions where terrestrial iron does not). **Original-people Loom-Wardens used meteoric iron from previous falls for the most sacred body-craft implements.** The Founder's tools that performed the Stilling almost certainly included meteoric-iron components. Some surviving meteoric implements exist in present-day Velleth as relics in Old Observance lineage chapels, kept as *saint's metal* — composition unknown to mainstream.
-
-**The new fall is the first fresh meteoric material in six centuries.** The Walking Forsworn captain reaching the strike-site finds fragments of metal that, brought back, the Old Observance and the Archivist (independently) recognize from old records. **The trilogy's central refusable question becomes: can the Stilling be repeated with the new material?**
-- *Substrate answer (never confirmed in-world):* probably not; the act used itself up; the cosmological window closed in -600.
-- *In-world:* characters confront the question. Some believe the new metal is the answer to the wolves. Others suspect or know it isn't. The trilogy refuses to land.
-
-The cycle is implied without being articulated. Old plains-nation sky-watching records (recoverable from Hael archive late book three) note the previous fall and a star-pattern that may have predicted it. Chantry archives have records of the founding-era fall as *Saint Velleth's star*. The folk children's hymn *the saint's lamp* preserves a fragment about a star *that fell when the saint stood and falls when he tires*. The reader pieces it together; the trilogy never confirms whether the next return in another six hundred years marks anything specific. **The cycle continues regardless of human meaning.**
-
-The strike-zone is on the seventh Walking Forsworn route, on or near the route's terminal great tree at the forest's outer edge facing the plain — the route Forsworn have been unable to complete in three hundred years. **The meteor opens that path.** The Walking Forsworn captain who reaches the strike-site is the first man in three centuries to walk the seventh route to its end and see the plain.
-
-Every faction interprets:
-- **Crown:** demands investigation (precious metal? holy object? threat?) and tasks the Walking Forsworn.
-- **Hierarch's party:** ritual response — the Maker's sign, requiring saint-day liturgical observance.
-- **Reformist movement:** evidence of natural cosmology requiring rational study; demands an archive search for prior meteor records.
-- **Old Observance:** senses something deeper is wrong; inner-circle adepts privately note the strike's coincidence with the Daughter's return AND recognize the metal from their relics.
-- **Forsworn:** receive deployment orders; the captain (Slot 3) goes.
-
-The meteor is the trilogy's mechanism for re-opening the cross-plain crossing. Book one ends with the captain reaching the strike-site and seeing the plain. Book two: attempting the plain crossing. Book three: a POV reaches Hael via the seventh route + plain crossing.
-
-### C3.8 — The two columns
-Two columns of smoke rise across the plain at every dawn. Velleth's, from the Chantry tower (oil-fed flame). Hael's, from the natural geothermal vent at the empty city's peak. They face each other. Anyone tall enough in Velleth (the wall, the tower itself, the upper Chantry galleries) can see both at once. Velleth has been reading Hael's column as funeral pyres for six centuries. The columns are categorically different phenomena that look identical at distance.
+### T3.6 — Refugee dynamics
+Believed: outer Cleared Ring villages have been losing population for two decades to forest pressure; refugees pile inward; Velleth proper has absorbed ~30,000 refugees in the last fifteen years, straining the Underwall (debtors-from-refugees) and the food supply.
 
 ---
 
-## Retcon Log
+## Retcon log
 
-### v0.2 — 2026-04-28
+*(empty — v1.0 is fresh)*
 
-**Retcon C1.1 (Day/Night Rule).** Prior canon: "The wolves cannot tolerate full direct daylight in the open." Revised: the wolves cannot tolerate the smoke of the Chantry-fire. Astronomical daylight is a marginal contributing factor only. The smoke is the primary deterrent; the forest stays wolf territory because the canopy seals smoke out. Reason: the prior framing left the wolf-physics floating without a substrate cause and could not explain why the Cleared Ring (in shadow at dusk) was wolf-free. The smoke-deterrent mechanism integrates with the binding-craft and gives the trilogy a visible, fragile, narratively-central artifact (the Chantry-fire).
+---
 
-**Retcon C1.4 (binding location).** Prior canon: "The wolves are bound by craft maintained continuously in Hael." Revised: the binding is maintained in Velleth, in a chamber under the great Chantry, by the hidden Loom-Warden lineages. Hael holds nothing structural; Hael has been empty for centuries. Reason: the most magically significant artifact in the world being inside an unnarrated city was a structural flaw. Relocating the stone into Velleth puts the trilogy's deepest object inside POV reach and makes a Velleth-internal book-three climax accessible.
+## Open canonical questions (carried)
 
-**Expand C1.7 (Saint Velleth iconography).** Added: the saint is depicted with a flame above his head in addition to the tree at his feet. Reason: substrate-recoverable double-corruption (loom + Stilling) lets the iconography itself function as a reveal in book three.
-
-**New entries: C1.0 (the Maker), C1.10 (the Chantry-fire), C1.10b (the seventh), C1.10c (the Tenders), C1.11 (Hael is empty), C2.6 (hidden Loom-Wardens as binding-tenders), C2.7 (seven as cultural number), C3.7 (Velleth autarkic), C3.8 (two columns).**
-
-**Expanded entries: C1.5 (binding-thinning warning signs), C2.3 (vessel-oil dual purpose), C2.4 (Reformist apocalypse-trigger), C2.5 (Walking routes' seventh terminal is the hill), C3.3 (Velleth's beliefs about Hael are all wrong), C3.5 (Cleared Ring substrate-saturated).**
-
-**No prior scenes depend on the retconned elements** (canon was v0.1 and no prose existed). Cost of retcon: zero scene-rewriting required. Retcon completes the substrate-canon coherence pass.
+- **Q1.** Names for: the six Wall Houses, the high Bell Houses, the Cellarmaster, the High Chantor, the Senior Astronomer, the senior Stoneward, the negotiated-compact figures, the river, the river's mouth-port. Naming session pending.
+- **Q2.** The exact nature of the Below in author-canon. Working hypothesis (substrate §4): folded geometry + vein of unnamed materials + earlier civilization's worked architecture, sealed by joint Forest-folk-and-deep-time work. Lock before any deep-Underwall scene work.
+- **Q3.** Forest-folk leadership structure: how is the council that voted to refuse the Tribute composed? How are Keepers/Returners/Quiet Ones represented in it? Forest-folk culture session.
+- **Q4.** What specifically the Returners are doing on the Iron Road. Coordinated ambushes by which clans? With what weapons (their stated rule against unritable killing is being broken)? Forest-folk motives session.
+- **Q5.** The Stoneward's actual practices. What does passage-work look like? Where does it happen? How long does it take? Forest-folk culture session.

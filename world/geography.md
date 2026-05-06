@@ -1,56 +1,96 @@
 # Geography
 
-## Velleth [TBD: name]
-The forest city. Walled, built in a wide artificial clearing within an ancient forest, on the working site of -600. All POVs are here.
+The world is a single large continent and adjacent seas. Most of it is irrelevant to the trilogy. The relevant geography is **the Clearing**, **the Iron Road**, **Hael**, and **the forest**. Loaded on WORLDBUILDING and SCENE prompts.
 
-**Skyline:** dominated by the central great Chantry, whose tower bears the perpetual flame (Saint Velleth's eternal flame; canon C1.10). The flame is visible from anywhere in the city. Beneath the Chantry, in a chamber predating the Chantry's construction, lies the binding-stone (canon C1.4) — but no one in the mainstream Chantry knows.
+---
 
-**The clearing extends beyond the Cleared Ring.** Beyond the bare working-ground (~100 paces wide, see Cleared Ring below) is ordinary land — fields of grain (wheat, rye, oats), orchards (apples, pears, plums), pasture, kitchen gardens, livestock kraals. Workers go out at dawn, work the daylight, retreat behind the wall by dusk. Some kitchen-garden crops carry old names with original-people roots — survivals (TBD: which crops).
+## The Clearing
 
-**No overland trade.** The forest extends miles in every direction; the only break is the Hael-side plain, leading to an empty city. **Velleth has been a closed economy for six hundred years.** Population capped at the clearing's carrying capacity (TBD: ~30,000–60,000). No game (forest = wolves). No imports.
+An oval gap in the continental forest, ~20 miles east-west by ~16 miles north-south. Artificial in the sense that it does not naturally exist; the forest reclaims abandoned land within a generation. Maintained by Velleth's continuous occupation, militia patrols, and active forestry on the perimeter. The largest clearing on the continent.
 
-**A river runs through Velleth** [TBD: name], providing water and some fish; the river enters and exits the clearing under arched stone where it crosses under the wall, with iron grates at the forest-edge boundaries to keep what's in the forest from coming in by water. **The river's source is unknown.** It originates somewhere in the forest's interior; no living person has traveled to its source. Folk-stories say *mountains beyond the forest*, *the saint's spring*, *a lake of weeping*. Reformist scholars have tried to calculate a likely source from flow rates; the answer is *somewhere nobody can reach*.
+### The Outer Pale
+The Clearing's perimeter — earthworks, palisade in some sections, a low stone wall in others, fortified watchtowers every ~1,500 paces. Manned by Wall-House militia and conscript draftees. The Pale has receded over the past century: outer farmsteads abandoned, the old Pale's stones used to build a new inner ring. Three named gates handle perimeter traffic: **East Gate** (the Iron Road exit), **North Wood-Gate** (forester traffic), **South Mill-Gate** (river-bound). Lesser sally-points exist for militia rotation.
 
-**TBD:** layout of districts, market locations, Crown's seat, Forsworn barracks locations, the river's name, specific old-name surviving crops.
+### The Cleared Ring
+The agricultural belt between the Outer Pale and the Mid Wall. Grain (rye, barley, oats), legumes, orchard fruit, river-meadow pasture, several Bell-House manor villages of 500–2,000 souls each. Six or seven such villages, some old enough to predate the current Mid Wall. The Ring's interior roads are paved in stone in the centers, dirt in the margins. Distance from the city's center to the Outer Pale East Gate is ~9 miles by road.
 
-## The Cleared Ring
-A ring of bare ground around Velleth's wall, ~100 paces wide. **Bare because the ground is saturated with body-craft residue from the working** — seven beasts' worth of processed dead worked into the soil over two seasons in -600. Vegetation does not thrive there; what little emerges is sickly. The **Cutter Guild** does residual maintenance — pulling thin grass, cutting back where ordinary forest tries to creep in from outside the working ground's reach. Folk theology: *Saint Velleth blessed the ground against the wolves*. The truth is older and worse.
+### The Mid Wall
+Older inner wall, dating to the post-17-Year-War rebuild. Encloses the city proper plus immediate suburbs (~5 miles diameter). Stone, three storeys high, three named gates aligned to the Outer Pale gates. The Mid Wall is the wall most Velleth-folk think of when they say "the wall." Formal city limits are this wall.
 
-Smoke-saturated in good weather (from the Chantry-fire — see canon C1.1, C1.10), making it daylight-zone for travel. Wolf territory at dusk only when wind disperses smoke unusually.
+### Velleth Proper
+The walled city inside the Mid Wall. ~200,000 population. The river divides it into a North Bank (older, denser, Wall-House quarters, the Crown's keep) and South Bank (newer, Bell-House quarters, the Chantry's central seat, the Underwall's principal shafts).
 
-**TBD:** the Cutter Guild as institution — size, status, relationship to Crown and Forsworn, apprenticeship rituals (substrate candidate: rituals preserve original working-priesthood gestures, unrecognized).
+### The City Wall
+Innermost wall — the original Founding-era fortification, encloses the **Old Quarter** (~1.2 miles diameter). The Crown's keep, the High Chantry, the Astronomers' Guild seat, the highest Wall-House compounds. The City Wall is mostly ceremonial — its gates have not been closed for war in two centuries.
+
+### Districts of note (selected; full district map TBD)
+- **The Crown's Keep** (Old Quarter, North Bank): walled, moat-fed by the river. ~3,000 occupants.
+- **The Underwall mouth** (Old Quarter, South Bank): the principal shaft entrance — the **Mouth of Salt**, originally a salt-storage pit, now the formal prisoner-intake point. Other shafts exist in many districts.
+- **The Bridges:** four named bridges across the river within the Mid Wall. The **Old Bridge** is City-Wall-spanning, ceremonial. The **Mason's Bridge**, **Saltbridge**, and **Fish Bridge** carry working traffic.
+- **Tallow Row:** North Bank artisan district — the city's tallow-and-wax trade. Powerful in the older economy, sliding now under Hael oil-imports.
+- **The Pale Quarter:** Mid-Wall-adjacent slum district near East Gate, where most refugee-arrivals from outer clearings settle. Densely populated, undergoverned. Many Underwall-bound originate here.
+
+### The river
+Enters the Clearing from the deep forest through the **West Cataract** (forest-controlled territory; no city presence beyond a single masonry breakwater). Runs east through Velleth proper; exits via the **South Mill-Gate** as a tributary. Does not reach Hael — flows southeast into a marshy lake that drains into the sea ~140 miles south of Hael's peninsula. The river is the city's drinking water, sewage carrier, and mill-power.
+
+---
+
+## The Iron Road
+
+A 60-mile paved road from Velleth's East Gate to Hael's western gate, running through dense forest. Maintained for ~3,000 years; rebuilt twice in living memory. Three fortlets (Stone-One, Stone-Two, Stone-Three) at roughly equal spacing — each garrisoned by a Wall-House militia of ~30 men, supplied weekly by short-run convoys.
+
+### Convoys
+Standard convoys: 6–14 wagons, 40–80 armed escorts, 5–9 day round trip in good seasons. Weekly historically; biweekly recently; sporadic now. Convoys carry: merchant goods (Hael-bound textiles, Velleth-bound oil, salt, exotic foods), Crown letters, courier-guild parcels, licensed travelers. Common-folk emigration is restricted — passage-passes are issued by the Crown's road-warden (a Wall-House office) at a fee, with quota.
+
+### The road's decline
+A generation ago: monthly convoys, mostly safe.
+Twenty years ago: weekly when seasons permit, occasional ambush.
+Five years ago: weekly with losses; insurance rates tripled.
+Now: the last three convoys badly mauled. The courier-guild has formally suspended licenses. The Crown is officially denying the suspension and pressing the guild. The road is, in practice, closing as book one opens.
+
+The closure pattern is suspicious. Old ambush points have shifted; new ambushes have occurred in unprecedented places; the Forest-folk striking the road are using approaches the city cannot model. *(Author-canon: the Returners are coordinating clan strikes across what was previously divided territory. The city does not see this because it does not believe the Forest-folk capable of clan-spanning coordination.)*
+
+---
+
+## Hael
+
+A small port-city on a roughly triangular peninsula ~60 miles east of Velleth and another ~10 miles east of the Iron Road's terminus, jutting out into the **Eastern Sea**. Walled. Population ~30,000–40,000, half its size of a century ago.
+
+### Function
+Velleth's trade outlet. Hael imports continental goods (oil, salt, textiles, exotic foods) by sea and re-exports to Velleth via the Iron Road. The reverse direction is thinner — Velleth exports tallow, manufactured goods, salt-cured fish from the Mill-Gate fisheries. Hael's hinterland is the peninsula itself plus a thin coastal strip, mostly fishing-villages.
+
+### Politics
+Ruled by a council of seven merchant-houses (named TBD). No king. The council has been quietly preparing for Velleth's decline for decades. By book two, when the Iron Road is functionally dead and Velleth is in regency war, Hael's council moves to formally annex the road's eastern half — making the road "Hael's road" — and attempts to renegotiate trade terms from a position of leverage.
+
+### Refugee policy
+Hael will accept skilled-trade refugees from Velleth (specifically: certain artisan guilds with Hael-equivalents, some Astronomer-trained physicians, certain Bell-House cadets with merchant-marriage prospects). Hael will *not* accept Velleth common-folk, the maimed, or refugees from the Pale Quarter. This policy is open and known in Velleth, contributing to popular bitterness.
+
+### POV access
+**No Hael POV in book one.** Hael is accessed exclusively through Mira Halon, a Velleth-citizen courier whose work has run her between the cities weekly for fifteen years. She has a Hael lover, a Hael employer, and Hael gossip. We see Hael through her in book one. *(Decision pending: whether a Hael POV opens in book two or three, or whether Hael remains permanently off-page.)*
+
+---
 
 ## The forest
-Extends miles outward from Velleth in every direction, breaking only on the Hael-side into open plain. **Composed of giant trees** — sequoia/redwood-scale, ~200–300 feet tall, trunk circumferences 30–60 feet, ages reaching multiple millennia. Canopy hundreds of feet above creates permanent deep shadow at floor level even at noon; only shafts of dim green light penetrate. Reads as a vast natural cathedral. The Chantry's tower is the only human structure that competes with the trees in scale.
 
-Silent — no birds, no small fauna, no game. The wolves have hunted it empty across centuries. The silence is also weighted by the trees themselves (substrate §S1.3.1: standing dead).
+The continental forest. Vast, contiguous across most of the continent's interior, broken only by clearings (Velleth's the largest), coast (Hael, scattered fishing-villages), and major rivers. **Unmapped.** The Iron Road is the only mapped route through it. No Velleth-born person has been more than a day's ride into the forest off the Road in living memory. *(Possible exception: certain Astronomer field-expeditions of the last sixty years. Records sealed.)*
 
-**Permanent wolf territory regardless of time of day** — canopy seals the Chantry-fire smoke out, which is what would otherwise deter them; ordinary sunlight is insufficient.
+### Composition
+Mixed temperate forest — heavy in oak, beech, ash, with conifer in the north. Old growth in most regions. Heavy underbrush in disturbed zones, open canopy with little ground cover in deep old-growth. Game is abundant. Streams and small lakes are common. Forest-folk reliably hunt and farm small clearings within it; their settlements are dispersed and seasonal in many cases.
 
-**Walking Forsworn navigation by named great trees:** *the Hunched Mother, the Three Brothers, the Hollow, the Sister-Tree, the Watcher* and others (TBD: catalogue 5–10 named giants for prose deployment). The seventh route's terminal — never reached in living memory, recently re-opened by the meteor strike — is the great tree at the forest's outer edge facing the plain.
+### Forest-folk territory
+The forest *is* Forest-folk territory. There is no other people in it. Their clan-bands are dispersed across the continent in patterns the city does not know. Some clan-bands are sedentary in specific valleys; some are seasonal-migratory; some are the keepers of specific holy sites including, in inner forest, **the assemblies** where Keeper-Returner-Quiet councils convene. The locations of these are unknown to Velleth and likely will remain so through book one.
 
-**Forest edge dynamics.** The transition from clearing to forest is sharp — an abrupt wall of giant trunks with no gradient of saplings. Reason: giant trees prevent saplings establishing in their understory; new growth happens far from existing giants. The forest reproduces slowly across centuries. The Cleared Ring's bareness (working-residue + Cutter Guild maintenance) prevents any new growth in its zone. The edge has been stable across centuries; in the trilogy's present, the meteor strike's canopy gap is the first significant disturbance to that edge in memory.
+### The Marker Stone
+Three miles into the forest along an unnamed track that branches northwest from the Iron Road one mile outside East Gate. A weathered slab of pale stone, ~5 feet long by 3 feet wide, set on a flat clearing of ~30 paces diameter. The Tribute has been delivered here every quarter for 200 years. The Forest-folk attendants vary; the Wall-House delivery-rider varies; the location does not.
 
-**TBD:** species mix, depth in each direction, presence of ruins (the working site is now under Velleth city; other alliance-era ruins may exist deeper in the forest where the working's outer support structures stood), specific named-tree catalogue.
+### Other clearings
+Believed: ~12 across the continent, all smaller than Velleth's, most populated below 5,000 souls. Several are abandoned ruins. Knowledge of them in Velleth is fragmentary — old trade-records, occasional refugees, the Astronomers' archive. None have been visited by named POVs in living memory.
 
-## The plain
-Open ground between the forest's edge and Hael's hill. The ONLY direction in which the surrounding forest breaks; the forest extends miles in every other direction. Crossable in daylight in principle, but the forest is the actual wall: no one survives the forest crossing, and even if they did, the traverse arithmetic forbids reaching the plain in a single day's light (canon C1.2).
+### The deep forest
+Beyond the clan-band territories: unmapped even to Forest-folk, in some accounts. Older than the migrations. Site of the deepest Stoneward work. *Not on-page in book one.*
 
-The plain is partial-smoke-saturated on the Velleth side (variable with wind, weather); fully smoke-free on the Hael side. Wolves cannot cross it (no shadow). It is the largest open daylight space in the world the cities know.
+---
 
-**Near Hael's base:** centuries-untended pasture and field-walls. The original Hael (when inhabited, ~ -600 to ~ -200/-300) cultivated farms here within easy retreat distance. Today the near-plain is whatever those abandoned farms have become — tall plain grasses, scrub, the bones of low walls in the grass, dry well-shafts, a few trees rooted along old ditch lines. **A POV reaching Hael in book three encounters the abandoned farmland first** — dry stone walls separating fields no one has worked in centuries, granaries with grain dust on the floor, a landscape of abandonment before they ever reach the gate.
+## Maps
 
-**TBD:** width, terrain, weather patterns, the Velleth-side plain's cultivation status (recommend: not cultivated — too far from Velleth's wall for daily retreat).
-
-## Hael [TBD: name]
-Across the plain, on a high bare hill. Visible from Velleth's tallest towers as walls and shapes and a single rising smoke-column at every dawn. **Velleth would be visible from Hael's walls as smoke and shapes under the canopy — but no one is in Hael to see.** Mysterious throughout the trilogy. **No POVs are in Hael.** The reader experiences Hael only as it is seen from Velleth and through what Velleth POVs eventually discover.
-
-**Hael is empty** (canon C1.11). It has been since ~ -200, give or take. The walls stand. The streets are silent. The buildings are intact. The original alliance-pure exiles, the Founder's apprentices, and their descendants were absorbed into the Stilled seventh across centuries (substrate §6.2). **Nothing alive is there.**
-
-**The dawn smoke** is a natural geothermal vent at the hill's peak — a fumarole that has been venting for centuries before the working, possibly millennia (substrate §6.3). The hill was sacred to the Founder's plains-nation because of it. The chamber containing the Stilled seventh sits adjacent to the vent; the vent is independent of the seventh and of the binding. **Velleth has been reading geological smoke as funeral pyres for six centuries.**
-
-**The two columns** (canon C3.8) — Velleth's Chantry-fire and Hael's geothermal vent — face each other across the plain at every dawn. Categorically different phenomena that look identical at distance.
-
-**Interior detail** (substrate, not knowable to Velleth POVs): see `substrate_bible.md` §6. The seventh's chamber is at the hill's center, with its own structural relationship to the geothermal vent. The archive (the Founder's deathbed statement and working records) is in a sealed stone vault adjacent to the chamber. Around these two structures: empty stone city, intact, silent, full of the bones of low walls and grain dust.
-
-**TBD:** the in-world plains-nation name for the hill / the geothermal vent (the Mouth, the Sky-Pillar, the Smoking Hill, etc.); the city's gates and layout when inhabited; whether any artifacts of the absorbed inhabitants remain visible in the streets (recommend: yes — clothes folded in homes, tools dropped mid-task, the absorption was gradual but the last absorbed left nothing behind to be undisturbed for two centuries).
+A formal map of the Clearing, with the river, the gates, the City Wall, and major districts, should be drafted before scene work begins. Continental and regional maps are not needed for book one. Hold for a thread-weave session.

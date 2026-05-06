@@ -1,67 +1,165 @@
 # Timeline
 
-Substrate-canon timeline. Most of this is unknowable to Velleth POVs. See `reference/substrate_bible.md` for narrative detail.
+The world is roughly six thousand years old in continuous human record. Most of that record is irrelevant to the trilogy. The relevant history is two simultaneous migrations ~3000 years ago, the wars between them, the post-war compact 200 years ago, and the present-day decay.
 
-Format: relative-to-present (the trilogy's present is "year 0").
+Year 0 = the trilogy's present. Negative numbers = years before present.
 
----
-
-## Pre- ~ -700 (deep prehistory)
-**The hill's geothermal vent** has existed for centuries before the original peoples — possibly millennia. The unjoined plains-nation of the Founder's birth treats it as sacred: a permanent earthly exhalation, an open mouth in the ground.
-
-## ~ -700 to -650 years
-**Original peoples.** Linguistically unified, politically fragmented Tupi-inspired civilization across a large region. Many distinct nations or confederations; honored enmity; weave-cosmology; body-craft as branch of weave-craft. Loom-Wardens [TBD: name] as priesthood. All worship the Maker (substrate §0). The Founder's birth-nation is one of the unjoined plains-people; the hill is their sacred site.
-
-## ~ -650 to -620
-**The alliance forms.** Several powerful nations confederate against an external threat (**TBD: nature of threat**). Achieve regional dominance. Subjugate unjoined nations. **The hill is conquered from the Founder's plains-nation** ~50–100 years before the working and converted to an alliance temple-garrison complex — alliance-pure population, small, closed, built around the geothermal vent. **The forested valley** (the alliance core nation's heartland) expands its sacred-grove body-craft site into a great imperial atelier serving alliance regional dominance — mixed and subject-heavy population (artisans, slaves, subject captives, alliance overseers).
-
-## ~ -650 to -610
-**The atrocity.** Subject peoples pay tribute in bodies and threads. Identity erasure across generations. Subject-people grandchildren have nothing to put on family altars.
-
-## ~ -650
-**The Founder is born** in a subjugated unjoined nation. Taken in childhood; raised in an alliance nation; rises through Loom-Warden priesthood across decades.
-
-## ~ -641
-**The Founder's sister dies** in alliance custody at age nine. Her body is processed by alliance Loom-Warden apprentices. The Founder, age eleven, is made to wash her sister's hands during the preparation. She does not break. She begins her forty-year plan.
-
-## ~ -601
-**The catastrophe.** Alliance fragmenting; subject revolts coordinating; bad weather; harvest failures; child-killing disease. Council meets in extremity. Calls in the master Loom-Warden. She is sixty-three. Every apprentice who helped prepare her sister is dead.
-
-## -600
-**The working — at two sites.** Two seasons. Six beasts made in the valley atelier (full alliance Loom-Warden establishment, industrial scale, the categorized dead). The seventh made on the hill in private — from the Founder's sister's recovered remains, her own family, and the gathered remnant of her unjoined plains-nation. Recognition-key altered (alliance-bloodline as enemy). The seventh recites for three days; on day two it tells the Founder, in her sister's voice, what the angels-of-correction (the seven) are *for*. She kills it before it finishes — in the chamber where it was made, on the hill, with the Stilling. The Stilling renders inert, not destroys. **Founding year.**
-
-## -600 to -570 (the post-working travel window)
-**Aftermath.** Alliance collapses within a generation. Wolves attack imperial heartland; alliance-bloodlines targeted by recognition-key. The Founder lives twenty more years, refuses honors, trains no further Loom-Wardens, destroys most notes. Wolves are still establishing themselves in the forest; cross-plain travel is dangerous but possible. Surviving alliance-pure apprentices flee the valley atelier, carrying the documentary archive (notes, working records, eventually the Founder's deathbed statement) across to the hill — they cannot move the binding-stone (inscribed in place during the working). They build **Hael** around the seventh's chamber. Mixed and subject-descended atelier survivors stay in the valley around the working site — they have nowhere to go and the wolves pass over them. They build **Velleth** around the binding-stone chamber.
-
-The window closes ~ -570 as wolf populations stabilize; the cities have been mutually unreachable on foot since.
-
-## ~ -580
-**The Founder's deathbed statement.** Sealed in the Hael archive.
-
-## ~ -580 to -480
-**The lie consolidates.** Within two generations, Velleth's surviving founders transform the Founder into a male saint. Saint Velleth iconography established (with the substrate double-corruption: tree at feet = the loom; flame above head = the Stilling on the hill). The Chantry codifies orthodox theology. The Chantry-fire (the binding's external face) is built and the Tenders' order is established. Hael's adolescents Confirm into the seventh's containment work; the absorption-into-the-seventh begins gradually.
-
-## ~ -300
-**The First Schism — near-collapse.** Reformists in the Chantry argue the literal substance of vessel-oil in Communion is unnecessary. The reformist push, if fully successful, would have ended the sacristy jar's renewal and the tower-flame's fuel supply within a generation, collapsing the binding. Reformers win partially. Reformed liturgy becomes dominant for ordinary Communion; the old recipe (with vessel-oil) is retained for funerals and saint-days. **The binding survives by accident — preserved by Hierarch's-party conservatism over a tradition no one understands.**
-
-## ~ -300 to ~ -100
-**Hael empties.** Across these two centuries the seventh's slow absorption of its tenders runs to completion. Final inhabitants absorbed somewhere in this range (recommend ~ -200, leaving four hundred years of present-day silence — old enough to feel ancient, recent enough that architecture and archive remain intact). The chamber's geothermal vent continues unchanged. Velleth, with no possible contact across the impassable forest, never knows.
-
-## ~ -300 to 0
-**Slow degradation in Velleth.** The binding thins (the hidden Loom-Warden bloodline diluting via intermarriage; current inscribers cannot inscribe as competently as their ancestors). Walking Forsworn fail to reach the forest's outer edge after ~year -300. Longing-sickness rates rise across centuries (subject-descended families lose more children to the forest's call). Tender mortality rises gradually; their dreams intensify. The Chantry-fire's smoke darkens slowly; oil consumption rises slowly. No one cross-references the trends.
-
-## Year 0 — present
-**Trilogy begins.** Velleth under deepening pressure. Wolf attacks intensifying. The Chantry-fire's smoke is darkening, the flame guttering more often. Tender mortality is up; the smoke-cough is taking them younger. Longing-sickness is rising. The hidden Loom-Wardens' children are dying earlier than ever. The Reformist movement gains political traction in the Chantry — current synod has tabled the question of vessel-oil in saint-day Communion. The Walking Forsworn captain reports unprecedented utterances at the perimeter. **The Daughter** (Slot 2) returned from the forest some short time ago after a year missing — the wolves' utterance-countdown has completed.
-
-**The meteor falls** (canon C3.10). Witnessed across Velleth as a streak of light, a thunderlike sound, hours of distant glow; by dawn a smoke-plume from the forest interior and a wound in the canopy visible from the city's towers. The strike-zone is on the seventh Walking route, on or near the route's terminal tree at the forest's outer edge facing the plain. The Crown demands investigation; the Forsworn deploy; the Chantry interprets; the Reformists demand archive research. **The meteor is the trilogy's opening event and the mechanism that re-opens the cross-plain crossing.** Coincides with — does not cause — the wolves' three-clock convergence.
-
-The trilogy's three convergent decay/trigger curves are all firing: (1) binding-inscription thinning, (2) seventh's containment degrading, (3) Daughter's return completing the wolf-utterance pattern. The meteor is the parallel external event that makes the convergence visible to the political class for the first time.
+Most of this is **author-canon** and unknowable to in-world POVs. See `reference/substrate_bible.md` for the buried structure beneath.
 
 ---
 
-## TBD timeline questions
-- Specific years for nameable Velleth events (a famous wolf-night, a Crown succession, a Chantry reform synod, the founding of the reformist movement as institution)
-- The trilogy's specific opening event (book one chapter one)
-- Exact year of Hael's final emptying (recommend ~ -200; leave open within the -300 to -100 range)
-- How recent the Daughter's return is — recommend within the past 1–3 years before book one opens
-- Wolf lifespans / accrual ceilings — they are immortal in human terms but approaching biological saturation; the trilogy's clock convergence reflects this
+## Deep prehistory (pre- ~ -3000)
+
+### The continent before the migrations
+Sparsely populated. Small bands, hunter-gatherer plus marginal agriculture in coastal pockets. The continental forest is older than human memory; nothing alive remembers when it began. **The Below has been here.** Buried. Not interacting with surface life. Whatever it is, it is geological-old, not historically-old.
+
+*(Author-canon: substrate §4 and §1.1 cover what's actually buried and how long it's been there.)*
+
+---
+
+## The migrations (~ -3050 to -2900)
+
+### ~ -3050 — The Forest-folk arrive
+A people, fleeing something on another continent (TBD next session: substrate §3.1), arrive in coastal numbers and move inland. They are organized around death-passage work — psychopomps. They have come to this continent because their navigators or seers (TBD) identified the location of the Below as the *kind* of place their tradition exists to address. Their numbers at arrival: estimated 30,000–50,000.
+
+They establish the basic shape of the work in the first two centuries. Stoneward lineages form. Inner-forest assembly-sites are chosen. The forest itself becomes the fabric of their culture — they do not clear it, do not build cities, do not make stone monuments.
+
+### ~ -3000 — Velleth's Founding
+A separate, unrelated migration arrives on the eastern coast — an offshoot of a continental kingdom (TBD: where they came from, what they were fleeing or seeking). Their numbers are smaller (~5,000–10,000 initially) but their organization is state-shaped: kings, walls, written records, agricultural infrastructure.
+
+They push inland, find a clearing or carve one, and build. The site they choose — directly atop the Below's nearest surface point — is **either accidental or compelled**. *(Author-canon: substrate §2 covers which. Working hypothesis: the Founding was not accidental; the founders were *led*, by some agency that wanted the Below sealed by occupation. Lock in next session.)*
+
+The Founders do not know about the Below. They know about the Forest-folk (they encounter them within months of arrival) and treat them as savages.
+
+### ~ -2950 to -2850 — The First Wars
+A century of violent contact. The Forest-folk attack the new arrivals; the Founders resist; both peoples lose. The Founders consolidate within walls. The Forest-folk consolidate outside. The Below remains sealed; the work continues in the inner forest; the surface war is the Forest-folk's daytime job, the passage-work their nighttime one.
+
+The two peoples settle into a pattern of low-grade hostility that will hold for nearly three thousand years.
+
+---
+
+## The long middle (~ -2900 to -250)
+
+### ~ -2700 — The First Pact
+Forest-folk and Velleth sign their first formal pact — a non-aggression on terms long lost. The pact lasts about 80 years and dissolves over disputes neither side records.
+
+### ~ -2200 — The Second Founding (Hael)
+Velleth, by now a city of ~50,000, builds Hael as a coastal outpost. Originally a fishing-and-trade settlement. Grows into a port-city by ~ -1800.
+
+### -1900 to -1500 — The Long Stability
+Velleth's golden age: peak population ~280,000, full Outer Pale established, the city walls in their current form. Three multi-generational wars with Forest-folk are fought and concluded. None reach the Founding's intensity. The basic economic shape of Velleth — closed clearing-economy, Iron Road to Hael, Forest-folk perimeter pressure — is established.
+
+### -1500 to -300 — The Slow Decline
+Population gradually erodes. Outer settlements abandoned. Other continental clearings, founded as Velleth-affiliated colonies, dwindle and are absorbed back into forest. Velleth ceases to be the seat of an empire and becomes a city-state.
+
+The Forest-folk's situation across the same period is the inverse: their numbers are stable (~80,000 estimated), their work continues, and they accommodate to a Velleth that is structurally smaller and less ambitious than its golden age. The Tribute has not yet been institutionalized; sporadic informal exchanges of bodies-for-non-aggression occur, regionally, at varying scales.
+
+---
+
+## The 17-Year War (~ -212 to -195)
+
+### -212 — The war begins
+A Velleth Crown — the dynasty before Feran's — attempts to expand the Cleared Ring westward, encroaching on a Forest-folk holy site (TBD: which kind; substrate §3.2 covers Stoneward sites near the western perimeter). The Forest-folk respond with sustained, coordinated attacks unlike any previous engagement. The Crown reinforces. The war escalates.
+
+### -212 to -195 — The war
+Seventeen years of grinding attrition. Velleth loses ~40,000 population. Forest-folk losses unknown but significant. Several outer-Cleared-Ring villages destroyed. The Iron Road maintained at brutal cost. The dynasty is exhausted.
+
+### -195 — The Compact
+Negotiated by a small Wall-House delegation and a small Forest-folk delegation at a site that is now the Marker Stone. The Compact:
+- Establishes quarterly Tribute (initially form: salt, metal, and "such persons as Velleth's law has discarded")
+- Withdraws Velleth from the contested western perimeter
+- Establishes informal non-attack on the Iron Road during convoys
+- Is not written down; the named negotiators on both sides die within a generation, taking specifics with them
+
+The Crown of the time — recently elevated, weak — accepts the Compact informally and never publicly acknowledges it. The dynasty falls within twelve years; Feran's house takes the throne ~ -180.
+
+The Tribute stabilizes into its present form by ~ -150. *(Author-canon: substrate §3.4 covers what the Forest-folk understood the Compact to be — funeral work — and how the misunderstanding hardened over generations.)*
+
+---
+
+## The Long Compact (-195 to ~ -20)
+
+### Centuries of cold peace
+The Compact holds. Tribute is paid quarterly. The Iron Road runs. Both populations decline slowly. The Forest-folk passage-work proceeds; the Below remains sealed; the city believes it is paying for peace from savages and the savages are in fact processing the city's unmarked dead at scale.
+
+The Wall Houses' Tribute cabal forms in this period — initially three houses, expanding to six. The Crown's informal awareness becomes formal-but-deniable. The Chantry's Pale Doctrine hardens; theological response to the Tribute (it does not exist; if it did, it would be folk-superstition; the Forest-folk are cursed humans, not deal-partners) is fixed.
+
+### ~ -120 — The Astronomers' Guild reformed
+A Crown-employed stargazing society is reorganized as the **Astronomers' Guild** under royal charter. Within a generation it begins quiet anatomical work on Forest-folk corpses delivered by Wall-House intermediaries. The Chantry protests; the Crown ignores. The guild's trajectory across the next century is slow, harassed, and accumulating.
+
+### ~ -80 — The first signs of Tribute strain
+Forest-folk attendants at the Marker Stone begin to indicate — through gesture, then through trade-creole — that the Tribute is "too much." Wall-House riders interpret this as bargaining. They reduce volume modestly; the gestures continue. *(Author-canon: this is the first indication of the rite-capacity strain that will, eighty years later, crystallize into the Tribute refusal.)*
+
+### ~ -40 — The Iron Road's measurable decay
+Convoy losses climb above historical baseline. The Crown commissions a road-survey. The survey concludes — falsely — that the increased losses are due to extreme weather and bandit-Velleth deserters rather than coordinated Forest-folk action. The conclusion shapes Crown policy for forty years.
+
+---
+
+## The recent past (-20 to year 0)
+
+### ~ -20 — Feran III ascends
+Feran inherits a quiet kingdom in slow decline. He is told the Tribute exists by his father on his father's deathbed. He never tells anyone else.
+
+### ~ -15 — The refugee surge
+Cleared-Ring outer villages begin emptying inward as forest pressure intensifies. ~30,000 refugees move into the Pale Quarter and outer city districts over ten years. Underwall populations rise as debt and crime track refugee poverty.
+
+### ~ -10 — Cael born
+Feran's heir.
+
+### ~ -5 — The Iron Road's accelerating decay
+Convoy losses double, then triple. Insurance rates triple. Independent travel ceases.
+
+### ~ -3 — Feran falls ill
+Slow wasting illness. Royal Physician (working name TBD) treats him without naming the disease. The Crown's council begins informal regency politics.
+
+### ~ -1 — Karro Lench's promotion
+Karro is promoted from upper-Underwall jailer to tribute-pen overseer, just as Underwall populations strain available pen-capacity. He becomes effectively the Cellarmaster's deputy.
+
+### ~ -0.5 — Ovrin's friendship
+Captain Ovrin (POV slot 8) commands a wall-section patrol. His patrol encounters a Forest-folk scout in the Cleared Ring's outer woodlands; through repeated encounters and trade-creole, an informal friendship develops. It is the most cross-cultural contact in living memory and is invisible to the city. *(The scout is, in author-canon, a Keeper attempting to open a back-channel as the Returner faction is consolidating. The city does not see this.)*
+
+---
+
+## Year 0 — The trilogy begins
+
+### Spring — The Tribute is refused
+Aerin Vael (POV slot 1), second son of the senior Tribute-running Wall House, rides to the Marker Stone with the spring coffer. The Forest-folk attendant inspects, pushes the coffer back, and leaves. Aerin returns to the city.
+
+### Spring — The road's near-closure
+The third successive convoy is mauled. The courier-guild formally suspends licensed traffic. The Crown denies the suspension. Mira Halon (POV slot 7) takes the second-to-last successful run.
+
+### Summer — The cabal in cover-up
+The senior Wall House convenes the cabal. They tell the Crown after a week. The Crown does not tell the Chantry. The Underwall continues to fill.
+
+### Summer — Feran's worsening
+The wasting illness accelerates. The Royal Physician estimates months.
+
+### Late summer / early autumn — Feran dies
+Cael, fifteen, is crowned. The regency war begins.
+
+### Across book one — Background events
+- A Bell-House cadet (POV slot 10) begins reform agitation
+- Belit Toren (POV slot 3) and Marsa (POV slot 2) make a discovery in the Astronomers' archive
+- Karro consolidates the tribute-pens
+- Captain Ovrin's friendship deepens
+- Chantor Iven (POV slot 6) is sent to investigate a Cleared-Ring child-disappearance
+- Aerin Vael discovers what is in the coffer he was not supposed to open
+
+### End of book one — Climactic events
+*(High-level shape only — locked at thread-weave session.)*
+- The cabal's cover-up cracks publicly
+- Feran is dead; the regency is contested
+- The Iron Road is functionally lost
+- Captain Ovrin's friendship has cost him
+- Aerin's discovery has reframed his loyalties
+
+---
+
+## Open timeline questions
+
+- The exact founding date of Velleth (variance between -3000 and -2900 acceptable)
+- The Forest-folk's place of origin (substrate §3.1)
+- Whether Velleth's Founders were *led* to the site or arrived by accident (substrate §2)
+- The named Wall-House negotiators of the -195 Compact (cabal-internal records exist; recoverable)
+- Feran's specific dynasty, regnal numbering, founding myth
+- The Astronomers' Guild's full institutional history
