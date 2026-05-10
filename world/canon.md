@@ -7,119 +7,133 @@ Tiered per CLAUDE.md §4:
 - **Tier 2 (Soft)**: relationships, opinions, minor world details. Updatable with note.
 - **Tier 3 (Working)**: implied but not explicit. Overwritable, but logged.
 
-**Canon version:** v1.0 (2026-05-06)
+**Canon version:** v2.0 (Pale-as-people lock — 2026-05-08)
 
 ---
 
 ## Tier 1 — Hard Canon
 
 ### T1.1 — Two peoples
-Two distinct human peoples share the continent. They are physically distinguishable up close (height, build, cranial structure, gait, skin and hair) but can pass at distance with effort. They cannot reliably interbreed; stories of mixed children are scandal-fiction and unverified. No city POV in book one will use the word *species*; the Chantry teaches they are humanity-and-its-fallen-branch, the Astronomers' Guild quietly disagrees. The fact of two peoples is the world's foundational fantastical premise; everything else is medieval-grounded.
+Two distinct human peoples share the continent. **The Pale** (city register; placeholder name) are the continental indigenous — a dispersed civilization of clan-bands across the interior forest, perhaps 250,000 total population, speaking language families unrelated to any city tongue. **The city-folk** (no special name; they think of themselves as *the people*) are the descendants of an arriving population from across the eastern sea, ~3,000 years ago. The two peoples are physically distinguishable on average — the Pale are slightly taller, slightly heavier-built, modestly more enduring; differences are real but modest, anthropological not fantastical. They cannot reliably interbreed; rumored exceptions are unverified. The Pale outnumber the city-folk on the continent by a factor of three or four.
 
 ### T1.2 — Velleth
-Walled city of ~200,000 in the **Clearing**, an oval ~20 miles east-west by ~16 miles north-south within the continental forest. Three concentric walls (Outer Pale, Mid Wall, City Wall). A river runs west-to-east through the city, exiting the Clearing to the southeast as a tributary that does not reach Hael. The Clearing is artificial — the forest does not let new clearings happen, and abandoned outer farmsteads are reclaimed by trees within a generation. Velleth is the largest city on the continent and the last great clearing-city.
+Walled city of ~200,000 in the **Clearing**, an oval ~20 miles east-west by ~16 miles north-south within the continental forest. Three concentric walls (Outer Pale, Mid Wall, City Wall). A river runs west-to-east through the city. The Clearing is artificial — the forest reclaims abandoned land within a generation. Velleth is the largest of perhaps twelve clearing-cities on the continent, all of which are surrounded by the Pale and all of which are in slow decline. Velleth has lost ~30% of its peak population over six centuries.
 
 ### T1.3 — The Iron Road
-Sole overland route to **Hael**, the coastal port-city ~60 miles east of Velleth's outer pale. Held open by armed convoys, fortlets, and a centuries-old non-formal understanding with Forest-folk perimeter clans. **The road is in the process of closing as book one opens** — the last three convoys mauled, courier-guild refusing contracts, Crown officially denying. By book two it is functionally lost.
+Sole overland route to **Hael**, ~60 miles east through forest. Held open by armed convoys, fortlets, and a centuries-old non-formal understanding with perimeter Pale clans. **Closing as book one opens** — the last three convoys mauled, courier-guild has suspended licenses, Crown officially denying. By book two the road is functionally lost. The Pale's perimeter pressure on the road is coordinated by the Final Way; the city has no framework for understanding this is a coordinated continental campaign.
 
 ### T1.4 — Hael
-Coastal port on a peninsula, ~30,000–40,000 population, half its size of a century ago. Co-declining with Velleth. Refuses common-folk refugees from Velleth; admits skilled-trade and merchant-class only. Ruled by a council of merchant-houses, not a crown. No POV resides in Hael in book one; Hael is accessed through Velleth-citizen courier Mira Halon.
+Coastal port on a peninsula, ~30,000–40,000 population, half its size of a century ago. Co-declining with Velleth. Refuses common-folk refugees from Velleth. Ruled by a council of seven merchant-houses. No POV resides in Hael in book one; accessed through Velleth-citizen courier Mira Halon. Hael's hinterland is small enough and the peninsula defensible enough that Pale pressure on it is limited.
 
 ### T1.5 — The Tribute
-For 200 years, Velleth has secretly delivered a quarterly tribute at the **Marker Stone**, three miles into the forest on the maintained tracks. The tribute is **human bodies** — sometimes living, sometimes prepared in specific ways — drawn from the Underwall. Run by a cabal within the Wall Houses (six to eight people in any generation). The Crown has informally known for two centuries; the Chantry condemns the practice as folk-superstition and political fiction. **This spring's tribute was refused** — the Forest-folk attendant pushed the coffer back across the stone and walked away. *(In-world: nobody knows why. The cabal is in cover-up. Author-canon: see substrate §3.4.)*
+For 200 years, Velleth has secretly delivered a quarterly tribute at the **Marker Stone**, three miles into the forest. The tribute is **human bodies** — sometimes living, sometimes prepared — drawn from the Underwall. Run by a cabal within the Wall Houses (six to eight people in any generation). The Crown has informally known for two centuries; the Chantry condemns the practice as folk-superstition.
+
+**The Pale's reading of the Tribute** (which the city does not share): the bodies are received with rite, mourned as foreign dead, partially preserved, and then carried into the deep forest where the Pale perform the rites that send them down to the under-place beneath Velleth. The under-place receives. The Pale's continental religion has, for two hundred years, used the city's discarded as their own ritual material — the only sanctioned channel of access the Pale have to the under-place since Velleth's founders walled the city above it.
+
+**This spring's Tribute was refused.** The Pale council voted in late winter, narrowly, to end the arrangement. The Final Way prevailed. Aerin Vael rode to the Marker Stone, the Pale attendant pushed the coffer back, and walked away. *(In-world: nobody in the city knows why. The cabal is in cover-up. Author-canon: substrate §3.)*
 
 ### T1.6 — The Underwall
-The city's subterranean prison-and-labor system, materially older than the surface city. Layered: **Upper** (active prisons, debt-pens, work-galleries), **Mid** (abandoned districts, sealed-off old foundations, body disposal), **Deep** (pre-Velleth architecture, sealed by Wall-House-paid masons across centuries), and **the Below** (a place beyond the Deep, sealed but not impenetrable). The Underwall houses ~8–10% of Velleth's population (~16,000–20,000). The Tribute supply chain runs through the Upper into the Mid. Daily governance is by hereditary jailer-castes; political control is contested between the Crown's prison-warden and the Wall Houses' tribute-contractors.
+The city's subterranean prison-and-labor system. Layered: **Upper** (active prisons, debt-pens, work-galleries — Velleth construction), **Mid** (abandoned districts, sealed-off old foundations — *the upper layers of the buried Pale city, repurposed by Velleth's founders*), **Deep** (largely intact buried-city architecture, sealed by Wall-House-paid masons across centuries), and **the Bottom** (the buried city's central temple, and within it, what the temple was built to contain). The Underwall houses ~16,000–20,000 prisoners. The Tribute supply chain runs through the Upper into the Mid. *(See substrate §4 for the buried city's full structure.)*
 
-### T1.7 — The Below
-A place beneath the Deep Underwall. Older than both peoples. *Author-canon detail in substrate §4.* In-world canon (what is reliably known to the small number of city characters who know anything): it is sealed; sealed places have their seals maintained; the Tribute is part of that maintenance, in some way that the cabal does not fully understand and treats as superstition while observing it. The Below has not been entered by a city-folk in living memory.
+### T1.7 — The Under-place
+*(Note: the term "the Below" used in v1.0 is dropped. "The under-place" is the Pale's term as it surfaces in trade-creole; "the Bottom" is what Velleth's cabal calls the deepest sealed level it has heard rumors of.)*
+
+A buried city beneath the Underwall, of the Pale's ancestors, sealed in deep antiquity. Layered architecturally: outer streets and buildings (sealed; partially incorporated into Velleth's Underwall), inner districts (sealed and intact), the central temple (sealed at the Deep Underwall's terminus), and at the temple's heart: what was contained when the city was buried. The Pale's continental religion is organized around the under-place. The rites performed at the Marker Stone send Tribute bodies *down* through the geology — not literally walked, but ritually transferred — and the under-place receives. **In-world**: only a small number of Velleth-folk (the Wall-House cabal, the High Chantor, Belit and one other Astronomer, possibly the dying king) know that the Underwall connects to anything older. **Author-canon**: substrate §4 covers the buried city's structure and what is at its heart.
 
 ### T1.8 — The Crown
-King **Feran III** (working name), ~64, twenty-eighth of his dynasty, dying. Knows the Tribute is real. Has carried the secret his whole reign. His heir is **Cael** (working name), age fifteen, raised to honor and rule, not yet told. Feran III dies on-page in book one (timing TBD; mid-book likely). His death precipitates the regency war between Wall and Bell.
+King **Feran III** (working name), ~64, twenty-eighth of his dynasty, dying. Knows the Tribute is real. Has carried the secret his whole reign. His heir is **Cael** (working name), age 15, raised to honor and rule, not yet told. Feran III dies on-page in book one (mid-book likely). His death precipitates the regency war.
 
 ### T1.9 — Magic discretion
-The supernatural exists. It is regional, ritualized, contested, and never the political engine. Specific practitioners (Forest-folk **Stoneward**, Underwall folk-crones, certain Cleared Ring saints) do things that occasionally work in ways the empirical reading cannot fully explain. No magic system; no learnable powers from books; no on-page miracles that resolve plot. The reader will know more than any character; the author-canon (`substrate_bible.md`) is true; the in-world denial is the surface POVs operate within. See `world/rules_and_physics.md` §Magic discretion.
+The supernatural footprint is near-zero. The world is essentially historical and anthropological. Two real exceptions:
+
+- The Pale's continental rite-system *works* in some demonstrable way at the under-place: the rites performed on Tribute bodies at the Marker Stone correlate, geologically and archaeologically, with the under-place receiving them. Whether this is a real metaphysical fact, or a long-running cultural convergence between Pale rite and what is in fact a structurally significant geological phenomenon, the trilogy can leave open.
+- **What is at the bottom of the under-place** (the temple's contained center) is genuinely ambiguous. The Pale's tradition treats it as a real entity — their first wrong-god, their first wrong-ancestor, depending on which oral tradition one consults. Velleth has no tradition. The trilogy's third-act question is whether the contained is metaphysically real or culturally real, and whether the distinction matters at the moment of decision.
+
+No magic system. No spells. No on-page miracles. The reader knows more than any character; the gap between author-canon and in-world canon is the trilogy's slow reveal.
 
 ### T1.10 — The 17-Year War and the Compact
-Two hundred and twelve years before the trilogy opens, Velleth and the Forest-folk fought a sustained war that nearly ended the city. It ended in a negotiated compact — unwritten, never officially acknowledged — that established the quarterly Tribute. The named Forest-folk who negotiated are unknown to the city; the named Wall-House lords are remembered in cabal-internal records.
+Two hundred and twelve years before the trilogy opens, Velleth and the Pale fought a sustained war that nearly ended the city. A Velleth Crown attempted Cleared-Ring expansion westward; the Pale responded with coordinated continental pressure unprecedented in centuries. The war ground for seventeen years. It ended in a negotiated compact at what is now the Marker Stone, between a small Wall-House delegation and a small Pale delegation (probably Old Way figures of the era). The Compact established the quarterly Tribute. It is unwritten; the named negotiators on both sides died within a generation; specifics survive only in cabal-internal Wall-House records and Pale oral tradition.
 
-### T1.11 — Both peoples are migrants
-*Author-canon. In-world unknown to all characters in book one.* Both peoples arrived on this continent. Forest-folk arrived ~3000 years ago in a deliberate migration to contain the Below. Velleth's Founding ~3000 years ago was an unrelated migration that, by accident or compulsion, built the city directly atop the Below's nearest surface point. The Below predates both. *(Locked as Tier 1 because the trilogy's deepest reveal depends on it; never narrated until book three.)*
+### T1.11 — The continental scale
+Velleth is one of perhaps twelve clearing-cities across the continent, all in slow decline, all surrounded by the Pale, all paying some form of tribute or accommodation. The Pale outnumber the city-folk continentally by a factor of three or four. Velleth has never grasped this; the Pale Doctrine teaches that the savages are a forest tribe, and the city's institutional knowledge has not been updated since the Founding. Astronomer field-expeditions of the past sixty years have collected fragmentary evidence the guild has not been able to publish.
+
+### T1.12 — Velleth-folk are migrants; the Pale are indigenous
+**Author-canon. In-world unknown to almost all characters in book one.** Velleth-folk's ancestors arrived on the eastern coast of this continent ~3,000 years ago, refugees from a continent across the eastern sea (specifics: substrate §1). The Pale have been here longer than written history. Velleth's Pale Doctrine inverts this — teaching the city as the original and the Pale as a fallen branch — but the truth is the reverse. The Founding was an arrival. The Pale were already here, with their continental religion already organized around the under-place, and Velleth's founders walled their city directly atop the Pale's holiest site without understanding what they were doing.
 
 ---
 
 ## Tier 2 — Soft Canon
 
 ### T2.1 — Wall Houses (six)
-Six great houses whose wealth and military commissions are tied to the wall, the gates, the courier-guild, and the Tribute. Names TBD (working session pending); functions:
-- The senior Tribute-running house (cabal core)
-- The senior gate-keeping house (controls the Outer Pale's main gate)
-- The senior courier house (controls the Iron Road licensing)
-- Three lesser houses with mixed functions and varying knowledge of the Tribute
+Six great houses tied to wall, gates, courier-guild, Underwall tribute-pens, and the Tribute. Names TBD. Functional roles unchanged from v1.0.
 
 ### T2.2 — Bell Houses
-Inland houses: agricultural, milling, the inner-city religious order. Less compromised than the Wall Houses, less powerful, more numerous (~14 in Velleth proper, more across the Clearing). Most do not know the Tribute exists. Their political instinct is reform — restrict the Wall Houses, return the Crown to "honor."
+Inland aristocracy, agricultural manors, the Bell Order, grain trade. ~14 great houses. Most do not know the Tribute exists. Their political instinct is reform. The reform program is genuinely meant by some, opportunistic by others, and will become the engine of the Bell-Wall regency war.
 
 ### T2.3 — The Chantry
-Religious authority. Doctrinally committed to the Forest-folk being cursed humans (the **Pale Doctrine**). Politically aligned with the Bell Houses, institutionally older. The High Chantor knows about the Tribute and treats it as an embarrassment that does not, formally, exist.
+Religious authority. Doctrinally committed to the **Pale Doctrine** — the teaching that the Pale are humanity's fallen branch, cursed for an ancient sin, ineligible for the Maker's grace. The Pale Doctrine is *load-bearing* for the entire Chantry; abandoning it would unmake six centuries of theology. The doctrine is also *factually false*. Reformist pressure within the Chantry has begun to question — quietly, dangerously — the doctrine's evidentiary basis. The High Chantor knows the doctrine is theologically vulnerable and politically essential.
 
 ### T2.4 — The Astronomers' Guild
-Small, harassed, empirical. Has been quietly cataloguing Forest-folk anatomy from corpses and Tribute leftovers for sixty years. Their archive is the closest thing the city has to truth about the two peoples. Protected by exactly one Wall House (TBD which) and the dying king's tolerance.
+Small (~80 members), institutionally weak, empirically rich. Sixty years of Pale anatomy, language fragments, expedition reports. The closest thing the city has to truth about the Pale. Protected by exactly one Wall House (TBD which) and the dying king's tolerance. **Belit Toren** is a senior member, posing as a Crown chirurgeon. The guild does not yet have a working theory of what the Pale actually are politically and continentally — they have anatomy and language, not history.
 
 ### T2.5 — The Underwall hierarchy
-Run institutionally by the Crown's prison-warden (a Bell-House appointee) and shadow-run by the **Cellarmaster** — an uncrowned figure of Wall-House contract who controls the Tribute pipeline. Owed favors by every Wall House. Name TBD.
+Run institutionally by the Crown's prison-warden (Bell-House appointee) and shadow-run by the **Cellarmaster** — a Wall-House contract figure, hereditary in practice, current incumbent TBD. **Hereditary Jailer-Castes** staff the Underwall in closed multi-generational lineages. **Karro Lench** is third-generation jailer, recently promoted to oversee the tribute-pens.
 
-### T2.6 — The Forest-folk: three factions
-- **Keepers**: maintain the bind. Believe the Tribute work matters and Velleth's growing volume of unmarked dead overwhelms it. Reluctantly voted with Returners this season as warning.
-- **Returners**: refuse the bind. Believe the city must be diminished or destroyed. Squeezed the Iron Road. Refused the Tribute. Currently the council majority.
-- **Quiet Ones**: withdraw. Believe the bind cannot hold and one should be elsewhere when it fails. Smallest faction, growing.
+### T2.6 — The Pale: continental factions
+The Pale's continental council convenes irregularly at unmapped inner-forest assembly sites. Decisions require something like consensus rather than majority vote. Last winter's vote on the Tribute was contested, narrowly carried, and unprecedentedly close.
 
-### T2.7 — The Stoneward
-A small hereditary order among the Keepers, carrying knowledge of the Below and conducting the closest passage-work to it. Long Below-proximity has visibly shaped some of them. Appear uncanny to city POVs. They are not magicians. *(Author-canon detail: substrate §3.6.)*
+- **The Old Way** — maintain the Tribute arrangement, increase volume if needed, possibly negotiate direct under-place access. Currently the senior position; lost the council vote. Still holds many clan-elders and ritual-specialists. Captain Ovrin's perimeter contact is Old Way. Marsa is Old Way.
+- **The Final Way** — the arrangement is unholy, three thousand years of slow desecration; Velleth must be ended so the Pale can finally come and go from the under-place freely. War-chiefs, the young, several powerful ritual-specialists. Currently the council majority. Coordinating Iron Road squeeze and Tribute refusal.
+- **A possible third faction (TBD)** — withdrawal from continental politics, focus on inner-forest preservation, let Velleth and the Final Way work out their conflict alone. Smallest, possibly only emerging. Open for development.
+
+### T2.7 — The Pale's funerary culture
+The Pale preserve their dead through smoke-drying and herbal treatment. Preserved dead are kept with the clan for years or decades — present at council, dressed, "consulted" for important decisions, fed token food at meals. Eventually, when communal consensus determines the dead is "finished" with the living, the body is taken to the deep forest and given to the under-place through rite. The skins of certain ritually significant dead are preserved and worn by inheritors as cloaks, masks, girdles. These garments are centuries old, treated with veneration, soft from generations of careful tanning. *(See `world/culture_and_daily_life.md` Pale section for fuller texture.)*
 
 ### T2.8 — The boy-king's likely regency
-Cael's accession will be contested. Wall-House regency (preserves the cabal) versus Bell-House regency (prosecutes it) versus Chantry regency (dissolves it through ritual). Likely outcome: messy multi-faction council with no clear regent, which the Wall Houses are best-positioned to game. The boy-king's actual character is TBD.
+Cael's accession will be contested. Wall-House regency (preserves the cabal) versus Bell-House regency (prosecutes it) versus Chantry regency (dissolves it through ritual). Likely outcome: messy multi-faction council with no clear regent. The boy-king's character is TBD.
 
-### T2.9 — Forest-folk physical traits
-On average: shorter (avg ~5'2" male, ~4'10" female), broader, heavier-shouldered, longer arms relative to torso. Skin tones tend darker. Hair coarser. Brow ridges heavier. Eyes adapt to dark faster than city-folk eyes (measurable in Astronomer notes). Variation within Forest-folk populations is wide — Stoneward are sometimes more changed than baseline; outer-clan Forest-folk are sometimes nearly indistinguishable from short city-folk.
+### T2.9 — Pale physical traits
+Modest anthropological differences from city-folk: slightly taller (avg 5'8" male vs 5'6" city), slightly more muscular, significantly greater endurance (game-fed, walking culture, selective pressures). Skin tones range darker on average; hair coarser. Eyes adapt to dark marginally faster. None of this is dramatic. None of it is supernatural. A Velleth-folk first encountering a Pale at distance, in good light, would identify them as *human, of unfamiliar people*, not as *not-human*.
 
-### T2.10 — Forest-folk language
-Unrelated to any city tongue. The trade creole at the Marker Stone is mercantile, ~1,000 words, no metaphysical vocabulary. Forest-folk speakers in Velleth captivity (Marsa is the only known) have learned city tongue; few city-folk have learned Forest-folk tongue, and those who have — Astronomers, mostly — have only recorded fragments.
+### T2.10 — Trade-creole
+The Marker Stone trade-creole is a thin pidgin invented in the post-Compact decades, ~1,000 words, mercantile and rite-acknowledgment vocabulary only. Cannot carry theology, history, kinship-terms, or rite-language. Both sides consider the other clumsy and slow when speaking it. A Velleth-folk fluent in creole has been preparing for the Marker Stone since adolescence. Marsa speaks it natively (her clan's children all do) and additionally speaks fluent city tongue (her assignment).
 
 ---
 
 ## Tier 3 — Working Assumptions
 
-### T3.1 — Forest-folk daily life
-Believed: dispersed clan-bands, build in wood and earth, leave little stone, oral memory, no central authority. Verify in Forest-folk culture session.
+### T3.1 — The Pale's continental population
+~250,000 distributed across the continent. Velleth's local-perimeter Pale population is perhaps 8,000–15,000 across the immediate forest's clans. Verify in Pale culture session.
 
-### T3.2 — Velleth's continent
-Believed: the continent has other kingdoms, accessible by sea via Hael; they are abstract to Velleth-folk and do not appear on-page in book one. Confirm/refine in geography session.
+### T3.2 — Other clearing-cities
+~12 across the continent, all smaller than Velleth, all dwindling. Most have their own arrangements with local Pale clans, parallel to but not coordinated with Velleth's Tribute. The Final Way's strategy is continental; other clearing-cities are also being squeezed in this generation.
 
 ### T3.3 — Underwall population dynamics
-Believed: ~16,000–20,000 in the Underwall at any given time; turnover via deaths, releases (rare), Tribute. Numbers worth pinning before any prison-scene work.
+~16,000–20,000, with refugee-pressure-driven growth and Tribute-driven attrition. Numbers worth pinning before any prison-scene work.
 
-### T3.4 — The other clearings
-Believed: ~12 clearing-settlements across the continent, all smaller than Velleth, all dwindling. Velleth is the last great one. Most inhabitants of distant clearings have never seen Velleth; their relationship to the Forest-folk is locally negotiated.
+### T3.4 — The river
+Enters the Clearing from the deep forest at the West Cataract; exits via South Mill-Gate as a tributary; does not reach Hael. Provides drinking water, sewage flow, mill-power, fish. Forest-controlled at the source; the Pale have not weaponized the river in living memory.
 
-### T3.5 — The river
-Believed: enters the Clearing from the deep forest at the west; exits to the southeast; provides drinking water, fish, mill-power, sewage flow into the Upper Underwall. Does not reach Hael. Forest-folk control the river's source. The river has not been weaponized in living memory.
+### T3.5 — Refugee dynamics
+Outer Cleared Ring villages have lost ~30% population in 20 years to Pale perimeter pressure. ~30,000 refugees absorbed into Velleth's Pale Quarter (slum district by East Gate) and outer Mid-Wall districts in 15 years. The refugees are the Underwall's growth — debtors-from-refugees, criminals from compressed slums.
 
-### T3.6 — Refugee dynamics
-Believed: outer Cleared Ring villages have been losing population for two decades to forest pressure; refugees pile inward; Velleth proper has absorbed ~30,000 refugees in the last fifteen years, straining the Underwall (debtors-from-refugees) and the food supply.
+### T3.6 — The Pale's rite-system
+Working hypothesis: the rites performed on Tribute bodies at deep-forest sites correlate with bodies "appearing" — partially preserved, in specific arrangements — in the deepest known levels of the buried city under Velleth. Not metaphysically transported in any obvious sense; more likely the under-place is geologically connected to deep-forest cave systems and the Pale have the navigation knowledge. Astronomers have not confirmed this. To be developed in the under-place session.
 
 ---
 
 ## Retcon log
 
-*(empty — v1.0 is fresh)*
+- v1.0 → v2.0: outsiders reframed from Forest-folk-as-psychopomps (then briefly armored-cipher wardens, then various creature ecosystems) to **the Pale as continental human civilization**. All v1.0 supernatural-creature framings dropped. Magic discretion tightened to near-zero on-page. (2026-05-08.)
 
 ---
 
 ## Open canonical questions (carried)
 
-- **Q1.** Names for: the six Wall Houses, the high Bell Houses, the Cellarmaster, the High Chantor, the Senior Astronomer, the senior Stoneward, the negotiated-compact figures, the river, the river's mouth-port. Naming session pending.
-- **Q2.** The exact nature of the Below in author-canon. Working hypothesis (substrate §4): folded geometry + vein of unnamed materials + earlier civilization's worked architecture, sealed by joint Forest-folk-and-deep-time work. Lock before any deep-Underwall scene work.
-- **Q3.** Forest-folk leadership structure: how is the council that voted to refuse the Tribute composed? How are Keepers/Returners/Quiet Ones represented in it? Forest-folk culture session.
-- **Q4.** What specifically the Returners are doing on the Iron Road. Coordinated ambushes by which clans? With what weapons (their stated rule against unritable killing is being broken)? Forest-folk motives session.
-- **Q5.** The Stoneward's actual practices. What does passage-work look like? Where does it happen? How long does it take? Forest-folk culture session.
+- **Q1.** Names. The Pale's city-register name (Pale = placeholder); Wall-House names; Bell-House names; the Cellarmaster; the High Chantor; the Senior Astronomer; the river; the dynasty; Captain Ovrin's scout-friend's name; Marsa's clan name. Naming session pending.
+- **Q2.** What is at the bottom of the under-place — substrate §4 working hypothesis exists, needs lock before any deep-Underwall scene work.
+- **Q3.** The Pale's third faction (if any) beyond Old Way and Final Way. Pale culture session.
+- **Q4.** The under-place's specific architecture — how many layers, what the temple looks like, navigation paths from Underwall to deep levels. Geography + substrate session.
+- **Q5.** Captain Ovrin's scout-friend's clan, age, and what he has been trying to communicate.
+- **Q6.** Marsa's specific clan-of-origin and what she has been reporting back (and how — does she have any communication channel out?).
+- **Q7.** The Pale's continental religion — full cosmology beyond the under-place, other holy sites, what their first-wrong-god story actually says.

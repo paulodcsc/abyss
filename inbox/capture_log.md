@@ -8,98 +8,116 @@ Items pending after 2 turns are re-surfaced explicitly (CLAUDE.md §3).
 
 ---
 
-## Pending items (from initial worldbuilding dump, 2026-04-27)
+## v2.0 design locks (2026-05-08)
 
-### Open questions surfaced from initial intake
+The full v2.0 design pivot is committed across:
+- `world/canon.md` (Tier 1 fully rewritten; Tier 2 reframed; v1.0 → v2.0 retcon log entry)
+- `world/factions.md` (Pale section reframed entirely)
+- `world/timeline.md` (migrations section reframed)
+- `world/rules_and_physics.md` (magic discretion tightened)
+- `world/geography.md` (under-place section added)
+- `world/culture_and_daily_life.md` (Pale culture sketch)
+- `characters/_roster.md` (slots 2, 8, 9 reframed; others unchanged)
+- `reference/substrate_bible.md` (full rewrite around Pale deep history and under-place)
+- `reference/tone_guide.md` (high-magic registers dropped)
+- `got_tracking/power_map.md` (Pale council factions added)
+- `got_tracking/consequence_chains.md` (spine chains updated)
+- `got_tracking/character_web.md` (asymmetric relations clarified)
+- `got_tracking/information_asymmetry.md` (10 major asymmetries listed)
 
-#### Q1 — Names: cities, peoples, deity, saint, Founder, original nations
-**Source:** initial dump TBD list
-**Status:** pending
-**Note:** The trilogy may benefit from naming a few key items early (the cities, the saint, the Founder) but can defer the rest. Recommended approach: a dedicated naming session, since names carry tone load and shouldn't be improvised.
-
-#### Q2 — The Founder's deathbed statement, full content
-**Source:** initial dump TBD list
-**Status:** partially scoped (2026-04-28); remainder pending
-**Scoped contents:** Founder's full account of the working, her sister, her recognition-key choice, her killing of the seventh, her refusal to lead, her acknowledgement that the two-city split was already-emerged at her death (not her instruction). The statement does NOT issue commands; it bears witness.
-**Remaining open:** Other contents — particularly any final theological position on the Maker (sovereign person vs indifferent principle), specific instructions to her last apprentice about the binding-craft, her position on whether the wolves should ever be released. Defer to book-three structure work. Committed to substrate_bible.md §3.5 and canon.md C2.2.
-
-#### Q3 — The external threat that prompted the original alliance
-**Source:** initial dump TBD list
-**Status:** pending
-**Note:** Substrate-level. Affects the moral calculus of alliance formation (defensive emergency vs. opportunism). Recommend: world-lock session topic.
-
-#### Q4 — What the wolves are working toward in book three's climax
-**Source:** initial dump TBD list
-**Status:** committed (2026-04-28)
-**Resolution:** Three braided motives, all converging now: (1) hunt alliance-bloodline humans (recognition-key triage); (2) recover their seventh sibling (Stilled on the hill, partially aware, retrievable if the binding fails); (3) accrue bodies they cannot otherwise produce (sterile by nature; growing only by absorption). Trilogy's clock is the convergence of three decay/trigger curves: binding-inscription thinning + seventh's containment degrading + Daughter's return completing the wolf-utterance countdown. Committed to substrate_bible.md §5.4 / §5.5 / §5.7.
-
-#### Q5 — Book one inciting events
-**Source:** initial dump TBD list
-**Status:** primary candidate identified (2026-04-28); details pending
-**Resolution-in-progress:** **The meteor strike** (canon C3.10) is the strongest opening event. Falls on the seventh Walking route's terminal zone, opens a canopy gap, forces every faction to respond, re-opens the cross-plain crossing as the trilogy's structural mechanism for reaching Hael. Other candidates fold in as consequences: the Forsworn deployment to the strike produces a captain death; the celestial sign pulls a longing-sick child toward the forest; the Archivist's research begins with archived meteor-records no one has read in a century. Committed to canon.md C3.10 + timeline.md year 0.
-**Remaining open:** Specific scene-level shape of the opening chapter; which POVs witness from which vantages; how the meteor's strike interacts with the Daughter's already-recent return.
-
-#### Q6 — Climactic events of all three books
-**Source:** initial dump TBD list
-**Status:** pending
-**Note:** Book three has three structural shapes proposed (POV travels late / failure-effects-piecing / lone POV reaches altar). Decision affects roster (whether anyone reaches Hael).
-
-#### Q7 — Whether to use Slot 8 (Hael Dissident) and Slot 9 (Trade-with-a-Wolf)
-**Source:** initial dump POV cast
-**Status:** pending
-**Note:** Both powerful, both crowd the cast. Recommendation: keep both as TBD-use until thread-weave session reveals which is structurally needed.
-
-#### Q8 — The tenth POV
-**Source:** initial dump POV cast
-**Status:** pending
-**Note:** Reserved for book two. Defer until book two outline exists.
-
-#### Q9 — The reformist noble houses, the Crown, specific Chantry leadership
-**Source:** initial dump TBD list
-**Status:** pending
-**Note:** Names + grievances + factions. Best handled in a dedicated naming + Velleth political-mapping session.
-
-#### Q10 — The trilogy's clock
-**Source:** initial dump TBD list
-**Status:** committed (2026-04-28)
-**Resolution:** Three convergent curves, all currently firing in year 0. (1) Binding-inscription thinning as hidden Loom-Warden bloodline dilutes; (2) Stilled seventh's containment architecture on the hill degrading without inhabitants; (3) wolf-utterance folio countdown completed by the Daughter's return from the forest. Wolves are moving now because all three converge. Committed to substrate_bible.md §5.7 and timeline.md year 0.
-
-#### Q11 — The bone-house and marrow-trade (discarded earlier; may be reincorporated)
-**Source:** initial dump TBD list
-**Status:** pending
-**Note:** Defer.
-
-#### Q12 — The night market / trade-with-a-wolf as institution vs single-character
-**Source:** initial dump TBD list
-**Status:** pending
-**Note:** Currently scoped as single-character (Slot 9), not city-institution. Confirm or re-expand.
+All changes are pending user approval as a block. Status: **committed pending review**.
 
 ---
 
-### Structural / spec items
+## Pending decisions surfaced from v2.0 lock
 
-#### S1 — Day/Night Rule operational threshold
-**Source:** initial structural review
-**Status:** partially scoped (2026-04-28); remainder pending
-**Resolution scope:** Day/Night Rule retconned to be smoke-keyed, not daylight-keyed (canon C1.1, retcon log v0.2). Wolves cannot tolerate Chantry-fire smoke. Astronomical daylight is a marginal contributing factor. Forest stays wolf territory because canopy seals smoke out. Committed to canon.md C1.1 and rules_and_physics.md.
-**Remaining open:** Specific wind/weather thresholds for smoke dispersion failure; behavior in solstices, eclipses, deep winter atmospheric inversions. Defer to scene-work as needed.
+### V1 — Names
+**Status:** pending; held for naming session
+- City-register name for "the Pale" (placeholder)
+- Pale-tongue self-reference (gloss)
+- Six Wall-House names
+- High Bell-House names
+- The Cellarmaster's name
+- The High Chantor's name
+- The senior Astronomer's name (if not Belit Toren as final)
+- The Pale's senior ritual-specialist order's name (TBD designation; do not use Stoneward)
+- The river's name
+- The dynasty's name (Feran III's house)
+- Captain Ovrin's scout-friend's Pale name
+- Marsa's clan name
+- Pale POV (slot 9) name (in their language)
 
-#### S2 — Wolves' relationship to artificial light
-**Source:** initial structural review
-**Status:** pending
-**Destination:** `world/rules_and_physics.md`
-**Note:** Do torches / lanterns create protective zones, or merely fail to drive them off?
+### V2 — The contained at the bottom of the under-place
+**Status:** pending; substrate session
+- Lock the working hypothesis (substrate §4.3) or hold open
+- Decision needed before book three's climactic chapter outline
 
-#### S3 — Can wolves be killed by ordinary weapons?
-**Source:** initial structural review
-**Status:** pending
-**Destination:** `world/rules_and_physics.md`
-**Note:** Has any Forsworn ever done it? Affects Walking Forsworn arc plausibility.
+### V3 — The Pale's third faction
+**Status:** pending; Pale culture session
+- Whether to add a third faction (the withdrawal/preservation position) or keep Old Way / Final Way as binary
+
+### V4 — The catastrophe of -3700
+**Status:** pending; substrate session
+- Pick a tradition (Civil War / Plague / First Stirring / External Threat) or hold open with one as soft-canonical
+
+### V5 — Velleth-folk's reason for fleeing the eastern continent
+**Status:** pending; substrate session
+- Open in current substrate; lock or hold open
+
+### V6 — Marsa's specific clan and back-channel mechanics
+**Status:** pending; Pale culture session
+- Clan-of-origin specifics
+- Back-channel contact's specifics (a third-generation Velleth-citizen merchant in the Pale Quarter — name, family, business)
+
+### V7 — What is in the coffer Aerin opens
+**Status:** pending; thread-weave session
+- Substrate working hypothesis: a body, partially prepared, of someone Aerin recognizes
+- Specific: pick the body's identity before the scene
+
+### V8 — Cael's character
+**Status:** pending; character-dev session
+- Boy-king as protagonist of regency-war chapters; needs Want/Need/Wound
+
+### V9 — Pale culture deep work
+**Status:** pending; Pale culture session
+- Settlement layout, daily life, food, craft, art, body-marking specifics, courtship and bond-rite, ordinary death-rites in operational detail
+- The Pale's full cosmology beyond the under-place
+- Clan-naming conventions
+
+### V10 — The Underwall layout
+**Status:** pending; Underwall session
+- Full descent map: layers, named galleries, jailer-caste territory, the Cellarmaster's chambers, Karro's rise path
+- Connection points to the buried city
+
+---
+
+## Pending items from earlier sessions (re-surfaced)
+
+### Cold-open lock
+**Status:** soft-locked at v2.0 — Pale council scene, last winter, vote on the Tribute. Final Way prevails.
+**Confirm:** the cold-open is the Pale council, not Aerin at the Marker Stone. (User signaled lock in this session; confirm.)
+
+### POV count and pruning
+**Status:** still 10. Under descent-axis (now: partial descent only), the count is sustainable. No pruning needed at this lock.
 
 ---
 
 ## Triaged / committed
-*(empty)*
+*(empty for v2.0; this session's locks moved to "v2.0 design locks" above.)*
 
 ## Dropped
-*(empty)*
+
+### Items dropped in v0 → v1.0 transition (2026-05-06)
+- Q1 through Q12, S1 through S3 from the original Velleth/Hael/wolves/binding/Loom-Wardens/Stilling concept (all obsolete)
+
+### Items dropped in v1.0 → v2.0 transition (2026-05-08)
+- The psychopomp framing for outsiders
+- The armored cipher (Returned-Tools / wardens) framing
+- The body-snatcher Drafts mechanic
+- The ecosystem of creature-types (Singers, Carriers, Penitents, Lifted, Wrong-Children, Crowned, Quiet Brides, Counters)
+- The Tall Ones / Walkers / Mothers / Rememberers / Smiling / Knockers / Listeners / Slow / Asking / Twins single-creature options
+- The Pilgrims / Drowned / Listening Column / Fasting / Wedding Party / Plague-Children / Owed / Empty Mothers / Self-Bearers / Wall-Listeners literary-anchored options
+- The Wife / Loved / Small One / Late Letter / Family Portrait / Slow Mistake / Song / Following / Older Sister / Contract horror-flash options
+- The Stoneward order (specific designation; the Pale's senior ritual-specialists exist but should not be called Stoneward)
+- The "wall keeps the city in" inversion in its strongest form (Velleth-folk are not literally prisoners; the wall is defensive, just defending the wrong thing)
+- The full-descent structural pivot (Karro descends but the trilogy is not Gormenghast/F&H whole-trilogy-shape)

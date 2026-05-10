@@ -1,6 +1,8 @@
 # Survivals Index
 
-Registry of substrate→present surfacings. The operational tool for the Marika-Hornsent technique. Every fragment that surfaces in the trilogy is logged here so the reveal is auditable across three books.
+Registry of substrate→present surfacings. The operational tool for the slow-reveal technique. Every fragment that surfaces in the trilogy is logged here so the reveal is auditable across three books.
+
+**Version:** v2.0 (2026-05-08; survivals reframed around Pale-influence in city culture rather than wolf/binding/Founding fragments)
 
 ---
 
@@ -8,9 +10,9 @@ Registry of substrate→present surfacings. The operational tool for the Marika-
 
 ```
 ID: [SURV-N]
-Form: [relic / proverb / gesture / recipe / architecture / craft / agriculture / heraldry / song / name / pattern / illness]
+Form: [folk-religion / proverb / gesture / recipe / architecture / craft / agriculture / heraldry / song / name / pattern / illness / vocabulary]
 Present-day surface: [what it looks like in Velleth — neutral, unmarked, ordinary]
-Substrate origin: [what it was — alliance / subject / Loom-Warden / honored-enmity / other]
+Substrate origin: [what it was — Pale-influence / pre-Velleth / cabal-knowledge / etc.]
 Knowable-to-Velleth-POV: [yes / no / conditional]
 Reader-legible: [chapter at which the reader could plausibly connect this to substrate]
 Appears in: [chapter, scene, POV]
@@ -21,52 +23,57 @@ Notes:
 
 ## Categories (populate as instances are introduced in scenes)
 
-### Heirloom relics
-*Aristocratic and old families keep, in private chapels or family vaults, a single preserved relic of a distant ancestor — usually a hand, sometimes a skull, occasionally a heart in oil. Called "the elder" or "the witness." Brought out at family rituals. Reads as medieval Catholic-style reliquary practice.*
+### Pale-language fragments in Velleth speech
+*Trade-creole vocabulary has leaked into Velleth dialects across two centuries of border-trade and refugee absorption. Words that mean nothing in city tongue — placeholder examples — but are recognizable as creole roots to anyone who has worked the perimeter.*
 
-Substrate origin: original-people body-craft, household altar-equipment, individualized to one ancestor across six centuries of Catholic-shape drift.
+Catalogued examples (TBD):
+- A Pale Quarter slang term for "stranger arriving" derived from creole root
+- A Cleared Ring farmer's idiom for "harvest left for the field" (substrate: a Pale rite-fragment for partial offerings)
+- A specific cup-shape sold in border markets, named in both languages
 
-*(no specific instances logged yet)*
+### Folk-religion in Cleared Ring villages
+*Saints with no Chantry register. Charms for crop-protection, child-protection, weather. Some inherited from pre-Velleth practice; some absorbed from Pale-influence via centuries of border-trade and adopted-captive lineages re-emerging as Velleth families.*
 
-### Funeral rites with form but reduced substance
-*Bodies processed by Chantry priests over three days. Bones cleaned, certain organs preserved in small stone urns kept by the family, placed on the family altar (now a small shelf, often holding only candles and a Chantry icon — original function as body-equipment storage forgotten). Most families have urns interred at the Chantry after a year. Some keep them.*
+Catalogued examples (TBD):
+- Saint of the Last Furrow (Cleared Ring villages; charm involves a stone left at the edge of the plowed field — substrate: Pale rite-fragment, recognized by Marsa but no city POV)
+- The "Mother's Hand" charm (Pale Quarter midwifery; small leather pouch worn at the hip during pregnancy — substrate: degraded version of Pale dried-finger-braiding ancestral memorial)
+- Specific weather-prayers used by river-merchants (substrate: creole-influenced, known to Mira Halon)
 
-*(no specific instances logged yet)*
+### Cabal-internal proverbs
+*Phrases used among Wall-House cabal members and their senior staff that have no public meaning — code for cabal-business.*
+
+Catalogued examples (TBD):
+- "The marker is heavy this season" (used in cabal correspondence; means the Tribute volume is straining the Underwall pen-capacity)
+- "The road takes its own" (means an Iron Road convoy has been mauled; cabal will make political accommodations)
+- "He has read the Stone" (means a cabal member has had direct contact with a Pale attendant at the Marker Stone; one of the cabal's qualifications-for-trust)
+
+### Architectural traces
+*Buildings in the Old Quarter that incorporate buried-city stone in their foundations or lower courses. Mostly invisible; occasionally identifiable by mason's-eye to a hereditary jailer-caste member who has seen similar in the Mid Underwall.*
+
+Catalogued examples (TBD):
+- Specific old buildings whose foundations contain worked stone of an earlier civilization
+- A small Old Quarter chapel whose altar-stone is, in fact, a piece recovered from the Mid Underwall during the post-17-Year-War rebuild — used because it was the right size, with no theological awareness of its origin
+
+### Underwall jailer-caste vocabulary
+*Closed-trade vocabulary used by the hereditary jailer-castes. Some of it overlaps with creole; some is older Velleth slang; some refers to features of the Mid Underwall the surface city does not know exist.*
+
+Catalogued examples (TBD):
+- "The old gallery" — refers to a specific Mid Underwall corridor that is in fact a buried-city street
+- "The cold step" — a temperature-anomaly point at a specific descent; the contained's stirring is felt here marginally
+- "Reading the mason's hand" — recognizing pre-Velleth construction in foundations
+
+### The Tribute-rider's deniable kit
+*The Wall-House delivery-rider wears plain courier kit with one cabal-marker. The marker is a small inconspicuous emblem on the saddlebag — a stylized stone-shape. The marker is meaningless to anyone outside the cabal; to a Pale attendant at the Marker Stone, it is the recognition-signal that this rider is sanctioned.*
 
 ### Folk medicine in old women's hands
-*In poorer quarters and rural villages, certain old women practice forms of healing involving preserved family material — a grandmother's tooth pressed against a sick child's gum, a father's hair burned and breathed by a grieving widow, dried tissue from a heart-vial in a healing tea in trace quantity. Technically illegal under Chantry doctrine; persistently practiced; performed in private; never discussed.*
+*In Pale Quarter and rural villages, certain old women practice forms of healing that include bone-fragment poultices, dried-tissue infusions in trace quantities, certain breath-and-touch rituals. Technically illegal under Chantry doctrine; persistently practiced; performed in private; never discussed.*
 
-*(no specific instances logged yet)*
-
-### Proverbs and gestures with lost origins
-*Velleth speech is full of expressions whose original meanings are lost.*
-
-Catalogued examples (populate / expand):
-- *"to see with one's father's eye"* — substrate: original-people consumed-eye-fragment for vision/decision craft
-- *"to eat the heart of one's grief"* — substrate: original-people heart-consumption in mourning
-- *"to wear one's grandmother in the hand"* — substrate: hair woven into descendants' garments
-- The Forsworn captain's small gesture before opening the gate at dawn — substrate: gesture of receiving the hand of the ancestor before opening a household door
-
-### Architectural and craft traces
-- Stained-glass abstract geometric patterns descend from nation-pattern motifs
-- Noble heraldry retains motifs originally from captured-enemy patterns
-- Bridal weaves descend from identity-cloths
-- Specific old buildings contain, in foundations, polished bone mortared into stone
-
-### Agricultural traces
-- Specific present-day crops in Velleth retain old names [TBD: which]
-- Specific harvest practices retain old gestures [TBD: which]
-- The Cleared Ring may include cultivated plots of old crops, tended in old ways no one fully understands
-
-### The Communion of Return (vessel-oil)
-The largest single survival, sitting in plain sight. See substrate_bible.md §8.
-
-### The longing-sickness
-Selects subject-descended families. See substrate_bible.md §5.3, canon C1.9.
+Some of this is Pale-influence (degraded versions of Pale ancestral-material rites, learned from adopted-captive descendants two or three generations back). Some is older Velleth folk-medicine. The two are no longer distinguishable.
 
 ---
 
 ## Audit (book-level)
+
 *(empty — populate as scenes are written)*
 
 Format:

@@ -4,9 +4,9 @@ One-page map of the system. Updated as canon evolves.
 
 ## Project
 
-Multi-POV grounded epic, GoT-shaped trilogy. All POVs in **Velleth** in books one and two; one Forest-folk POV opens in book two. Sister-port **Hael** off-page, accessed through one POV courier. The world contains two distinct human peoples; the supernatural is regional, ritualized, contested, and never the engine. See `reference/substrate_bible.md` for author-canon; `world/canon.md` for in-world canon. The gap between them is the trilogy's payoff.
+Multi-POV grounded epic, GoT-shaped trilogy. Velleth, the largest of the continent's twelve dwindling clearing-cities, has been at low-grade siege with **the Pale** for three thousand years. The Pale are a continental civilization the city has misread as savages. The world is anthropological-historical; the supernatural footprint is near-zero, with one ambiguity at the bottom of the buried city beneath Velleth's prison. The trilogy's deepest reveals are theological and political, not mystical.
 
-**Canon version:** v1.0 (full redesign — 2026-05-06; previous draft archived to `/archive/v0/`)
+**Canon version:** v2.0 (Pale-as-people lock — 2026-05-08; v1.0 retained in git history; v0 wolves/binding/Loom-Wardens draft archived to `/archive/v0/`)
 **POV count:** 0 active / 10 slots provisioned
 **Active threads:** 0 (seeded)
 **Inbox pending:** see `inbox/capture_log.md`
@@ -15,7 +15,7 @@ Multi-POV grounded epic, GoT-shaped trilogy. All POVs in **Velleth** in books on
 
 ## Concept (one paragraph)
 
-Velleth is an ancient walled city of ~200,000 in a clearing within a continental forest, connected to the coastal port-city Hael by the Iron Road. For 3000 years it has been at low-grade war with the Forest-folk — a different people, physically distinct, linguistically unrelated. For 200 years it has secretly paid a quarterly Tribute of human bodies, drawn from its prison-system the **Underwall**, in exchange for what the city believes is reduced raiding. This year the Tribute was refused. The Iron Road is closing. The king is dying. *Beneath* the cover-up: the Tribute is funeral work performed by the Forest-folk for the city's unmarked dead, which would otherwise feed **the Below** — the world's great anti-grave, beneath the Underwall, that both peoples have been jointly containing for three thousand years. The city has never known.
+Velleth is an ancient walled city of ~200,000 in a clearing within a continental forest. For three thousand years it has been at low-grade siege with **the Pale** — a continental human civilization, dispersed across the interior, perhaps 250,000 strong, organized in clan-bands without a state, speaking unrelated languages, with a deeply theological investment in the place beneath Velleth. For 200 years the city has secretly delivered a quarterly **Tribute** of human bodies to the Pale at the Marker Stone, in what the city believes is appeasement of savages. In fact, the Tribute is the Pale performing rites on the city's unmarked dead and returning them to **the under-place**: a buried Pale city of the deep past, beneath the Underwall, at whose center is a temple, and at whose deepest level is **what the temple was built to contain.** Last winter, the Pale's continental council voted, narrowly, to end the Tribute arrangement — the **Final Way faction** prevailed over the **Old Way**, and is now coordinating across the continent to break Velleth and reach the under-place freely. The Tribute refusal is the opening declaration. The Iron Road is closing. The king is dying. The city does not know what is happening.
 
 ---
 
@@ -25,29 +25,28 @@ Velleth is an ancient walled city of ~200,000 in a clearing within a continental
 - [CLAUDE.md](CLAUDE.md) — the agent operating system
 
 ### Session-start reads (CLAUDE.md §1)
-- [INDEX.md](INDEX.md) — this file
-- [world/canon.md](world/canon.md) — locked truths, tiered
-- [got_tracking/power_map.md](got_tracking/power_map.md) — present faction balance
-- [threads/_thread_status.md](threads/_thread_status.md) — active/dormant register
-- [characters/_roster.md](characters/_roster.md) — POV slots
-- [inbox/capture_log.md](inbox/capture_log.md) — pending captures
+- [INDEX.md](INDEX.md)
+- [world/canon.md](world/canon.md)
+- [got_tracking/power_map.md](got_tracking/power_map.md)
+- [threads/_thread_status.md](threads/_thread_status.md)
+- [characters/_roster.md](characters/_roster.md)
+- [inbox/capture_log.md](inbox/capture_log.md)
 
 ### World
 - [world/canon.md](world/canon.md) — Tier 1/2/3 in-world canon
-- [world/rules_and_physics.md](world/rules_and_physics.md) — the two peoples, magic discretion, the Below
-- [world/geography.md](world/geography.md) — Velleth, the Clearing, the Iron Road, Hael, the forest
-- [world/factions.md](world/factions.md) — Crown, Wall Houses, Bell Houses, Chantry, Astronomers, Underwall, Hael Council, Forest-folk
-- [world/timeline.md](world/timeline.md) — both migrations → war → compact → present
-- [world/culture_and_daily_life.md](world/culture_and_daily_life.md) — surface culture (sparse — TBD)
+- [world/rules_and_physics.md](world/rules_and_physics.md) — the two peoples, magic discretion, the under-place
+- [world/geography.md](world/geography.md) — Velleth, the Clearing, the Iron Road, Hael, the forest, the under-place
+- [world/factions.md](world/factions.md) — Crown, Wall Houses, Bell Houses, Chantry, Astronomers, Underwall, Hael Council, the Pale
+- [world/timeline.md](world/timeline.md) — the Pale's deep past, Velleth's arrival, the war, the Compact, present
+- [world/culture_and_daily_life.md](world/culture_and_daily_life.md) — Velleth surface culture, Pale culture (sketch)
 
 ### Characters
 - [characters/_roster.md](characters/_roster.md) — 10 POV slots
-- `characters/[name]_sheet.md` — one per POV (Want / Need / Wound / Lie / Ghost) — none drafted yet
+- `characters/[name]_sheet.md` — none drafted yet
 
 ### Threads
-- [threads/_thread_status.md](threads/_thread_status.md) — register
-- `threads/thread_[name].md` — one per active thread (none drafted)
-- [threads/intersections.md](threads/intersections.md) — collision points
+- [threads/_thread_status.md](threads/_thread_status.md)
+- [threads/intersections.md](threads/intersections.md)
 
 ### GoT tracking
 - [got_tracking/power_map.md](got_tracking/power_map.md)
@@ -56,13 +55,13 @@ Velleth is an ancient walled city of ~200,000 in a clearing within a continental
 - [got_tracking/information_asymmetry.md](got_tracking/information_asymmetry.md)
 
 ### Reference
-- [reference/substrate_bible.md](reference/substrate_bible.md) — author-canon (the Below, both migrations, what the Forest-folk actually are)
-- [reference/survivals_index.md](reference/survivals_index.md) — folk-survivals of substrate in city culture
-- [reference/tone_guide.md](reference/tone_guide.md) — registers
-- [reference/stakes_ledger.md](reference/stakes_ledger.md) — death-and-cost log
+- [reference/substrate_bible.md](reference/substrate_bible.md) — author-canon (the Pale's deep history, the under-place, what's at the bottom)
+- [reference/survivals_index.md](reference/survivals_index.md)
+- [reference/tone_guide.md](reference/tone_guide.md)
+- [reference/stakes_ledger.md](reference/stakes_ledger.md)
 
 ### Inbox
-- [inbox/capture_log.md](inbox/capture_log.md) — anti-void
+- [inbox/capture_log.md](inbox/capture_log.md)
 
 ### Sessions
 - [sessions/world_lock.md](sessions/world_lock.md)
@@ -73,19 +72,18 @@ Velleth is an ancient walled city of ~200,000 in a clearing within a continental
 - [sessions/power_audit.md](sessions/power_audit.md)
 
 ### Archive
-- `archive/v0/` — previous draft (wolves / binding / Loom-Wardens / Stilling / Founder concept), preserved as record. Not loaded by session-start protocol.
+- `archive/v0/` — wolves/binding/Loom-Wardens/Stilling draft (fully discarded)
+- v1.0 (psychopomp/in-between iteration) — preserved in git history at commit `99169ff`, not on disk
 
 ---
 
 ## What's next-session work
 
-Five threads explicitly held open by the user as upcoming work, in roughly this order:
-
-1. **The Below.** Author-canon working hypothesis lives in `reference/substrate_bible.md` §4. Needs to be locked before deep-Underwall scene work.
-2. **Forest-folk culture.** Beyond psychopomp organization and three-faction politics, almost everything — kinship structure, daily life, settlement patterns, language family, naming, food, what their winters look like — is open. See `world/factions.md` §Forest-folk and `reference/substrate_bible.md` §3.
-3. **Forest-folk motives in detail.** Three-faction structure (Keepers / Returners / Quiet Ones) is locked at high level. Specific grievances, leadership, Returner-strategy beyond the Tribute refusal and road squeeze — TBD.
-4. **The Underwall.** Layout, governance, daily life, the Cellarmaster, the prisoner-society, the chirurgeon-pen, the tribute-pens. Sketched in `world/geography.md` and `world/factions.md`. Needs a session.
-5. **POV motives.** The 10 slots in `characters/_roster.md` have functions and arcs at structural level; Want/Need/Wound/Lie/Ghost sheets are not drafted. A character-dev pass per POV is the unblock for any scene work.
+1. **Naming session.** "The Pale" is placeholder. The continental savage civilization needs a city-register name (the Pale, the Wild, the Skinned, etc.) and a glossable Pale-tongue self-reference. Wall-House names. Bell-House names. Cellarmaster, High Chantor, Senior Astronomer, river name, dynasty name. All TBD.
+2. **Pale culture session.** Their funerary practice (preserved dead, worn skins, consulted ancestors), their continental council structure, their cosmology, their internal divisions beyond Old Way / Final Way (third faction TBD?). Marsa's clan-of-origin specifics. Captain Ovrin's scout-friend specifics.
+3. **The under-place session.** Architecture of the buried city, rite-mechanics for what the Pale do at it, the temple's structure, what is at the bottom (locked in `substrate_bible.md` §4 but needs deepening for scene work).
+4. **Underwall layout.** The city's prison-architecture as the upper layers of the buried Pale city. Karro's descent path. The Cellarmaster's territory. The chirurgeon-pen and its proximity to deeper levels.
+5. **POV sheets.** None drafted. Each needs Want / Need / Wound / Lie / Ghost. Order recommendation: Aerin → Karro → Belit → Marsa → Feran → Ovrin → Iven → Mira → Bell-House Bastard → Pale POV.
 
 These are the next work, not loose ends.
 
@@ -94,6 +92,6 @@ These are the next work, not loose ends.
 ## Active CLAUDE.md amendments
 
 - **Amendment 1 (§2 Step 0):** weight system — Heavy / Mixed / Light prompts.
-- **Amendment 2 (§1):** session-scoped reads. Read once per session.
-- **Amendment 3 (§3):** triage cadence — every ~15 turns, surface stale inbox items.
+- **Amendment 2 (§1):** session-scoped reads.
+- **Amendment 3 (§3):** triage cadence — every ~15 turns.
 - **Amendment 4 (§13):** file size guardrails.
