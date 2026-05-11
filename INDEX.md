@@ -6,7 +6,8 @@ One-page map of the system. Updated as canon evolves.
 
 Gothic feudal-political trilogy set in **the last city of humanity** — a walled valley containing the Crown and four great houses. Inside the walls: GoT-style political intrigue between five domains. Outside the walls: AoT-style mystery — something kills, and an enormous keep looms in the willow forest. The dungeon beneath the city is connected, by long-sealed passages, to the keep.
 
-**Tonal anchors:** Curse of Strahd, Gormenghast, Game of Thrones, Attack on Titan.
+**Prose style:** ASOIAF, full stop. Readable, propulsive, multi-POV, page-turner discipline.
+**Atmosphere and imagery sources** (not prose templates): Curse of Strahd (gothic mood), Gormenghast (architectural enormity, ritual decay), Attack on Titan (wall-and-beyond structure).
 
 **Canon version:** v3.0 (full restart — 2026-05-09; v2.0 and v0 archived to `/archive/`)
 **POV count:** 0 / TBD slots
