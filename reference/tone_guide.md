@@ -2,32 +2,26 @@
 
 Registers and when each applies. Loaded for any SCENE-class prompt.
 
-**Version:** v2.0 (2026-05-08; high-magic registers dropped, anthropological-political registers foregrounded; aligned with Pale-as-people lock)
+**Version:** v3.0 (2026-05-09; full restart aligned with Curse of Strahd / Gormenghast / GoT / AoT lock)
 
 ---
 
 ## Reference stack
 
-The trilogy's load-bearing references, with use-cases:
+The trilogy's load-bearing references:
 
-- **GoT (ASOIAF) — skeleton.** Multi-POV structure, dynastic politics, supernatural restraint, gendered medieval brutality treated honestly, mundane interiority that competes with plot.
-- **Cormac McCarthy — perimeter texture.** *Blood Meridian* / *The Road* prose for forest scenes, encounters with the Pale, violence rendered with austere grammar. Use sparingly; do not overdose.
-- **Breaking Bad — Karro's arc.** Moral descent through small, competent, conscienceless choices. Domestic scenes that earn the descent.
-- **F&H — descent atmosphere.** Karro's Underwall scenes specifically, and any deep-Underwall material. Interactive degrading horror; the protagonist pays.
-- **Cyberpunk 2077 — Wall vs Bell class war.** Class-rage, institutional rot, urban inequity. Pale Quarter scenes especially.
-- **Elden Ring — deep-history reveal architecture.** The under-place's slow reveal across three books. Lore as environmental archaeology.
-- **AoT — structural-inversion mechanic only.** The "we have been wrong about the wall, and what is outside, and what we are" mechanic. Not the giant-monster aesthetic.
-- **The Last of Us — what to avoid.** No multi-stage creature ecosystem. No fungal-evolution. The outsiders are not monsters with subtypes.
+- **Game of Thrones (ASOIAF) — inside-the-walls skeleton.** Multi-POV politics. The four houses and the Crown. Succession, marriages, civil-war-risk, intrigue. Gendered medieval brutality treated honestly. Mundane interiority that competes with plot.
+- **Curse of Strahd — gothic tonality.** Wet, ominous, ancestral. The valley as Barovia. The Keep as Castle Ravenloft. The outside people as Vistani-equivalent. The trapped feeling.
+- **Gormenghast — architectural enormity, ritual decay.** The Keep as a Gormenghast-scale building. Generations of hereditary office (the West House watcher-knights). Ritual older than understanding.
+- **Attack on Titan — outside-the-walls mystery.** The wall as a real boundary of knowledge. What kills out there. The last city of humanity. Expeditions. The slow reveal of what the outside actually is.
 
 ---
 
 ## The biblical / Saramago register
 
-**Use for:** the city in its self-perception. Crown scenes, Chantry scenes, anything that takes the official world at face value. Dominant in book one.
+**Use for:** the city in its self-perception. Crown scenes, High Temple scenes, anything that takes the official world at face value. Dominant in book one.
 
 **Density:** thick prose, long sentences, accumulated weight. Refusal to explain metaphysics — the world is the way it is.
-
-**Reference:** Saramago's *Ensaio sobre a Cegueira* — the threat as permanent condition.
 
 ---
 
@@ -37,47 +31,45 @@ The trilogy's load-bearing references, with use-cases:
 
 **Density:** mundane interiority that competes with plot. Supernatural restraint.
 
-**Reference:** ASOIAF.
+---
+
+## The Curse of Strahd register
+
+**Use for:** gothic atmospheric scenes. Wet weather, low light, ancestral interiors, the looming Keep at the horizon. Any scene where the trapped-ness of the valley is foreground.
+
+**Density:** humid prose, decaying-aristocratic detail, the specific gothic-romance of inheritance and doom.
+
+**Reference:** the Curse of Strahd module's tonality (Barovia, the Mists, Castle Ravenloft, the Vistani).
+
+---
+
+## The Gormenghast register
+
+**Use for:** the Keep's architecture, the West House's ancient halls, the high ceremonies of the Crown, scenes of ritual decay and inherited duty.
+
+**Density:** ornate prose, named architectural features doing narrative work, generations-old characters who are themselves architectural.
+
+**Reference:** Mervyn Peake's *Titus Groan* and *Gormenghast*.
+
+---
+
+## The AoT register
+
+**Use for:** outside-the-wall scenes. Expeditions. The discovery of breaches. The first glimpse of the Keep up close. Any scene at the boundary between the city's known and the unknown.
+
+**Density:** the slow approach of revelation. The reader's pulse should match the POV's pulse. What's outside is grounded but inscrutable.
+
+**Reference:** *Attack on Titan*'s wall sequences, especially the early seasons before the lore-dump.
 
 ---
 
 ## The Quiroga register
 
-**Use for:** the Listening-Woman, the Father in domestic scenes, working-class POV interiors. Karro's domestic chapters specifically.
+**Use for:** working-class POV interiors, domestic horror, household scenes that turn on a second reading.
 
-**Density:** accumulation of mundane detail. The chicken-mirror technique — small ordinary observations that turn, on a second reading, into the worst image in the book.
+**Density:** accumulation of mundane detail. Small ordinary observations that resolve, in retrospect, into the worst image of the chapter.
 
 **Reference:** "La gallina degollada."
-
----
-
-## The McCarthy register
-
-**Use for:** perimeter scenes. Captain Ovrin's patrol scenes, encounters with the Pale, the Iron Road's hostile passages. Late-book violence at the wall.
-
-**Density:** austere grammar. Long unpunctuated sentences. The land as the prose's main subject. Violence rendered without commentary.
-
-**Reference:** *Blood Meridian*, *The Road*, *Suttree*.
-
----
-
-## The F&H register
-
-**Use for:** Underwall scenes, especially Karro's deep-Underwall descent in books two and three. Marsa's vault scenes.
-
-**Density:** internal accumulation as the protagonist's cost. Interactive degrading horror — what they carry back is the horror.
-
-**Reference:** Fear & Hunger.
-
----
-
-## The Pale interiority register
-
-**Use for:** the Pale POV (slot 9) chapters in books two and three. Possibly Marsa's deepest interior moments.
-
-**Density:** alien interiority that the reader gradually learns to read. The Pale's cosmology and time-reckoning embedded in the prose without explanatory glosses. Time counted in passages, not years. Family in bond-rite terms, not blood. Death as a present continuous tense, not a past.
-
-**Reference:** Han Kang's *The Vegetarian* (interiority that the reader has to construct); Olga Tokarczuk's *Drive Your Plow* (alien-but-coherent worldview); Yoko Ogawa's *The Memory Police* (slow-reading what the prose is actually doing).
 
 ---
 
@@ -92,22 +84,12 @@ Before any character description or scene, run the four tests:
 
 Forbidden defaults: young, striking, emotionally intense, psychologically modern. Groups of women fierce-and-beautiful. Groups of men brooding-and-capable. Everyone basically a contemporary in costume.
 
-**Pale specifically:** they are not noble savages. They are not exotic. They are a different civilization with their own internal politics, hypocrisies, factional violence, individual cruelties, and ordinary kindnesses. A Pale clan-camp has people who don't like each other and can't hide it. The Pale are *us*, not *them*.
+**For the outside people:** they are not noble savages, not exotic, not picturesque. They are a different people with their own ordinary cruelties, kindnesses, internal politics. The city's reading of them is wrong in specific ways; the trilogy's job is to make their humanity legible without making them sentimental.
 
 ---
 
 ## Register interactions across the trilogy
 
-- **Book One:** biblical dominant. Quiroga undertone. McCarthy at the perimeter. F&H in the Underwall (limited). Pale interiority not yet present except briefly in Marsa's chapters.
-- **Book Two:** biblical fractures. Saramago bleed-in as truth comes. F&H rises (Karro's descent, the envoy mission). McCarthy expands. Pale interiority register established with slot 9.
-- **Book Three:** all registers in tension. The biological/political reveal forces register collisions — what was biblical becomes anthropological. McCarthy and F&H converge in the deep-Underwall climactic scenes.
-
----
-
-## Discarded registers (do not use)
-
-The following registers from v1.0 are dropped. The trilogy no longer supports them:
-
-- **Frieren register** (predators that mimic humanity). Dropped: the Pale are people, not mimics.
-- **Goya register** (figure-with-one-thing-wrong, substrate-eruption imagery). Dropped: no substrate-eruptions on-page; the Pale do not have body-wrongness in this version.
-- **Made in Abyss register** (system-as-exploitable-physics). Dropped: there is no rule-system to exploit; the Pale's rite-work is not legible-physics.
+- **Book One:** biblical and ASOIAF dominant. Curse of Strahd at the edges (the Keep on the horizon, the wet weather, the trapped feel). Gormenghast for high-ceremony scenes. AoT for the occasional outside-glimpse.
+- **Book Two:** Curse of Strahd rises (more outside, more Keep, more dread). AoT explicit. Gormenghast deepens as the Keep is approached.
+- **Book Three:** all registers in tension. The Keep's reveal forces register collisions. The political settlement happens in ASOIAF register; the metaphysical climax in some combination of Curse of Strahd and Gormenghast.
