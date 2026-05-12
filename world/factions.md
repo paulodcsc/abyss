@@ -1,80 +1,121 @@
 # Factions
 
-Present-day in-world factions. Substrate origins (where they descend from alliance/subject institutions) are noted but never narrated. Power positions tracked in `got_tracking/power_map.md`.
+Present-day in-world factions. Power positions tracked in `got_tracking/power_map.md`.
+
+**Version:** v3.0 (2026-05-09; full restart)
 
 ---
 
-## The Crown of Velleth
-**Status:** governing power
-**TBD:** ruling family/house name, current monarch, succession state, court factions, relationship to Chantry, relationship to Forsworn
+## The Crown
 
-**Notes:**
-- Bureaucratic, somewhat brutal
-- Enforces law and architecture (severe penalties for unauthorized perimeter approach, ordinances against shadow)
-- Ignores Forsworn reform requests
-- Has a reformist noble faction in opposition (see Slot 4 POV)
+The royal house. Sovereign over the valley by ancient claim and current arrangement.
 
----
+**Working assumptions:**
+- A single royal dynasty, with a documented succession line
+- Current monarch — TBD (age, gender, health, character all open)
+- Royal court of council, chancellors, ministers
+- Royal regiments (the only standing military force not under a house's command)
+- Royal academy (Crown-funded learning, including whatever the city has of historical record)
+- Royal mint, royal treasury, royal courts
 
-## The Chantry of Velleth
-**Status:** dominant religious institution
-**Architecture:** Romanesque-Gothic, stone, vaulted, abstract geometric stained glass (substrate: original-people pattern-cosmology)
-**Leadership:** the **Hierarch** [TBD: name] in the great Chantry; subordinate priests in parish chapels
+**Functional role:** arbiter between the four houses. Holds central plaza and high temple. Historically not strong enough militarily to dominate the four; rules through legitimacy, ceremony, and inter-house balance.
 
-**Theology (present):** A single divine principle — **the Maker** [TBD: in-world name] — created the world, animates the living, receives the dead. *Death is return to the Maker. Life is the loan of the Maker's substance.*
-
-**Sacrament:** the Communion of Return. Funeral return-bread contains *vessel-oil* (canon C2.3, substrate S8.2).
-
-### The three factions
-
-**Hierarch's party (orthodox-moderate)** — dominant. Holds central Chantry, most parishes, Crown's confidence. Treats return-bread as symbolic continuity.
-
-**Reformist movement (pre-rationalist)** — growing minority. Urban, literate, lay + small priesthood. Argues unexamined ritual needs theological re-examination. Most don't know about the oil; a few archive scholars are beginning to suspect.
-
-**Old Observance (traditionalist-mystic)** — marginal sub-order, ~300, scattered, mostly rural. Knows about the oil and considers it the heart of the sacrament. Funeral bread sometimes contains traces of ground bone. Mainstream tolerates them as quaint.
-
-### Hidden Loom-Warden lineages
-Three or four families. Mostly within Old Observance circles. One or two still practice the original altar-craft in private. (See substrate_bible.md §1.3, §8.3.) **Not a faction in the political sense — invisible to the Crown.**
+**TBD:** dynasty name, current monarch's name and situation, the council's composition, the queen/consort, the heirs, the recent political moves.
 
 ---
 
-## The Forsworn
-Velleth's military-religious order. Founded in the first generation. Sworn for life. No marriage, no property, no citizenry burial. Wear gray. Sigil: a single tree (substrate: descended from Saint Velleth iconography, originally the Founder's loom). Motto: *We go where the city does not.* (substrate: corrupted alliance soldier's oath.)
+## The North House
 
-### Wall Forsworn
-Largest. Garrison the walls, command the gates, respond to attacks. Most members serve here their whole lives.
+Northern quarter. Stone country.
 
-### Ring Forsworn
-Smaller. Patrol the cleared ring at night and the forest edge at dawn. Highest casualty rate. Develop dreaming-sickness, forest-tongue, and other slow conditions from prolonged proximity to the wolves' territory. Rotated to Wall after five years if alive.
+**Aesthetic:** martial, austere, cold-weather, plain-dressed in heavy wools and furs. Their colors are slate-grey and dark blue. Their architecture is unornamented stone.
+**Vassals:** lesser knights of the cliff-country, the quarrymen guild (powerful), the wall-guards of the North Pass.
+**Historical role:** the city's military strength. The North Pass was the gateway for past expeditions.
+**Cultural traits:** plain-spoken, oath-bound, slow to anger and slower to forgive.
 
-### Walking Forsworn
-Smallest (~30). Enter the forest in groups of four along **seven established routes** (substrate: original alliance scout paths through the working site). Mission: scout, recover, find what is beyond the forest. **Has not reached the forest's outer edge in three hundred years. The mission has become a death-cult in everything but name.**
-
-The order is failing openly. Reports to the Crown go ignored. Reform is impossible without admitting the founding was a lie.
-
-**TBD:** Forsworn captain names, route names, current commander of each branch, relationship to the Reformist Noble's project.
+**TBD:** house name, current head, recent history, internal politics.
 
 ---
 
-## Hael (as faction)
-**Knowable-to-Velleth-POV: severely limited.** Velleth treats Hael as the older sister-city, protector, source of the binding "they keep up there." See `substrate_bible.md` §6 for what Hael actually is.
+## The South House
 
-**Velleth's view of Hael:**
-- Older, prosperous, healthy
-- Pyres burn clear every dawn (Velleth doesn't know what burns)
-- Citizens look happy from afar
-- Receives the longing-sick (Velleth assumes warmly)
-- Maintains the binding by means Velleth doesn't ask about
+Southern quarter. Marsh-edge country.
 
----
+**Aesthetic:** wet-weather, oilcloth and hardened leather, drab-marsh colors with one bright accent each (different family-mark per knight). Their architecture is timber on stone foundations, often raised.
+**Vassals:** lesser knights of the marsh, the rangers (specialists in swamp-navigation), the fishers and fowlers guilds, the South Mire-Gate's wardens.
+**Historical role:** the city's only people who routinely approach the swamp's edge. Some have, in past generations, crossed deeper than the rest of the city believes possible.
+**Cultural traits:** quiet, weathered, capable of long patience; tendency to fatalism.
 
-## The Cutter Guild
-Maintains the Cleared Ring. **TBD:** size, organization, social standing, relation to Forsworn (overlap? rivalry?), apprenticeship structure.
+**TBD:** house name, current head, recent history, the rangers' actual reach.
 
 ---
 
-## Other factions to develop
-- Specific noble houses (the Reformist Noble's house + opposing houses) — TBD
-- Merchant guilds — TBD
-- Listening-women / wall-counters as informal women's order — TBD
-- The Forsworn-adjacent communities (families of, retired, exiled) — TBD
+## The East House
+
+Eastern quarter. River country.
+
+**Aesthetic:** mercantile prosperity. Fine linens and woven goods, southern-import dyes (the only ones the city sees), polished steel and gold. Their architecture is brick-and-stone with elaborate woodwork.
+**Vassals:** the merchant guilds (powerful), the East Gate's wardens, the river-pilots, the bankers' brotherhood.
+**Historical role:** the city's wealth. Their trade with the outside people through the East Gate is the only commerce the city has.
+**Cultural traits:** cosmopolitan within the valley, often regarded by the other houses as soft or self-interested. Their internal politics is the most contested (merchant-faction vs. old-blood-faction).
+
+**TBD:** house name, current head, the trade-balance specifics, internal merchant-old-blood tensions.
+
+---
+
+## The West House
+
+Western quarter. Wood-edge country.
+
+**Aesthetic:** old-aristocratic decline. Threadbare velvets, ancestral heraldry, dark muted colors. Their architecture is old stone partly subsiding, the castle built into the wall itself.
+**Vassals:** lesser knights of the wood-edge, the watch-keepers (the West House's hereditary office: continuous observation of the Keep from the high tower), the foresters guild.
+**Historical role:** **watchers of the Keep.** For generations, the West House has maintained continuous observation from their highest tower. The position is hereditary, prestigious, ruinously expensive to staff, and produces a class of half-mad watcher-knights who have spent decades looking at the Keep.
+**Cultural traits:** secretive, withdrawn, regarded by other houses as eccentric or worse. They know more than they share.
+
+**TBD:** house name, current head, what the watch-keepers actually know, what's in the West House's sealed library.
+
+---
+
+## The outside people
+
+A separate ethnic group, living in the willow forest and swamp. Numbers unknown to the city.
+
+**What's known to the city:**
+- They survive whatever kills city people outside the wall
+- They trade with the city, exclusively through the East Gate, in regular caravans (frequency TBD)
+- Different language, dress, customs
+- They do not socialize, do not stay overnight inside the wall (this rule is theirs, not the city's)
+- They appear to have leaders or representatives but no recognizable single ruler
+
+**What the city does not know:**
+- Where they live exactly
+- How they survive outside
+- Their relationship with the Keep
+- What they call themselves
+
+**TBD:** their name (city register and own), what they look like, what they trade (in and out), how often they come.
+
+---
+
+## Internal politics — current state
+
+The five-domain peace is fragile. Working assumptions:
+
+- The four houses have not openly warred in two or three generations
+- Active grievances exist between pairs (specific pairings TBD)
+- The Crown's authority has been declining for at least a generation
+- Marriage alliances criss-cross the houses, but loyalties run along blood-line as much as marriage-line
+- Each house has internal factions — old-blood vs. cadet branches, conservative vs. ambitious heirs, etc.
+
+The trilogy opens at year 0 with **something changing about the outside** (TBD) that disrupts this fragile peace. The political consequences cascade through the houses, the Crown, and the city.
+
+---
+
+## Open faction questions
+
+- All names — city, dynasty, four houses, outside people, the Keep, the river
+- Each house's current head and immediate family
+- The current monarch and royal-family situation
+- Inter-house grievances (which pairs hate each other, which are allied, marriage-history)
+- The outside people's specifics
+- The inciting event of year 0 that breaks the peace

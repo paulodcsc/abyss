@@ -1,59 +1,67 @@
 # Power Map — Present-Day Faction Balance
 
-Updated whenever a scene meaningfully shifts faction power (CLAUDE.md §5.5). Substrate-level (alliance, original peoples) is in `world/timeline.md` and `reference/substrate_bible.md` — this file tracks **only present-day Velleth.**
+Updated whenever a scene meaningfully shifts faction power (CLAUDE.md §5.5).
 
 Read at session start (CLAUDE.md §1).
 
----
-
-## Current balance (year 0, pre-trilogy)
-
-### The Crown of Velleth
-**Position:** dominant. Bureaucratic, somewhat brutal. Holds law, taxation, the Forsworn nominally, the city's gates.
-**Pressure:** rising — wolf attacks intensifying, Forsworn failing, longing-sickness undermining young families, reformist nobility coalescing.
-**Allies:** Chantry's Hierarch's party.
-**Tensions with:** Reformist nobility, indirectly the Chantry's reformist movement.
-**TBD:** ruling house, current monarch, succession state.
-
-### The Chantry — Hierarch's party
-**Position:** dominant within the Chantry. Backed by Crown.
-**Pressure:** stable but eroding from the reformist movement and from Old Observance non-cooperation.
-**TBD:** the Hierarch's name and politics.
-
-### The Chantry — Reformist movement
-**Position:** growing minority. Urban, literate, allied informally with reformist nobility.
-**Pressure:** rising. Reform energy concentrated on visible failures of orthodox practice.
-
-### The Chantry — Old Observance
-**Position:** marginal but stable. Tolerated as quaint by mainstream.
-**Pressure:** none current. **Vulnerable** if reformists ever realize what the vessel-oil actually is and turn anti-traditionalist energy on Old Observance specifically.
-
-### The Forsworn
-**Position:** failing openly. All three branches under pressure. Walking branch is a death-cult. Crown ignores reform requests.
-**Pressure:** terminal trajectory; reform only possible if founding myth opens.
-
-### Reformist nobility
-**Position:** opposition faction. **TBD:** size, lead house(s), specific reform target (Forsworn / Chantry / both).
-
-### Hael (in Velleth's perception)
-**Position:** sister-city, protector, mysterious. Velleth has no leverage.
-**Pressure (substrate, unknowable to Velleth POVs):** binding is thinning. Hael will fail before Velleth knows what Hael is.
+**Version:** v3.0 (2026-05-09; full restart)
 
 ---
 
-## Power-shift log
-*(empty — populate as scenes are written)*
+## Current balance (year 0, pre-trilogy opening)
 
-Format:
-```
-[Date / chapter] — [event] — shifts:
-  - [faction]: [direction] [magnitude] — [reason]
-```
+### The Crown
+**Position:** nominal sovereign; declining.
+**Pressure:** rising — succession question (TBD specifics), houses maneuvering, something changing about the outside.
+**Allies:** historically the East House (mercantile-Crown alliance); shifting.
+**Tensions with:** TBD per house.
+**Status of monarch:** TBD.
+
+### The North House
+**Position:** strong militarily, regionally dominant in cliff-country.
+**Pressure:** TBD.
+**Allies:** TBD.
+**Tensions with:** TBD (probably the East House on policy; possibly the West on the Keep question).
+
+### The South House
+**Position:** marginally regarded; quietly capable.
+**Pressure:** TBD; possibly something they have seen at the swamp's edge.
+**Allies:** TBD.
+**Tensions with:** TBD.
+
+### The East House
+**Position:** wealthiest; most cosmopolitan; structurally important via the trade gate.
+**Pressure:** the outside people's trade-patterns are shifting (TBD); merchant-faction vs old-blood-faction internally.
+**Allies:** historically the Crown.
+**Tensions with:** the North House (resource competition); the West House (the trade-gate vs Keep-watch priority dispute).
+
+### The West House
+**Position:** prestigious, ruinously expensive watch-duty, declining wealth.
+**Pressure:** the Keep is changing (TBD how); their hereditary office has become more demanding.
+**Allies:** few, by their own withdrawal.
+**Tensions with:** the East House; ambivalent with the Crown.
+
+### The outside people
+**Position:** external, but structurally important via the East Gate trade.
+**Pressure:** TBD — their behavior may be shifting in year 0.
+**Allies:** none formal.
+**Trade-frequency:** TBD; substrate decision.
 
 ---
 
-## TBD power questions
-- Which noble houses; which currently hold which Crown offices
-- Whether the Forsworn are formally Crown-controlled or autonomous
-- The Hierarch's relation to the Crown (advisor / rival / appointed)
-- The Cutter Guild's political weight
+## Power-shift events to track
+
+Anticipated structural shifts in the trilogy:
+
+1. **The inciting event of year 0.** TBD — something changes about the outside (Keep, kills, outside people) or something breaks the five-domain peace from inside (succession, scandal, war-trigger).
+2. **The first major inter-house political move** in response to the inciting event.
+3. **The first dungeon-breach** that is officially recognized.
+4. **The first expedition** outside the walls — successful or otherwise.
+5. **The first outside-people behavioral shift** that the city cannot ignore.
+6. **Royal succession event** (if the monarch dies in book one).
+7. **The Keep's first visible change** (if it changes).
+8. **The first major casualty** among the houses' leadership.
+9. **The first dungeon-Keep passage breach.**
+10. **The trilogy's culminating shift** in book three.
+
+Each will trigger a power-map update once written into scenes.

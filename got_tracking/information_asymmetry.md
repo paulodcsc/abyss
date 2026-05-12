@@ -1,8 +1,10 @@
 # Information Asymmetry
 
-Per CLAUDE.md §5.2 / §7: characters cannot act on information they do not have. Check this file before any proposed action. Populate as scenes are written.
+Per CLAUDE.md §5.2 / §7: characters cannot act on information they do not have.
 
-This is the single most powerful and fragile multi-POV tool. The trilogy's structural irony lives here.
+The trilogy's structural irony lives here.
+
+**Version:** v3.0 (2026-05-09; full restart)
 
 ---
 
@@ -10,7 +12,7 @@ This is the single most powerful and fragile multi-POV tool. The trilogy's struc
 
 ```
 Fact: [statement]
-Knowable register: [Tier 1 in-world canon / Tier 2 / Tier 3 / substrate]
+Knowable register: [Tier 1 canon / Tier 2 / Tier 3 / substrate]
 Reader knows: [from chapter X]
 
 Who knows / when learned / how:
@@ -25,42 +27,52 @@ Who has access to learn:
 
 ---
 
-## Major asymmetries (frame-level, populate per character as POVs sheet)
+## Major asymmetries (frame-level — locked in v3.0)
 
-### Asymmetry I — What the wolves are
-**Reader learns:** progressively across all three books. Strong hint by mid-book-two.
-**No Velleth POV starts knowing.**
-**Conditional learners:** Archivist (most likely), Old Observance figure (oblique), Walking Forsworn Captain (mimicry-victim), Trade-with-a-Wolf character (deceived but proximate).
+### Asymmetry I — What kills outside the wall
+**Knowable register:** substrate §0
+**Reader learns:** progressively across the trilogy; possibly never fully confirmed
+**City POVs:** none know. Folk-explanations circulate; none are confirmed.
+**Outside people:** may know fully, partially, or not at all. Substrate decision pending.
 
-### Asymmetry II — That the wolves recognize bloodline
-**Reader learns:** book one hints, book two confirmation.
-**Velleth doesn't know.** The wolves know everyone perfectly.
+### Asymmetry II — What the Keep is
+**Knowable register:** substrate §0
+**Reader learns:** book three, probably with some ambiguity preserved
+**City POVs:** none know. The West House's hereditary watchers have accumulated observations but no working theory. Their library may have older fragments.
+**Outside people:** unknown what they know.
 
-### Asymmetry III — What Hael actually is
-**Reader learns:** book two onward.
-**Velleth doesn't know.** Hael knows fully (Confirmed adults).
+### Asymmetry III — The dungeon-Keep connection
+**Knowable register:** Tier 1 canon T1.9
+**Reader learns:** early book one (a breach is discovered, or has been discovered, or surfaces in a Crown record); deepening across all three books
+**City POVs:** the Crown's senior council probably has fragments. The West House probably has more. The High Temple may have founding-era records. Nobody has a complete picture.
 
-### Asymmetry IV — Saint Velleth was a woman
-**Reader learns:** book three.
-**Almost no one in Velleth knows.** A few sealed Hael archive items. Possibly one hidden Loom-Warden lineage.
+### Asymmetry IV — The four houses' true origins
+**Knowable register:** substrate §4 (TBD)
+**Reader learns:** progressively
+**City POVs:** each house has its own self-mythologized origin story. The other houses may have grievances about each other's claims. The true origins are author-canon, may diverge significantly from any in-world story.
 
-### Asymmetry V — The vessel-oil
-**Reader learns:** late book one or book two via archive scenes.
-**In-world knowers:** the Hierarch, senior priests, Chantry bakers, Old Observance, hidden Loom-Wardens. Most laity does not consciously think about it.
+### Asymmetry V — What's actually changing in year 0
+**Knowable register:** substrate §8 (TBD)
+**Reader learns:** the trilogy's inciting event becomes visible across book one
+**City POVs:** different POVs see different fragments. The trilogy's first-act tension is the city POVs trying to assemble the picture from incomplete views.
 
-### Asymmetry VI — The longing-sickness selects bloodline
-**Reader learns:** book two.
-**No Velleth POV starts knowing.** The Archivist may piece it together from Chantry records cross-referenced with subject-descended family registers.
+### Asymmetry VI — Royal succession secrets
+**Knowable register:** Tier 2 canon (TBD)
+**Reader learns:** depends on specific royal-family decisions pending
+**City POVs:** the Crown's inner circle. The houses each have their own intelligence operations into the royal household.
+
+### Asymmetry VII — The outside people's actual numbers, organization, theology
+**Knowable register:** Tier 2 canon (TBD)
+**Reader learns:** book two onward (when an outside-people POV opens)
+**City POVs:** the East House merchant-records have the most direct knowledge; even they have only seen the trading-faction representatives. The full picture awaits the outside-people POV.
+
+### Asymmetry VIII — What the West House watchers have actually seen
+**Knowable register:** Tier 2 / substrate
+**Reader learns:** progressively across the trilogy; the West House's archive becomes a target of inter-house intrigue
+**City POVs:** the West House's senior watchers know things they have not shared. The Crown may not know they know. The other houses may suspect.
 
 ---
 
 ## Per-character knowledge logs
-*(empty — populate as POVs sheet)*
 
-Format:
-```
-## [Character name]
-At chapter 1: knows [list]; suspects [list]; doesn't know [relevant list]
-Learns at ch [N]: [fact] — from [source]
-...
-```
+*(empty — populate as POVs sheet)*

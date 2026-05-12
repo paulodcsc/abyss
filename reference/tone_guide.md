@@ -1,47 +1,79 @@
 # Tone Guide
 
-Registers and when each applies. Loaded for any SCENE-class prompt.
+The trilogy's prose style and atmosphere sources. Loaded on any SCENE-class prompt.
+
+**Version:** v3.1 (2026-05-09; prose style locked to ASOIAF; atmosphere sources separated from style sources)
 
 ---
 
-## The biblical / Saramago register
-**Use for:** the city in its self-perception. Crown scenes, Chantry scenes, anything that takes the official world at face value. Dominant in book one.
-**Density:** thick prose, long sentences, accumulated weight. Refusal to explain metaphysics — the world is the way it is.
-**Reference:** Saramago's *Ensaio sobre a Cegueira* — the threat as permanent condition.
+## The house style — ASOIAF
 
-## The ASOIAF register
-**Use for:** political-density scenes. Multi-character court scenes, faction maneuvering, gendered medieval brutality treated honestly.
-**Density:** mundane interiority that competes with plot. Supernatural restraint.
-**Reference:** ASOIAF.
+**Every chapter, every POV, every scene is written in ASOIAF prose. No exceptions.**
 
-## The Quiroga register
-**Use for:** the Listening-Woman, the Father in domestic scenes, working-class POV interiors.
-**Density:** accumulation of mundane detail. The chicken-mirror technique — small ordinary observations that turn, on a second reading, into the worst image in the book.
-**Reference:** "La gallina degollada."
+What this means concretely:
 
-## The Frieren register
-**Use for:** wolf-perimeter scenes. The mimicry-victim. The trade-with-a-wolf character.
-**Density:** social register of horror. Predators that perform humanity without feeling it. The uncanny is in *manners*, not appearance.
-**Reference:** Frieren.
+### Structure
+- Third-person limited POV. Each chapter is one POV's view of one scene-arc.
+- POV chapters titled with the POV character's name (Martin convention).
+- Multiple POVs per book; each gets a distinct voice but the same underlying prose discipline.
+- Scenes have shape — opening orientation, escalating event, closing beat. They move.
 
-## The F&H register
-**Use for:** the Daughter (after her return). Walking Forsworn deep-forest scenes. Anything degrading the protagonist.
-**Density:** internal accumulation as the protagonist's cost. Interactive degrading horror — what they carry back is the horror.
-**Reference:** Fear & Hunger.
+### Prose
+- Direct, declarative, readable. Sentences vary in length but never sprawl.
+- Concrete sensory detail anchors every scene — what the POV sees, smells, tastes, hears, touches. Specific, not atmospheric-vague.
+- Interior monologue is a working tool: the POV thinks about what they want, what they fear, what they suspect, what they remember. The thinking advances the scene; it does not stop it.
+- Dialogue is natural and class-marked. Different stations speak differently; different domains have dialect inflections.
+- Restraint with the supernatural: when something uncanny appears, describe it concretely. Do not mystify with vague abstractions.
+- No purple prose. No baroque ornament for its own sake.
 
-## The Goya register
-**Use for:** descriptive imagery of the wolves and of substrate-eruption moments.
-**Density:** figure-with-one-thing-wrong as the basic shape. Almost human, not quite. The deviation is small, specific, terminal.
-**Reference:** Goya's late paintings.
+### Pace
+- Long, but never slow for the sake of being long.
+- Each chapter advances something — plot, character, or information.
+- Readers should want the next chapter.
 
-## The Made in Abyss register
-**Use for:** scenes that treat the world's rules as exploitable physics. Walking Forsworn route-planning. The Stilling. The binding-craft.
-**Density:** horror of a system that can be used. Cost of descent — the rule is real, the price is real.
-**Reference:** Made in Abyss.
+### What to avoid
+- **Ornate decoration.** Peake's prose is beautiful and exhausting. The Keep's architecture should be described as Martin would describe the Red Keep, not as Peake describes Gormenghast.
+- **Stream-of-consciousness.** Saramago's run-on paragraphs and unpunctuated interiority are out. POV thoughts are crisp.
+- **Punishing minimalism.** McCarthy's beauty is brutal; do not borrow his sentence shape. Sentences end on periods.
+- **Literary-foreign interiority.** Han Kang, Tokarczuk, Ogawa are tonal landmarks; do not borrow their dream-logic prose. POV interiors are concrete.
+- **Genre tics.** No "his greatcoat billowed." No "the air thrummed with menace." No "she could feel it watching."
+- **Capitalized abstractions** for ominous effect. No "the Hunger," "the Watching," "the Knowing." Things have ordinary names; their ordinariness is the horror.
 
-## The AOT register
-**Use for:** the structural shape of the trilogy itself. Scenes where the surface enemy turns out not to be the true enemy. The eventual reveal.
-**Reference:** Attack on Titan.
+---
+
+## Atmosphere / imagery / concept sources
+
+These are **idea-sources**, not prose templates. Use them for *what to put in the world*, never for *how to write the sentences*.
+
+### Curse of Strahd — gothic atmosphere
+**Borrow:** the wet, low-light, ancestral mood. The trapped feeling of the valley. The Keep as Castle Ravenloft equivalent — looming, ancestral, ill-omened. The outside people as Vistani-equivalent — moving freely where the locals cannot. The sense that what's wrong is also what's loved (the houses' ancient grievances; the inherited duties that destroy people).
+
+**Do not borrow:** the gaming-module flavor. The Strahd-as-vampire-lord specifics. The romance-with-the-dead-bride plot.
+
+### Gormenghast — architectural enormity, hereditary ritual
+**Borrow:** the Keep's scale and weight. The West House's centuries-deep watcher tradition. The Crown's high ceremonies that nobody remembers the meaning of but everyone performs. The sense that buildings can be cosmological. Generational characters whose individuality has been worn down to office.
+
+**Do not borrow:** Peake's prose. His paragraphs. His descriptive density. His indulgent passages. **Gormenghast is a place we visit; it is not a way of writing.** Describe Gormenghast-scale things in Martin's prose.
+
+### Attack on Titan — wall-and-beyond structure
+**Borrow:** the wall as both physical and epistemic boundary. The last city of humanity premise. Expeditions outside as costly and rare. The slow reveal of what the outside actually is. The structural inversion (what we believed about the wall is wrong in some specific way).
+
+**Do not borrow:** the manga pacing (high-frequency cliffhangers, training-arc montages). The shounen earnestness. The young protagonists growing up over a season.
+
+### Game of Thrones / ASOIAF — everything else
+**Prose style:** see above.
+
+**Borrow also:** multi-POV ensemble. Houses with distinct cultures, sigils, words, regions. Marriages as politics. Bastards. Inheritance disputes. Civil war as cycle. Smallfolk who suffer for highborn ambition. Religion that is political. The realness of medieval brutality without leering at it.
+
+---
+
+## The chicken-mirror technique (folded in)
+
+A single useful technique from short-fiction (Quiroga's "La gallina degollada"): small ordinary observations that turn, on a second reading, into the worst image of the chapter. The reader doesn't notice on first pass. On reflection, the detail is unbearable.
+
+This is *a technique*, not a register. Use sparingly across the trilogy — once or twice per book at most. The chicken-mirror moments are the trilogy's deepest atmospheric weapons.
+
+Example shape for this trilogy: a Crown chapter mentions, in passing, that the senior watcher-knight of the West House has gone two weeks without sleeping. The reader passes over it. Three chapters later, the West House POV reveals what the watcher has been seeing. The reader returns to the earlier line.
 
 ---
 
@@ -56,10 +88,23 @@ Before any character description or scene, run the four tests:
 
 Forbidden defaults: young, striking, emotionally intense, psychologically modern. Groups of women fierce-and-beautiful. Groups of men brooding-and-capable. Everyone basically a contemporary in costume.
 
+**For the outside people:** not noble savages, not exotic, not picturesque. A different people with their own ordinary cruelties, kindnesses, internal politics. The trilogy's job is to make their humanity legible without making them sentimental.
+
 ---
 
-## Register interactions across the trilogy
+## Discarded from earlier versions
 
-- **Book One:** biblical dominant. Quiroga undertone. Frieren only at perimeter.
-- **Book Two:** biblical fractures. Saramago bleed-in as truth comes. F&H rises (the Daughter, Walking Forsworn).
-- **Book Three:** all registers in tension. The biological-not-theological reveal forces register collisions — what was biblical becomes biological.
+The following registers from v1.0 / v2.0 tone guides are dropped — they were treating idea-sources as prose templates:
+
+- The biblical / Saramago register — too dense, too literary
+- The McCarthy register — beautiful but punishing
+- The Quiroga register as a register (the chicken-mirror technique survives as a tool, not a register)
+- The F&H register — the trilogy's dread is built through ASOIAF concrete detail, not through degrading-protagonist interiority
+- The "Pale interiority" / Han Kang register — no separate alien-interior prose mode; the outside-people POV (when introduced) is written in ASOIAF discipline like every other POV
+- The Goya register — visual idea, not prose mode
+- The Made in Abyss register — system-as-physics, not prose mode
+- A standalone "Gormenghast register" — Gormenghast is imagery, not prose; written in ASOIAF
+- A standalone "Curse of Strahd register" — same
+- A standalone "AoT register" — same
+
+The trilogy has **one prose register**. Every chapter is recognizably the same trilogy. The variety comes from POV voice, scene texture, and content — not from prose style.

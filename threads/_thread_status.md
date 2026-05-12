@@ -2,38 +2,43 @@
 
 Active and dormant POV threads. Per CLAUDE.md §5.1: no thread goes 5+ chapters without a scene. Flag at 4+.
 
-Format: thread name | POV | status | last chapter | next planned chapter | notes
+**Version:** v3.0 (2026-05-09; full restart)
 
 ---
 
 ## Trilogy spine (high-level, threads not yet broken out)
 
 ### Book One — [TBD: title]
-Velleth as it perceives itself. POVs introduce the city's political life under deepening wolf pressure. The biblical-feeling register dominates. Inciting events [TBD] disturb equilibrium. The Archivist begins her work. Small substrate hints accumulate.
-**Climax:** [TBD] — possibly a Forsworn captain's death, a longing-sick disappearance the political class cannot ignore, or a discovery in the archive that one or more POVs can't unsee.
+Inside-the-walls politics dominate. The five-domain peace shows its first cracks. An inciting event (TBD) involving the outside — the Keep, the something that kills, the outside people, or all three — becomes visible. The four houses and the Crown respond with their characteristic strategies. The first dungeon-Keep breach is discovered. By book one's end, the city has begun to understand that the outside is changing.
+
+**Climax:** TBD; depends on inciting event lock.
 
 ### Book Two — [TBD: title]
-The Archivist names the buried truths to herself. Other POVs begin to suspect. The biblical register fractures. The reader learns the wolves were people; learns the working; meets the Old Observance and possibly a hidden Loom-Warden. The political crisis in Velleth deepens. The binding in Hael is visibly thinning.
-**Climax:** [TBD]
+The political consequences of book one's revelations cascade. Inter-house conflict deepens. An expedition or envoy goes outside. The outside-people POV (probable book-two opening) introduces the other side. The dungeon descent begins for at least one POV. The Keep's nature begins to surface.
+
+**Climax:** TBD.
 
 ### Book Three — [TBD: title]
-The biological-not-theological frame surfaces fully. The Founder's full story emerges from the deathbed statement. The binding fails or is broken.
-**Climactic shape options (TBD):**
-- A Velleth POV travels to Hael late; climax happens off-page in a way reported back
-- The binding's failure produces effects in Velleth from which POVs piece together what happened on the hill
-- One POV physically reaches the altar and the trilogy's final image is them descending Hael's hill in the morning
+The Keep is reached, entered, or its truth surfaces inward. The political settlement of the city happens against the backdrop of substrate-revelation. The trilogy's culminating choices.
 
-The trilogy refuses to fully resolve the question of what should be done with the recovered truth and whether the wolves are owed anything.
+**Climactic shape options:** TBD.
 
 ---
 
-## Threads (none broken out yet)
+## Threads
 
-| Thread | POV | Status | Last ch | Next ch | Notes |
-|---|---|---|---|---|---|
-| *(to be created after thread-weave session)* | — | — | — | — | — |
+*(none broken out — populate as POVs sheet)*
 
----
+Anticipated threads (one per POV, more or less):
 
-## Recommended next session
-**`thread-weave session`** — to break the high-level spine into per-POV threads with concrete intersection points. Prerequisite: roster slots filled with at least sketch-level character information (currently all TBD).
+- **North House thread** — political-military arc
+- **South House thread** — swamp-and-ranger arc
+- **East House thread** — mercantile and outside-trade arc
+- **West House thread** — watcher and Keep arc
+- **Crown thread** — sovereign-perspective arc
+- **High Temple thread** — religious-and-doctrine arc
+- **East Gate / trade thread** — bridge to outside people
+- **Dungeon / watcher thread** — bridge to the Keep
+- **Outside-people thread** — opens book two, the other side
+
+Each will need its own `threads/thread_[name].md` file once sheeted.

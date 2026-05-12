@@ -1,56 +1,90 @@
 # Geography
 
-## Velleth [TBD: name]
-The forest city. Walled, built in a wide artificial clearing within an ancient forest, on the working site of -600. All POVs are here.
+The world is mostly gone. The relevant geography is the **valley**, the **outer wall**, the **five domains** within, and what is **outside**: the willow forest, the swamp, and the Keep.
 
-**Skyline:** dominated by the central great Chantry, whose tower bears the perpetual flame (Saint Velleth's eternal flame; canon C1.10). The flame is visible from anywhere in the city. Beneath the Chantry, in a chamber predating the Chantry's construction, lies the binding-stone (canon C1.4) — but no one in the mainstream Chantry knows.
+**Version:** v3.0 (2026-05-09; full restart)
 
-**The clearing extends beyond the Cleared Ring.** Beyond the bare working-ground (~100 paces wide, see Cleared Ring below) is ordinary land — fields of grain (wheat, rye, oats), orchards (apples, pears, plums), pasture, kitchen gardens, livestock kraals. Workers go out at dawn, work the daylight, retreat behind the wall by dusk. Some kitchen-garden crops carry old names with original-people roots — survivals (TBD: which crops).
+---
 
-**No overland trade.** The forest extends miles in every direction; the only break is the Hael-side plain, leading to an empty city. **Velleth has been a closed economy for six hundred years.** Population capped at the clearing's carrying capacity (TBD: ~30,000–60,000). No game (forest = wolves). No imports.
+## The valley
 
-**A river runs through Velleth** [TBD: name], providing water and some fish; the river enters and exits the clearing under arched stone where it crosses under the wall, with iron grates at the forest-edge boundaries to keep what's in the forest from coming in by water. **The river's source is unknown.** It originates somewhere in the forest's interior; no living person has traveled to its source. Folk-stories say *mountains beyond the forest*, *the saint's spring*, *a lake of weeping*. Reformist scholars have tried to calculate a likely source from flow rates; the answer is *somewhere nobody can reach*.
+A great bowl in the land, roughly oval, ringed by hills and the continuous outer wall built along them. Approximately 80 square miles of inhabited land inside.
 
-**TBD:** layout of districts, market locations, Crown's seat, Forsworn barracks locations, the river's name, specific old-name surviving crops.
+The valley floor slopes gently from the western hills (higher; the Keep's direction) eastward to the East Gate (lower; where the river exits). A river runs west-to-east through the valley, entering from beyond the wall through a guarded sluice and exiting through the East House's domain.
 
-## The Cleared Ring
-A ring of bare ground around Velleth's wall, ~100 paces wide. **Bare because the ground is saturated with body-craft residue from the working** — seven beasts' worth of processed dead worked into the soil over two seasons in -600. Vegetation does not thrive there; what little emerges is sickly. The **Cutter Guild** does residual maintenance — pulling thin grass, cutting back where ordinary forest tries to creep in from outside the working ground's reach. Folk theology: *Saint Velleth blessed the ground against the wolves*. The truth is older and worse.
+The climate is temperate-wet. Frequent overcast. Fog in the lowlands at dawn and dusk. Real winters; mild summers.
 
-Smoke-saturated in good weather (from the Chantry-fire — see canon C1.1, C1.10), making it daylight-zone for travel. Wolf territory at dusk only when wind disperses smoke unusually.
+---
 
-**TBD:** the Cutter Guild as institution — size, status, relationship to Crown and Forsworn, apprenticeship rituals (substrate candidate: rituals preserve original working-priesthood gestures, unrecognized).
+## The outer wall
 
-## The forest
-Extends miles outward from Velleth in every direction, breaking only on the Hael-side into open plain. **Composed of giant trees** — sequoia/redwood-scale, ~200–300 feet tall, trunk circumferences 30–60 feet, ages reaching multiple millennia. Canopy hundreds of feet above creates permanent deep shadow at floor level even at noon; only shafts of dim green light penetrate. Reads as a vast natural cathedral. The Chantry's tower is the only human structure that competes with the trees in scale.
+Ancient. Built into and along the ridge-lines of the encircling hills. Stone, in places augmented by hill-rock and earthworks. Crenellated, walked by hereditary wall-guards, broken nowhere in living memory.
 
-Silent — no birds, no small fauna, no game. The wolves have hunted it empty across centuries. The silence is also weighted by the trees themselves (substrate §S1.3.1: standing dead).
+The wall has **three named gates**:
+- **The East Gate** — large, fortified, the city's only trade gate. Held by the East House. Trade-caravans of the outside people arrive here.
+- **The North Pass** — military and ceremonial. Held by the North House. Was historically used for expeditions; rarely opened now.
+- **The South Mire-Gate** — small, mostly closed, opens onto the swamp. Held by the South House. Used by their swamp-rangers.
 
-**Permanent wolf territory regardless of time of day** — canopy seals the Chantry-fire smoke out, which is what would otherwise deter them; ordinary sunlight is insufficient.
+Lesser sally-points exist at intervals along the wall for guard rotation.
 
-**Walking Forsworn navigation by named great trees:** *the Hunched Mother, the Three Brothers, the Hollow, the Sister-Tree, the Watcher* and others (TBD: catalogue 5–10 named giants for prose deployment). The seventh route's terminal — never reached in living memory, recently re-opened by the meteor strike — is the great tree at the forest's outer edge facing the plain.
+---
 
-**Forest edge dynamics.** The transition from clearing to forest is sharp — an abrupt wall of giant trunks with no gradient of saplings. Reason: giant trees prevent saplings establishing in their understory; new growth happens far from existing giants. The forest reproduces slowly across centuries. The Cleared Ring's bareness (working-residue + Cutter Guild maintenance) prevents any new growth in its zone. The edge has been stable across centuries; in the trilogy's present, the meteor strike's canopy gap is the first significant disturbance to that edge in memory.
+## The five domains
 
-**TBD:** species mix, depth in each direction, presence of ruins (the working site is now under Velleth city; other alliance-era ruins may exist deeper in the forest where the working's outer support structures stood), specific named-tree catalogue.
+Inside the wall, the valley is divided into five contiguous territories. Each is large enough to feel like a separate small country, all bound under the city's overarching peace.
 
-## The plain
-Open ground between the forest's edge and Hael's hill. The ONLY direction in which the surrounding forest breaks; the forest extends miles in every other direction. Crossable in daylight in principle, but the forest is the actual wall: no one survives the forest crossing, and even if they did, the traverse arithmetic forbids reaching the plain in a single day's light (canon C1.2).
+### The Crown
+Central, ~12 sq mi. Royal palace; high temple; central plaza; great market; royal regiments; royal academy; the highest courts. The river runs through the Crown's territory at its center.
 
-The plain is partial-smoke-saturated on the Velleth side (variable with wind, weather); fully smoke-free on the Hael side. Wolves cannot cross it (no shadow). It is the largest open daylight space in the world the cities know.
+### The North House domain
+Northern quarter, ~17 sq mi. Stone country — cliffs, old quarries, hard land. The North House's seat is a cliff-castle built into the northern wall itself. Its town is a cluster of stone houses below the castle. Rural zone is sparse — limited farmland, sheep-pasture, hunting.
 
-**Near Hael's base:** centuries-untended pasture and field-walls. The original Hael (when inhabited, ~ -600 to ~ -200/-300) cultivated farms here within easy retreat distance. Today the near-plain is whatever those abandoned farms have become — tall plain grasses, scrub, the bones of low walls in the grass, dry well-shafts, a few trees rooted along old ditch lines. **A POV reaching Hael in book three encounters the abandoned farmland first** — dry stone walls separating fields no one has worked in centuries, granaries with grain dust on the floor, a landscape of abandonment before they ever reach the gate.
+### The South House domain
+Southern quarter, ~17 sq mi. Marsh-edge country. The swamp's beginning is just outside the South portion of the outer wall. Their domain is wet, partly drained for agriculture, partly preserved as fenland. The South House's castle is a low-built stone keep on a slight rise above the marsh. Their town is a network of timber buildings on raised foundations.
 
-**TBD:** width, terrain, weather patterns, the Velleth-side plain's cultivation status (recommend: not cultivated — too far from Velleth's wall for daily retreat).
+### The East House domain
+Eastern quarter, ~17 sq mi. River country. The river exits the valley here through the East Gate's sluice. Most fertile land in the valley. The East House's castle is a riverside seat. Their town is the wealthiest in the valley — trade-warehouses, banks, the merchant guilds. The East Gate's trade fairs happen on a great open ground just inside the gate.
 
-## Hael [TBD: name]
-Across the plain, on a high bare hill. Visible from Velleth's tallest towers as walls and shapes and a single rising smoke-column at every dawn. **Velleth would be visible from Hael's walls as smoke and shapes under the canopy — but no one is in Hael to see.** Mysterious throughout the trilogy. **No POVs are in Hael.** The reader experiences Hael only as it is seen from Velleth and through what Velleth POVs eventually discover.
+### The West House domain
+Western quarter, ~17 sq mi. Wood-edge country. The willow forest visible from atop the western wall. The West House's castle is built into the wall itself at the highest point — its highest tower has a direct line of sight to the Keep. The town below is small, old, half-abandoned. Rural zone is poor — the western soil is thin and the wood-edge creeps.
 
-**Hael is empty** (canon C1.11). It has been since ~ -200, give or take. The walls stand. The streets are silent. The buildings are intact. The original alliance-pure exiles, the Founder's apprentices, and their descendants were absorbed into the Stilled seventh across centuries (substrate §6.2). **Nothing alive is there.**
+### Geometry
+The five domains touch each other along internal boundaries. Each house's territory has a substantial common border with the Crown (at the center) and with two other houses (its neighbors). For example: the East House borders the Crown, the North House, and the South House. Cross-house movement is by road; the roads run radially from the Crown outward to each gate.
 
-**The dawn smoke** is a natural geothermal vent at the hill's peak — a fumarole that has been venting for centuries before the working, possibly millennia (substrate §6.3). The hill was sacred to the Founder's plains-nation because of it. The chamber containing the Stilled seventh sits adjacent to the vent; the vent is independent of the seventh and of the binding. **Velleth has been reading geological smoke as funeral pyres for six centuries.**
+There are **no internal walls** between the domains — the great outer wall is the only wall. The domains are political-administrative divisions, not fortified separations. (Though each house's castle and town are fortified in themselves.)
 
-**The two columns** (canon C3.8) — Velleth's Chantry-fire and Hael's geothermal vent — face each other across the plain at every dawn. Categorically different phenomena that look identical at distance.
+---
 
-**Interior detail** (substrate, not knowable to Velleth POVs): see `substrate_bible.md` §6. The seventh's chamber is at the hill's center, with its own structural relationship to the geothermal vent. The archive (the Founder's deathbed statement and working records) is in a sealed stone vault adjacent to the chamber. Around these two structures: empty stone city, intact, silent, full of the bones of low walls and grain dust.
+## Outside the wall
 
-**TBD:** the in-world plains-nation name for the hill / the geothermal vent (the Mouth, the Sky-Pillar, the Smoking Hill, etc.); the city's gates and layout when inhabited; whether any artifacts of the absorbed inhabitants remain visible in the streets (recommend: yes — clothes folded in homes, tools dropped mid-task, the absorption was gradual but the last absorbed left nothing behind to be undisturbed for two centuries).
+### The willow forest
+Vast, north and east of the wall. Drowned-looking — willow predominates, dense underfoot, water in the soil, grey light through the canopy. Continues for an unknown distance — the city has no map.
+
+### The swamp
+South of the wall. Continuous with the willow forest at the boundary. Rotting, beautiful in places — peat, reedlands, channels. Treacherous. The South House's rangers know the nearest reaches; nobody from the city has crossed it.
+
+### The Keep
+West of the wall, beyond the western hills, in or beyond the willow forest. Visible from anywhere in the city with elevation — the West House's high tower, the Crown's royal-palace upper floors, the highest hills along the wall. Enormous: multiple storeys, towers, courtyards, all rendered in dark stone, Gormenghast-scale. The exact distance from the valley to the Keep is contested (the West House's records say 12 leagues; common belief says further; the outside people would know but do not say).
+
+Nobody from the city has entered the Keep in living memory.
+
+### The outside ground
+Beyond the wall, the land is *fatal* to city people without protection. The mechanism is unknown to the city. The outside people move freely.
+
+---
+
+## The dungeon
+
+Beneath the city. Exact layout TBD. Working assumptions:
+- Principal entrance beneath the Crown's high temple (or, alternatively, beneath the royal palace)
+- Multiple levels descending
+- Ancient stonework not matching any of the city's known masonry traditions — older
+- **Long-sealed passages connect the dungeon to the Keep.** Sealed by Crown-paid masons in generations past; not currently navigable by ordinary means; breaches occasionally occur.
+
+Specific architecture, navigation, and the seals' state are next-session work.
+
+---
+
+## Map work pending
+
+A formal map of the valley — five domains, the wall, the three gates, the river, the roads, the major castles and towns — is the highest-priority geography task. Continental geography (where the rest of the gone world was) is not needed for book one and can be developed if/when the trilogy reaches outside.
