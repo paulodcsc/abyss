@@ -69,6 +69,27 @@ Working assumption: each of the four houses has its own story for how it came to
 ### T3.3 — The river
 Working assumption: a river flows through the valley, entering from the western hills (from the direction of the Keep) and exiting east through the East House's domain. Provides drinking water, fish, mill-power.
 
+### T3.4 — Religion frame
+State religion is monotheistic in doctrine — the Watching God, also called the One Who Looked West — who withdrew from the world after a great sin called the Withdrawal. The High Temple presides over doctrinal observance; the four houses' chapels and the wall-shrines extend it regionally. Beneath the doctrinal layer, folk-belief is animist-saintly (patron saints, place-spirits, ancestor return, household rites) — the temple officially forbids these and unofficially tolerates them. The double layer is universal across the valley with regional inflections (TBD).
+
+### T3.5 — The west-facing temple
+The High Temple and the four house-chapels face west. Doctrinal explanation: the Watching God's withdrawal was westward, and the orientation honors His departure. Folk-belief: His throne stands west of the wall and the orientation honors His seat. (Whether the latter is true is open at the canon layer; substrate-flagged.)
+
+### T3.6 — Name-return / the Carried Soul
+A newborn is given the name of a recently-dead grandparent or other respected elder of the family within living memory; the child "carries" them. Two of any name living simultaneously is taboo (the younger is addressed by a use-name or regional diminutive). Noble houses formalize the custom — the founder's name, the merchant-saint's name, the warrior-saint's name recur in each generation. Temple doctrine holds it superstition and tolerates it. Whether the carrying is more than custom is open at the canon layer (substrate-flagged).
+
+### T3.7 — Mourning customs
+When a noble or notable dies, the family enters mourning for a year and a day. During mourning the dead is spoken of only in the past tense; a slip is corrected with a small penance (a coin to the shrine, a candle at the family chapel). At death, a wax mask is cast of the dead's face by a temple-trained mask-maker — a specialized, often hereditary craft. During the mourning year the mask sits in the dead's chair at meals and at council; their place is set, the food is not eaten. At year's end the mask joins the wall of ancestors in the family chapel-vault. Old houses have walls of masks two and three hundred years deep. Regional specifics of the end-of-mourning rite vary by house (TBD).
+
+### T3.8 — The Marriage Taper
+At a wedding, bride and groom each light a candle from the household fire of the bride's family; the two candles are merged at the altar into a single tall taper. The taper goes to the wife's family chapel and is lit only on the wedding anniversary, burning down across the marriage. When one spouse dies, the survivor tends the stub for the rest of their life. A taper that burns out before its owners is rare and held an omen; interpretation varies regionally.
+
+### T3.9 — The Wall-Shrines and the Five-Shrines Pilgrimage
+Five shrines are built into the inner face of the wall: one in each of the four houses' domains and one in the Crown's central domain. Each domain-shrine houses its house's patron saint (the four founding-saints); the Crown's shrine is composite. A devout citizen walks the round of all five — the Five-Shrines Pilgrimage — at least once in a lifetime, sleeping at hospices attached to each shrine in turn. The pilgrimage is the only formally protected way for a commoner to cross every great house's territory; nobles also use it for political travel under religious cover. Pilgrims wear a marked grey shawl; injuring a pilgrim is a temple-offense.
+
+### T3.10 — The Index of Unseen Things
+The High Temple maintains an oral list of things, places, names, and concepts that are not to be spoken of publicly. Each priest memorizes a portion in training; the full Index is held by no single priest, including the High Priest. Entries can only be added, never removed, by ceremony at the chapter house with three priests present. Folk-belief: speaking an Indexed thing brings ill. Doctrinal: prevents panic and heresy. In scene-use, the Index is a behavioral device — a public mention forces visible non-reaction from any priest present, which reads as silence. Contents are not catalogued at the in-world canon layer; partial substrate-tracking lives in the substrate bible.
+
 ---
 
 ## Retcon log

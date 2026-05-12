@@ -9,7 +9,12 @@ This file is operational reference for scene work. Currently sparse — most of 
 ## Universal across the valley
 
 - Single common tongue (the city language), with dialect variations across the four domains
-- Single state religion (the High Temple, in the Crown), with regional sub-rites in each house's domain
+- Single state religion (the High Temple, in the Crown), with regional sub-rites in each house's domain — monotheistic doctrine over folk-animist substrate; see canon T3.4–T3.5
+- Name-return custom: newborns carry the name of a recently-dead family elder; two of a name living simultaneously is taboo; canon T3.6
+- Mourning year-and-a-day, wax death-mask cast at noble death, masks accumulate in family chapel-vaults; canon T3.7
+- Marriage Taper rite: single taper merged from bride and groom's candles, kept by the wife's family, burns down across the marriage; canon T3.8
+- Five-Shrines Pilgrimage: wall-built shrines in each domain, traversed once in a devout life; the only commoner-legal way to cross every great house's territory; canon T3.9
+- The Index of Unseen Things: oral, distributed across the priesthood, never spoken of publicly; canon T3.10
 - A shared calendar (TBD specifics)
 - A shared currency (Crown-minted, TBD denomination names)
 - A shared understanding that the outside is fatal — taught from childhood

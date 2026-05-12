@@ -2,7 +2,30 @@
 
 The trilogy's prose style and atmosphere sources. Loaded on any SCENE-class prompt.
 
-**Version:** v3.1 (2026-05-09; prose style locked to ASOIAF; atmosphere sources separated from style sources)
+**Version:** v3.2 (2026-05-12; trope-and-deconstruct principle added)
+
+---
+
+## The trope-and-deconstruct principle
+
+The trilogy's foundational creative direction. Applies to every category of work: worldbuilding, character, faction, scene, prose.
+
+**The world arrives recognizable.** Readers should feel oriented on the first page. The setting reads as a medieval-European feudal world with great houses, a sovereign Crown, a Catholic-shaped temple, a walled city. Tropes are installed deliberately because they are levers. The reader's confidence is the lever.
+
+**Strangeness leaks in over time.** Defamiliarization is gradual. By the mid of book one the reader should be noticing details that don't quite fit; by the end of book two they should be somewhere they would have refused on page one; by book three the recognizable opening should read as a careful lie. No "this is the weird part" announcement. The world doesn't get stranger — the reader's view of it does.
+
+**Tropes are starting points, not endpoints.** A character introduced as a recognizable type (timid handmaid, dutiful heir, brooding watcher, scheming merchant) is being *positioned for transformation*, not delivered as the type. The trope is the costume. Circumstances strip it. Never start with the deconstructed form ("bossy strong woman from page one"); start with the recognizable form and let events earn the change.
+
+**Real-world inspiration laundering.** Borrow freely from Shinto, Camino-de-Santiago Catholicism, Orthodox icon-cult, Japanese mourning customs, Roman imagines, Celtic handfasting — but everything must read as one consistent medieval-gothic European culture. The reader should never feel the cultures are *separate inspirations bolted together*. No "this is the Japan part." The seam is invisible by design. A custom that announces its real-world source has failed the laundering test and should be retitled, re-imaged, or cut.
+
+**The deconstruct must serve story, not theme.** Inverting a trope is only valuable if the inversion produces consequence — a character choice, a political shift, a piece of information that changes the next scene. A deconstruct that exists only to be clever, or to signal sophistication, is decoration. Cut it.
+
+### Anti-patterns
+
+- Opening with a character who is already the deconstructed version. (The whole point is the path; remove the path and the destination is just a different trope.)
+- Worldbuilding that telegraphs its strangeness on first appearance. (The Watching God is presented as the city's normal religion. The fact that He may be west of the wall is a slow reveal.)
+- Cultural elements that read as "imported from culture X." (Wedding tapers borrow Japanese sake-cup feel but are not announced as such; they are described as the valley's marriage rite.)
+- Reveals that are only conceptual. (Every deconstruct should produce a decision a character now has to make.)
 
 ---
 
