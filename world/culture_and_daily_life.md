@@ -15,6 +15,9 @@ This file is operational reference for scene work. Currently sparse — most of 
 - Marriage Taper rite: single taper merged from bride and groom's candles, kept by the wife's family, burns down across the marriage; canon T3.8
 - Five-Shrines Pilgrimage: wall-built shrines in each domain, traversed once in a devout life; the only commoner-legal way to cross every great house's territory; canon T3.9
 - The Index of Unseen Things: oral, distributed across the priesthood, never spoken of publicly; canon T3.10
+- Speakers for the Dead: temple-trained eulogists, ~12 in the city, dictate the death-mask inscription, only ones allowed to speak the dead's name in present tense at the funeral; canon T3.11
+- The Veiled: widows/widowers under a temple vow not to remarry; grey veil for life; quiet temple-intelligence role; canon T3.12
+- Bell-keepers: lay attendants ringing shrine-bells at canonical hours; grey hood, silent on shift; canon T3.13
 - A shared calendar (TBD specifics)
 - A shared currency (Crown-minted, TBD denomination names)
 - A shared understanding that the outside is fatal — taught from childhood

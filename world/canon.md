@@ -90,6 +90,15 @@ Five shrines are built into the inner face of the wall: one in each of the four 
 ### T3.10 — The Index of Unseen Things
 The High Temple maintains an oral list of things, places, names, and concepts that are not to be spoken of publicly. Each priest memorizes a portion in training; the full Index is held by no single priest, including the High Priest. Entries can only be added, never removed, by ceremony at the chapter house with three priests present. Folk-belief: speaking an Indexed thing brings ill. Doctrinal: prevents panic and heresy. In scene-use, the Index is a behavioral device — a public mention forces visible non-reaction from any priest present, which reads as silence. Contents are not catalogued at the in-world canon layer; partial substrate-tracking lives in the substrate bible.
 
+### T3.11 — Speakers for the Dead
+Temple-trained eulogists. Approximately a dozen in the city. Summoned to noble deaths and high public funerals; their availability is itself a status marker (lesser deaths get junior Speakers, and the slight is felt). Speak only in the temple's old liturgical idiom, never in everyday speech, never outside their function. A Speaker dictates the inscription on each death-mask (T3.7). At the funeral, the Speaker is the only person allowed to say the dead's name in present tense; the past-tense rule applies to everyone else for the year-and-a-day. As an institutional class they are imperfect — they bicker about precedence, are paid by the line, some are ambitious, some alcoholic, one is always somebody's compromise.
+
+### T3.12 — The Veiled
+Widows and widowers who have made a temple vow not to remarry. In exchange they receive a small stipend and a permanent place at the back of every shrine and at every public rite. They wear a grey veil for life. They are present at every public funeral, dedication, and wedding — sitting silent, watching. The temple has used the Veiled as a quiet intelligence service for generations; widows hear what nobles forget they said.
+
+### T3.13 — Bell-keepers
+Lay temple attendants who ring the shrine-bells at the canonical hours (dawn, noon, dusk, midnight). Grey hood; no speaking during a shift. Background-everywhere because the bells are everywhere. Bell-keepers are commonly recruited from the families of priests, the Veiled, or from temple-orphans raised on the chapter house's stipend.
+
 ---
 
 ## Retcon log
