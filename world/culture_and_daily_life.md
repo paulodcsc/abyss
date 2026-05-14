@@ -9,7 +9,7 @@ This file is operational reference for scene work. Currently sparse — most of 
 ## Universal across the valley
 
 - Single common tongue (the city language), with dialect variations across the four domains
-- Single state religion (the High Temple, in the Crown), with regional sub-rites in each house's domain — monotheistic doctrine over folk-animist substrate; see canon T3.4–T3.5
+- Dominant religion: **the Lord** (Catholic-shape, sovereign-and-morning, east-facing temples, dawn-prayer as central rite), with **Saint Magdala** as suppressed-but-popular folk-intercessor; canon T3.4, T3.5, T3.14. ~85–90% observance.
 - Name-return custom: newborns carry the name of a recently-dead family elder; two of a name living simultaneously is taboo; canon T3.6
 - Mourning year-and-a-day, wax death-mask cast at noble death, masks accumulate in family chapel-vaults; canon T3.7
 - Marriage Taper rite: single taper merged from bride and groom's candles, kept by the wife's family, burns down across the marriage; canon T3.8
@@ -21,6 +21,18 @@ This file is operational reference for scene work. Currently sparse — most of 
 - A shared calendar (TBD specifics)
 - A shared currency (Crown-minted, TBD denomination names)
 - A shared understanding that the outside is fatal — taught from childhood
+
+## Beyond the dominant religion
+
+Several smaller religions and cults operate at smaller scales. See canon T3.15–T3.21:
+
+- **Lady Aurelia + Lord Velian** (East House merchant pair, the Two Crowns; ~25–35% home-altar prevalence); canon T3.15
+- **The Black Lioness / Lady Andra** (just-death, vengeance; small intense cult, ~5%); canon T3.16
+- **The Wolf-King / Lord Vargen** (North House regional warrior-patron; dominant among North warriors); canon T3.17
+- **The Patchwork Saint** (city's poor, outcasts; ~15–20%, almost all lowborn); canon T3.18
+- **The Older Gods of Wood and Water** (Cern the Antlered, Mara of the Reeds, Vodyna the Drowned, the Willow-Walker; outside-people primary religion; syncretic among small-folk with outsider-contact); canon T3.19
+- **The Hidden God / Sothral-no-Vesh** (heretical, execution-class severity, dozen practitioners; the Bright Star / Fell Flame / Rainbow God in cult-speech); canon T3.20
+- **The Hunger** (cosmic enemy, folk-named; not worshipped openly; the temple frames as "the Lord's permitted test"); canon T3.21
 
 ## Domain-specific texture
 
